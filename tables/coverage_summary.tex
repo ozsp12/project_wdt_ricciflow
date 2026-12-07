@@ -1,0 +1,30 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt plus 1fill}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\textwidth}r>{\raggedright\arraybackslash}p{0.64\textwidth}@{}}
+\caption{Scope of the manuscript equation-label inventory.}\label{tab:coverage-summary}\\
+\toprule
+Status & Labels & Interpretation \\
+\midrule
+\endfirsthead
+\multicolumn{3}{l}{\small\itshape Continued from the previous page}\\
+\toprule
+Status & Labels & Interpretation \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\small\itshape Continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+EXACT CHECK & 151 & Label mapped to exact residual checks under its recorded assumptions. \\
+GROUP LABEL & 11 & Parent label of separately catalogued subequations. \\
+DEFINITION & 11 & Definition or notation; not an independent theorem. \\
+MODEL LAW & 6 & Chosen evolution or physical model law; not derived by the tensor check. \\
+DOMAIN/ANALYSIS & 3 & Domain restriction or analytical assumption; no global PDE proof is claimed. \\
+\end{longtable}
+\noindent\footnotesize Counts include parent labels and separately labelled subequations. Exact checks inherit their recorded assumptions. Definitions, model laws and analytical assumptions are distinguished from verified tensor identities; no existence, uniqueness or nonlinear convergence theorem follows from these counts.
+\par\endgroup

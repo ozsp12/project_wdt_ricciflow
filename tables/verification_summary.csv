@@ -1,0 +1,29 @@
+code,id,title,scalar_residuals,failed_residuals,status
+C01,general_metric_connection,"General shift: metric, inverse and all connection components",73,0,PASS
+C02,general_normal_congruence,General shift: normal geodesics and spacetime vorticity,25,0,PASS
+C03,general_ricci_einstein,"General shift: Ricci, Einstein, expansion and strain",43,0,PASS
+C04,general_riemann,General shift: the full Riemann tensor and its algebraic identities,789,0,PASS
+C05,general_initial_flow,"General shift: initial lapse, spatial-metric and shift rates",13,0,PASS
+C06,one_component_curvature,One-component shift: every Ricci and Einstein component,32,0,PASS
+C07,radial_rates,Radial regulating profile: off-axis rates and energy,5,0,PASS
+C08,planar_product_curvature,"Planar product: full curvature, tidal component and scalar invariants",20,0,PASS
+C09,conformal_curvature,General conformal longitudinal metric and its flow reduction,10,0,PASS
+C10,affine_conformal_flow,Affine seed: an exact parameter-dependent metric,17,0,PASS
+C11,isotropic_burgers_counterexample,Isotropic vector Burgers: nonvacuum counterexample,17,0,PASS
+C12,kasner_curved_vacuum,Kasner: curved Ricci-flat geometry in a flat-slice chart,17,0,PASS
+C13,schwarzschild_river,Schwarzschild in Painleve--Gullstrand coordinates,18,0,PASS
+C14,additional_3plus1_inverse,"General lapse, spatial metric, inverse and projector",41,0,PASS
+C15,additional_extrinsic,Extrinsic curvature directly from the connection,36,0,PASS
+C16,additional_matter_sources,Complete Eulerian source projections and algebraic branches,49,0,PASS
+C17,additional_radial_energy,Radial regulating profile and Eulerian energy density,1,0,PASS
+C18,additional_cartan_jacobi,"Cartan curvature, parallel Eulerian frame and Jacobi tidal coefficient",15,0,PASS
+C19,additional_characteristic_chart,Characteristic Jacobian and explicit inertial pullback,12,0,PASS
+C20,additional_stationary_wall,Static coordinate reduction and invariant horizon surface gravity,16,0,PASS
+C21,additional_shell,"Timelike shell normal, acceleration jump and Israel surface tensor",20,0,PASS
+C22,additional_localisation,Pointwise divergence and curl identity behind the integrated constraint,2,0,PASS
+C23,additional_rank_one,Rank-one strain and the zero-curvature Burgers subclass,100,0,PASS
+C24,flow_translations_rigid,Forced translations and rigid-profile curvature,10,0,PASS
+C25,flow_linearised_deturck,Independent Minkowski linearisation of Ricci--DeTurck flow,16,0,PASS
+C26,flow_fourier,Fourier growth and the intrinsic flat spatial flow,10,0,PASS
+C27,flow_conditional_mass_asymptotic,Conditional flux balance and linearised decay coefficient,6,0,PASS
+C28,flow_zhao_components,Nonradial vector Burgers: explicit Cartesian components,43,0,PASS

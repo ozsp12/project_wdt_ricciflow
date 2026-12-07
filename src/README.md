@@ -8,13 +8,14 @@ Run the commands below from the repository root after installing `requirements.t
 python src/verify_all_tensors.py --pdf
 ```
 
-This is the reproducible entry point for the tensor calculations. It writes `calculations/tensor_calculations.tex`, the compiled PDF when `--pdf` is supplied, `tensor_results.json`, `summary.json`, `coverage.csv`, and `verification_run.log`. The PDF contains explicit component expressions and their check summaries. The JSON retains full component tables and individual residuals. The CSV maps every inventoried manuscript display to its calculation group or to its explicit definition, model-law or analytical scope. A nonzero exact residual or an unmapped tensor identity makes the driver fail; compilation failure also gives a nonzero exit status.
+This is the reproducible entry point for the tensor calculations. It writes the detailed report, full JSON audit, run summary, and execution log to `calculations/`; component and residual CSVs to `data/`; and verification, coverage, numerical diagnostic, and asymptotic tables to `tables/`. The `--pdf` option compiles both `calculations/tensor_calculations.pdf` and `tables/results_tables.pdf`. The detailed PDF contains explicit component expressions and their check summaries. The JSON retains full component tables and individual residuals. `tables/equation_coverage.csv` maps every inventoried manuscript display to its calculation group or to its explicit definition, model-law or analytical scope. A nonzero exact residual or an unmapped tensor identity makes the driver fail; compilation failure also gives a nonzero exit status.
 
 The modules have the following roles:
 
 | Module | Role |
 | --- | --- |
 | [`verify_all_tensors.py`](verify_all_tensors.py) | Execute the calculation groups, check manuscript-label coverage, save expressions and residuals, and generate the LaTeX/PDF report. |
+| [`export_research_tables.py`](export_research_tables.py) | Export component/residual data and readable CSV/LaTeX summary tables from the audit packet and archived numerical diagnostics. |
 | [`tensor_core.py`](tensor_core.py) | Coordinate metric differentiation, connection and curvature construction, contractions, adapted-frame transformations, and exact simplification. |
 | [`tensor_geometry_checks.py`](tensor_geometry_checks.py) | General shift, full curvature, planar geometry, conformal and stationary sectors, and representative spacetime examples. |
 | [`tensor_additional_checks.py`](tensor_additional_checks.py) | Foliation/projector identities, source compatibility, normal and shell geometry, and related supplementary calculations. |
@@ -23,13 +24,13 @@ The modules have the following roles:
 
 The calculations start from the metric and differentiate it before imposing field equations or source restrictions. The three-component shift remains an unrestricted function of all four spacetime coordinates in the general sector. Restrictions such as planarity, stationarity, positive Killing norm or a chosen shell gluing are recorded with the corresponding group. Definitions and analytical results are not relabelled as symbolic proofs.
 
-A standard LaTeX installation is needed only to compile the generated PDF. To compute the results and write LaTeX without compiling it, omit `--pdf`. To rebuild the presentation from saved JSON without recomputing the tensors, use:
+A standard LaTeX installation is needed only to compile the generated PDFs. To compute the results and write LaTeX without compiling it, omit `--pdf`. To rebuild the presentation from saved JSON without recomputing the tensors, use:
 
 ```sh
 python src/verify_all_tensors.py --render-only --pdf
 ```
 
-That command writes `calculations/report_render.log`; it is a rendering operation, not a fresh verification run. The primary command records software versions and source/manuscript hashes in the JSON output. See [`../calculations/README.md`](../calculations/README.md) for the output schema and interpretation of a zero residual.
+That command also refreshes the CSV/LaTeX exports and writes `calculations/report_render.log`; it is a rendering operation, not a fresh verification run. To export the saved results without recomputing tensors or compiling PDFs, run `python src/export_research_tables.py`. Numerical tables are taken from archived diagnostics; export does not rerun their simulations. The primary command records software versions and source/manuscript hashes in the JSON output. See [`../calculations/README.md`](../calculations/README.md) for the output schema and interpretation of a zero residual.
 
 ## Original independent checks
 

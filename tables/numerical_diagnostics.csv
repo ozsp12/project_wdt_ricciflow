@@ -1,0 +1,14 @@
+metric,description,value,source,note
+sub_mass,Subluminal initial excess integral,0.5388266800204837,calculations/validation/numerical_metrics.json,"Finite interval [-45,45] with zero boundary flux."
+sub_mass_drift_abs,Maximum absolute integral drift,1.204687027911433e-08,calculations/validation/numerical_metrics.json,Numerical integration tolerance; not round-off conservation.
+sub_mass_drift_rel,Maximum relative integral drift,2.2357597954608267e-08,calculations/validation/numerical_metrics.json,"Fractional drift, not a percentage."
+sub_R0_relative_error,Initial relative curvature error,0.0034245852147879842,calculations/validation/numerical_metrics.json,Fractional maximum discrepancy from the high-resolution 2Q comparison.
+sub_W_min,Minimum subluminal Killing norm,0.7499999999999999,calculations/validation/numerical_metrics.json,Minimum over the archived finite-domain run.
+sub_W_max,Maximum subluminal Killing norm,1.0,calculations/validation/numerical_metrics.json,Maximum over the archived finite-domain run.
+sup_horizon,Positive superluminal horizon,1.000000028133786,calculations/validation/numerical_metrics.json,Numerical horizon of the specified stationary seed.
+sup_kappa,Superluminal surface gravity,8.000001800562188,calculations/validation/numerical_metrics.json,Common horizon surface gravity for the specified seed.
+sup_lambda_star,Conditional extinction parameter,0.062499987691472296,calculations/validation/numerical_metrics.json,"Ricci-flow parameter, not physical time; depends on prescribed horizon fluxes."
+sup_Lh,Geometric horizon separation,2.000000056267572,calculations/validation/numerical_metrics.json,Distance in the seed spatial chart between the two horizons.
+sup_truncated_initial_mass,Truncated initial interior integral,2.000040410109625,calculations/validation/numerical_metrics.json,Finite-grid initial integral; no extension through extinction is computed.
+sup_truncation_relative_error,Relative interior truncation error,2.0176920458973552e-05,calculations/validation/numerical_metrics.json,Fractional discrepancy between the finite-grid and geometric initial integrals.
+sup_masslaw_max_residual,Maximum conditional mass-law residual,2.066105331266499e-08,calculations/validation/numerical_metrics.json,Prescribed horizon fluxes; checked only up to 0.97 of the extinction parameter.

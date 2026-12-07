@@ -18,13 +18,13 @@ The output directories are directly at the repository root. Calculation reports 
 | --- | --- |
 | [`src/`](src/) | Tensor-calculus engine, exact verification modules, numerical solvers, and figure-generation scripts. |
 | [`figures/`](figures/) | The six canonical manuscript illustrations as 300 dpi PNG files; regenerated PNGs go to `figures/generated/`. |
-| [`data/`](data/) | Generated simulation datasets and intermediate numerical arrays. |
-| [`tables/`](tables/) | Exported numerical tables and future CSV results. |
-| [`calculations/`](calculations/) | Rendered tensor components, LaTeX/PDF calculation reports, machine-readable expressions, residuals, and the manuscript coverage index. |
+| [`data/`](data/) | Machine-readable tensor components and exact residuals as CSV, plus generated simulation datasets. |
+| [`tables/`](tables/) | Verification and coverage summaries, numerical diagnostic tables, CSV/LaTeX exports, and a compiled table collection. |
+| [`calculations/`](calculations/) | Detailed LaTeX/PDF calculation reports, complete JSON audit records, source hashes, and execution logs. |
 | [`calculations/validation/`](calculations/validation/) | Archived verification logs, numerical diagnostics, and earlier validation reports. |
 | [`paper/`](paper/) | Current manuscript PDF, complete LaTeX source, bibliography, and revision notes. |
 
-All project documentation and source-code comments are maintained in English. PDFs are retained for the manuscript and calculation reports; illustrations are stored as PNGs.
+All project documentation and source-code comments are maintained in English. This follows the Krasnikov project convention: detailed reports in `calculations/`, machine-readable components in `data/`, readable summaries in `tables/`, and PNG illustrations in `figures/`.
 
 ## Reproduce the tensor calculations
 
@@ -35,9 +35,13 @@ python -m pip install -r requirements.txt
 python src/verify_all_tensors.py --pdf
 ```
 
-The `--pdf` option requires a standard LaTeX installation with `pdflatex` and the packages declared in the generated source. Without that option, Python writes the LaTeX, JSON, CSV, summary, and execution log without compiling a PDF. No Jupyter installation is required. A notebook can later import the same calculation functions for interactive exploration.
+The command recomputes the tensor checks and exports the component data and summary tables automatically. The `--pdf` option compiles both the detailed calculation report and the table collection; it requires a standard LaTeX installation with `pdflatex` and the declared packages. Without that option, Python writes the LaTeX, JSON, CSV, summary, and execution log without compiling PDFs. No Jupyter installation is required. A notebook can later import the same calculation functions for interactive exploration.
 
-[Calculation PDF](calculations/tensor_calculations.pdf) · [Generated LaTeX](calculations/tensor_calculations.tex) · [Full tensor results](calculations/tensor_results.json) · [Coverage CSV](calculations/coverage.csv) · [Run summary](calculations/summary.json) · [Execution log](calculations/verification_run.log)
+[Calculation PDF](calculations/tensor_calculations.pdf) · [Generated LaTeX](calculations/tensor_calculations.tex) · [Full tensor results](calculations/tensor_results.json) · [Equation coverage](tables/equation_coverage.csv) · [Run summary](calculations/summary.json) · [Execution log](calculations/verification_run.log)
+
+[Verification table](tables/verification_summary.csv) · [Coverage summary](tables/coverage_summary.csv) · [Numerical diagnostics](tables/numerical_diagnostics.csv) · [Asymptotic comparison](tables/asymptotic_comparison.csv) · [Tables PDF](tables/results_tables.pdf) · [Tensor components CSV](data/tensor_components.csv) · [Residuals CSV](data/tensor_residuals.csv)
+
+The numerical tables export archived diagnostics from `calculations/validation/`; exporting them does not rerun the simulations. The asymptotic comparison labels the original finite domain and wider-domain calculation separately, including the boundary-affected late-flow ratio. The parameter `lambda` is the Ricci-flow parameter, not physical time.
 
 The report exposes the component expressions as well as their residuals: forty lower-index-symmetric Christoffel slots, twenty algebraically independent Riemann components, and ten independent components of each symmetric Ricci and Einstein tensor, followed by the supplementary geometric, source, flow, chart and junction calculations. The JSON additionally contains complete component tables, including symmetry-related entries. Each calculation group records its assumptions and the manuscript labels it addresses. The driver returns a nonzero exit code if an exact residual is nonzero or a displayed tensor calculation lacks a mapped certificate.
 

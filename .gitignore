@@ -27,3 +27,12 @@ calculations/*.toc
 calculations/*.fls
 calculations/*.fdb_latexmk
 calculations/latex_pass_*.txt
+
+# Reproducible table-report build intermediates.
+tables/*.aux
+tables/*.log
+tables/*.out
+tables/*.toc
+tables/*.fls
+tables/*.fdb_latexmk
+tables/latex_pass_*.txt

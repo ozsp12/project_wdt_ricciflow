@@ -3,14 +3,14 @@
 Run from any working directory:
     python src/verify_all_tensors.py --pdf
 
-Outputs are calculation assets, not figures. A failed exact residual or an
+Detailed reports belong in calculations/, readable tables in tables/, and
+machine-readable component and residual exports in data/. A failed exact residual or an
 uncovered tensor-identity label makes the command fail. Analytical theorems and
 physical model postulates are explicitly distinguished from algebraic checks.
 """
 from __future__ import annotations
 
 import argparse
-import csv
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -235,17 +235,17 @@ Repeated arguments of undefined field functions are suppressed in the component 
     (OUT/'tensor_calculations.tex').write_text('\n'.join(out))
 
 
-def compile_pdf(command):
+def compile_pdf(command, directory=OUT, filename='tensor_calculations.tex'):
     cmd=shlex.split(command)
     for i in range(2):
-        result=subprocess.run(cmd+['-interaction=nonstopmode','-halt-on-error','tensor_calculations.tex'],cwd=OUT,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
-        (OUT/f'latex_pass_{i+1}.txt').write_text(result.stdout)
-        if result.returncode:raise RuntimeError('LaTeX report compilation failed; inspect the captured pass output.')
+        result=subprocess.run(cmd+['-interaction=nonstopmode','-halt-on-error',filename],cwd=directory,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+        (directory/f'latex_pass_{i+1}.txt').write_text(result.stdout)
+        if result.returncode:raise RuntimeError(f'LaTeX compilation failed for {directory/filename}; inspect the captured pass output.')
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--pdf',action='store_true',help='Compile the generated LaTeX report twice.')
+    parser.add_argument('--pdf',action='store_true',help='Compile the calculation and table reports twice.')
     parser.add_argument('--latex-command',default='pdflatex',help='LaTeX executable and optional arguments, parsed without a shell.')
     parser.add_argument('--render-only',action='store_true',help='Re-render the last JSON result without recomputing tensors.')
     args=parser.parse_args();OUT.mkdir(exist_ok=True)
@@ -279,13 +279,15 @@ def main():
         packet={'schema_version':1,'metadata':{'generated_utc':datetime.now(timezone.utc).isoformat(),'python':platform.python_version(),'sympy':sp.__version__,'elapsed_seconds':time.perf_counter()-start,'manuscript_sha256':hashlib.sha256((ROOT/'paper/ricci_flow_alcubierre.tex').read_bytes()).hexdigest(),'source_sha256':codehashes},
                 'records':records,'function_signatures':sorted(signatures),'coverage':coverage(spec,records),'limits':spec['limits']}
         (OUT/'tensor_results.json').write_text(json.dumps(packet,indent=2))
-        with (OUT/'coverage.csv').open('w',newline='') as f:
-            writer=csv.DictWriter(f,fieldnames=['label','number','page','section','role','status','checks','note'],extrasaction='ignore');writer.writeheader()
-            for row in packet['coverage']:writer.writerow({**row,'checks':';'.join(row['checks'])})
         summary={'groups':len(records),'scalar_residuals':sum(r['scalar_residuals'] for r in records),'failed_groups':[r['id'] for r in records if r['status']!='PASS'],'unmapped_tensor_labels':[r['label'] for r in packet['coverage'] if r['status']=='MISSING'],'equation_labels':len(labels),'elapsed_seconds':packet['metadata']['elapsed_seconds']}
         (OUT/'summary.json').write_text(json.dumps(summary,indent=2))
+    from export_research_tables import export_tables
+    counts=export_tables(packet, ROOT)
+    emit('Exported root-level tables and component data: '+json.dumps(counts,sort_keys=True))
     render(packet)
-    if args.pdf:compile_pdf(args.latex_command)
+    if args.pdf:
+        compile_pdf(args.latex_command)
+        compile_pdf(args.latex_command, ROOT/'tables', 'results_tables.tex')
     failed=[r['id'] for r in packet['records'] if r['status']!='PASS'];missing=[r['label'] for r in packet['coverage'] if r['status']=='MISSING']
     if failed or missing:emit(json.dumps({'failed_groups':failed,'unmapped_tensor_labels':missing},indent=2));return 1
     emit('All exact residuals vanish; every displayed calculation is mapped or explicitly scoped.');return 0
