@@ -1,0 +1,74 @@
+FINITE-DOMAIN METRICS
+{
+  "sub_mass": 0.5388266800204837,
+  "sub_mass_drift_abs": 1.204687027911433e-08,
+  "sub_mass_drift_rel": 2.2357597954608267e-08,
+  "sub_R0_relative_error": 0.0034245852147879842,
+  "sub_W_min": 0.7499999999999999,
+  "sub_W_max": 1.0,
+  "sup_horizon": 1.000000028133786,
+  "sup_kappa": 8.000001800562188,
+  "sup_lambda_star": 0.062499987691472296,
+  "sup_Lh": 2.000000056267572,
+  "sup_truncated_initial_mass": 2.000040410109625,
+  "sup_truncation_relative_error": 2.0176920458973552e-05,
+  "sup_masslaw_max_residual": 2.066105331266499e-08,
+  "sub_asymptotic_ratios": [
+    {
+      "lam": 1.0,
+      "ratio": 0.7401286790231393
+    },
+    {
+      "lam": 10.0,
+      "ratio": 0.9696758662677665
+    },
+    {
+      "lam": 100.0,
+      "ratio": 0.9968585383987976
+    },
+    {
+      "lam": 1000.0,
+      "ratio": 0.05854720173106666
+    }
+  ]
+}
+ORIGINAL asym.py OUTPUT (its prediction has a factor Ninf error)
+10 R(0)=2.6910e-03  max|R|=2.6910e-03  pred=2.0813e-03 ratio=1.293
+100 R(0)=8.7483e-05  max|R|=8.7483e-05  pred=6.5818e-05 ratio=1.329
+1000 R(0)=2.7743e-06  max|R|=2.7743e-06  pred=2.0813e-06 ratio=1.333
+3000 R(0)=5.3402e-07  max|R|=5.3402e-07  pred=4.0056e-07 ratio=1.333
+COMPARISON WITH THE UNCHANGED MANUSCRIPT Eq. (decay)
+{
+  "M": 0.5388266857734269,
+  "Ninf": 0.75,
+  "rows": [
+    {
+      "lam": 10.0,
+      "R_centre": 0.0026909913419595815,
+      "R_max": 0.0026909913419595815,
+      "predicted_correct": 0.0027751313076790716,
+      "ratio_correct": 0.9696807262825128
+    },
+    {
+      "lam": 100.0,
+      "R_centre": 8.748293819690293e-05,
+      "R_max": 8.748293819690293e-05,
+      "predicted_correct": 8.77573573830739e-05,
+      "ratio_correct": 0.9968729780117113
+    },
+    {
+      "lam": 1000.0,
+      "R_centre": 2.77425042754979e-06,
+      "R_max": 2.774250612723804e-06,
+      "predicted_correct": 2.775131307679072e-06,
+      "ratio_correct": 0.9996825807388485
+    },
+    {
+      "lam": 3000.0,
+      "R_centre": 5.340182833487593e-07,
+      "R_max": 5.340192056176695e-07,
+      "predicted_correct": 5.340742691750234e-07,
+      "ratio_correct": 0.9998951722082574
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+PASS: direct coordinate Ricci, 3+1 variations, acceleration form (seed 7)
+PASS: direct coordinate Ricci, 3+1 variations, acceleration form (seed 29)
+PASS: direct coordinate Ricci, 3+1 variations, acceleration form (seed 113)
+PASS: one-shift reduction, conformal scaling, Burgers counterexample, Kasner, Schwarzschild PG
+PASS: general symbolic two-dimensional conformal Ricci tensor and scalar
+PASS: exact characteristic Minkowski pullback and both Jacobians
+All exact symbolic checks passed.

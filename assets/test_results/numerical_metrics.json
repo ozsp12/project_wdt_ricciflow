@@ -1,0 +1,33 @@
+{
+  "sub_mass": 0.5388266800204837,
+  "sub_mass_drift_abs": 1.204687027911433e-08,
+  "sub_mass_drift_rel": 2.2357597954608267e-08,
+  "sub_R0_relative_error": 0.0034245852147879842,
+  "sub_W_min": 0.7499999999999999,
+  "sub_W_max": 1.0,
+  "sup_horizon": 1.000000028133786,
+  "sup_kappa": 8.000001800562188,
+  "sup_lambda_star": 0.062499987691472296,
+  "sup_Lh": 2.000000056267572,
+  "sup_truncated_initial_mass": 2.000040410109625,
+  "sup_truncation_relative_error": 2.0176920458973552e-05,
+  "sup_masslaw_max_residual": 2.066105331266499e-08,
+  "sub_asymptotic_ratios": [
+    {
+      "lam": 1.0,
+      "ratio": 0.7401286790231393
+    },
+    {
+      "lam": 10.0,
+      "ratio": 0.9696758662677665
+    },
+    {
+      "lam": 100.0,
+      "ratio": 0.9968585383987976
+    },
+    {
+      "lam": 1000.0,
+      "ratio": 0.05854720173106666
+    }
+  ]
+}
