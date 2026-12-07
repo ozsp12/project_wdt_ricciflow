@@ -11,9 +11,9 @@ import numpy as np
 
 root = Path(__file__).resolve().parent
 repository = root.parent
-results = repository / 'assets' / 'test_results'
+results = repository / 'calculations' / 'validation'
 results.mkdir(parents=True, exist_ok=True)
-D = json.loads((repository / 'assets' / 'data' / 'slab_flow.json').read_text())
+D = json.loads((repository / 'data' / 'slab_flow.json').read_text())
 a, b = D['sub'], D['sup']
 M = a['mass'][0]
 Ninf = 1 - a['vs'] ** 2

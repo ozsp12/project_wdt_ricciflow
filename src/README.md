@@ -1,8 +1,39 @@
 # Python source
 
-All commands below run from the repository root after installing the dependencies in `requirements.txt`. The mathematical calculations are retained from the current manuscript package; only filesystem paths were adapted to this repository.
+Run the commands below from the repository root after installing `requirements.txt`. All output paths are resolved from the source-file location, so the calculation modules do not depend on the caller's working directory.
 
-## Exact checks
+## Complete tensor report
+
+```sh
+python src/verify_all_tensors.py --pdf
+```
+
+This is the reproducible entry point for the tensor calculations. It writes `calculations/tensor_calculations.tex`, the compiled PDF when `--pdf` is supplied, `tensor_results.json`, `summary.json`, `coverage.csv`, and `verification_run.log`. The PDF contains explicit component expressions and their check summaries. The JSON retains full component tables and individual residuals. The CSV maps every inventoried manuscript display to its calculation group or to its explicit definition, model-law or analytical scope. A nonzero exact residual or an unmapped tensor identity makes the driver fail; compilation failure also gives a nonzero exit status.
+
+The modules have the following roles:
+
+| Module | Role |
+| --- | --- |
+| [`verify_all_tensors.py`](verify_all_tensors.py) | Execute the calculation groups, check manuscript-label coverage, save expressions and residuals, and generate the LaTeX/PDF report. |
+| [`tensor_core.py`](tensor_core.py) | Coordinate metric differentiation, connection and curvature construction, contractions, adapted-frame transformations, and exact simplification. |
+| [`tensor_geometry_checks.py`](tensor_geometry_checks.py) | General shift, full curvature, planar geometry, conformal and stationary sectors, and representative spacetime examples. |
+| [`tensor_additional_checks.py`](tensor_additional_checks.py) | Foliation/projector identities, source compatibility, normal and shell geometry, and related supplementary calculations. |
+| [`tensor_flow_checks.py`](tensor_flow_checks.py) | Coordinate changes, flow linearisation, conditional conservation/asymptotic algebra, and the vector Burgers control. |
+| [`tensor_coverage_spec.json`](tensor_coverage_spec.json) | Inventory of the manuscript's 182 equation labels, including 165 leaf labels, with roles and verification requirements. |
+
+The calculations start from the metric and differentiate it before imposing field equations or source restrictions. The three-component shift remains an unrestricted function of all four spacetime coordinates in the general sector. Restrictions such as planarity, stationarity, positive Killing norm or a chosen shell gluing are recorded with the corresponding group. Definitions and analytical results are not relabelled as symbolic proofs.
+
+A standard LaTeX installation is needed only to compile the generated PDF. To compute the results and write LaTeX without compiling it, omit `--pdf`. To rebuild the presentation from saved JSON without recomputing the tensors, use:
+
+```sh
+python src/verify_all_tensors.py --render-only --pdf
+```
+
+That command writes `calculations/report_render.log`; it is a rendering operation, not a fresh verification run. The primary command records software versions and source/manuscript hashes in the JSON output. See [`../calculations/README.md`](../calculations/README.md) for the output schema and interpretation of a zero residual.
+
+## Original independent checks
+
+The earlier scripts remain useful controls:
 
 ```sh
 python src/symbolic_verification.py
@@ -12,9 +43,17 @@ python src/check_manuscript.py
 python src/check_examples.py
 ```
 
-`geom.py` supplies coordinate curvature utilities. The scripts check the general shift sector, planar curvature, conformal transformations, representative vacuum examples and the independent vector Burgers benchmark. Several supplied scripts print their diagnostic results rather than raising exceptions; inspect their output. Their original equation numbers refer to the 6 December manuscript snapshot and should be interpreted using `paper/revision_report.md`.
+`geom.py` supplies the original coordinate-curvature utilities. These scripts cover general and restricted shifts, conformal transformations, representative examples and the independent vector Burgers benchmark. Several original scripts print diagnostic results without raising exceptions; inspect their output. The consolidated driver evaluates its own residuals and fails on unsuccessful checks. Original printed equation numbers refer to the earlier manuscript snapshot; the label map is included in [`../paper/revision_report.md`](../paper/revision_report.md).
 
-## Numerical evolution and figures
+To retain the output of an auxiliary script, redirect it to a new log in `calculations/validation/`, for example:
+
+```sh
+python src/check_new.py > calculations/validation/check_new_current.log
+```
+
+The consolidated driver manages its own execution log; do not redirect it to the same log file it writes.
+
+## Numerical evolution and PNG figures
 
 ```sh
 python src/slab_flow.py
@@ -23,16 +62,10 @@ python src/diagnose_verification.py
 python src/create_figures.py
 ```
 
-`slab_flow.py` writes the generated numerical solution to `assets/data/slab_flow.json` (approximately 31.5 MB). `figs.py` reads that dataset. Both figure-generation scripts write to `assets/figures/generated/`, leaving the six canonical manuscript illustrations in `assets/figures/` unchanged. `diagnose_verification.py` writes `numerical_metrics.json` and `wide_asym_metrics.json` to `assets/test_results/`; it also reruns the wider-domain calculation in `asym.py`. These numerical runs can take longer than the exact checks.
-
-To capture a fresh diagnostic log, redirect standard output explicitly, for example:
-
-```sh
-python src/check_new.py > assets/test_results/check_new_current.log
-```
+`slab_flow.py` writes `data/slab_flow.json` (approximately 31.5 MB). `figs.py` reads that dataset. Both figure-generation scripts write PNG files at 300 dpi to `figures/generated/`, leaving the six canonical manuscript illustrations in `figures/` unchanged. `diagnose_verification.py` writes `numerical_metrics.json` and `wide_asym_metrics.json` to `calculations/validation/`; it also reruns the wider-domain calculation in `asym.py`. These numerical runs can take longer than the exact tensor checks.
 
 ## Recorded qualifications
 
-The supplied `asym.py` comparison prefactor differs from the manuscript by a factor of the far-field Killing norm. That original comparison is preserved and clearly identified by the supplementary diagnostic, which evaluates the manuscript coefficient separately. The finite computational intervals, prescribed superluminal horizon fluxes and figure-caption discrepancies are documented in `assets/test_results/VERIFICATION_REPORT_2026-12-07.md` and the manuscript revision notes. Numerical evidence is not a nonlinear convergence proof.
+The supplied `asym.py` comparison prefactor differs from the manuscript by a factor of the far-field Killing norm. That original comparison remains documented; the supplementary diagnostic evaluates the manuscript coefficient separately. Finite computational intervals, prescribed superluminal horizon fluxes and figure-caption discrepancies are recorded in [`../calculations/validation/VERIFICATION_REPORT_2026-12-07.md`](../calculations/validation/VERIFICATION_REPORT_2026-12-07.md) and the manuscript revision notes. Numerical evidence is not a nonlinear convergence proof.
 
-The flat-space benchmark uses internal code aliases: `f` is the manuscript amplitude psi, `W` is the radial speed V_B, and `a` is its constant angular vector c. The scalar finite-volume solver uses `W` for the positive Killing norm and `rho` for the tortoise coordinate. Those local names do not denote relativistic matter or physical-time evolution.
+The original flat-space benchmark uses local code aliases: `f` is the manuscript amplitude psi, `W` is its radial speed V_B, and `a` is the constant angular vector c. The scalar finite-volume solver uses `W` for the positive Killing norm and `rho` for the tortoise coordinate. These local names do not denote relativistic matter or physical-time evolution.

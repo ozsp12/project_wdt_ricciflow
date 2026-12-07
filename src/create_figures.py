@@ -1,4 +1,4 @@
-"""Reproduce the manuscript's vector figures from the stated analytic equations."""
+"""Reproduce the manuscript's PNG figures from the stated analytic equations."""
 from pathlib import Path
 import numpy as np
 import matplotlib
@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Ellipse, Arc, FancyArrowPatch
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'assets' / 'figures' / 'generated'
+OUT = ROOT / 'figures' / 'generated'
 OUT.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update({
     'font.family': 'serif', 'font.serif': ['DejaVu Serif'],
@@ -15,7 +15,7 @@ plt.rcParams.update({
     'axes.labelsize': 11, 'axes.spines.top': False,
     'axes.spines.right': False, 'axes.linewidth': .7,
     'xtick.direction': 'out', 'ytick.direction': 'out',
-    'savefig.bbox': 'tight', 'pdf.fonttype': 42,
+    'savefig.bbox': 'tight', 'savefig.dpi': 300,
 })
 
 
@@ -55,7 +55,7 @@ for left, right, left_r, right_r in zip(centres[:-1], centres[1:], radii[:-1], r
                                    lw=.9, color='black'))
 axis.text(3.2, 1.40, 'Riemannian reference: a round two-sphere',
           ha='center', va='center', fontsize=11)
-fig.savefig(OUT / 'ricci_flow_intuition.pdf')
+fig.savefig(OUT / 'ricci_flow_intuition.png', dpi=300)
 plt.close(fig)
 
 # Smooth Burgers data and their characteristic representation.
@@ -79,7 +79,7 @@ for label in np.linspace(-2.2, 2.2, 31):
 axs[1].axhline(1, color='black', lw=.9, ls='--')
 axs[1].set(xlim=(-2.3, 3.1), ylim=(0, 1.17), xlabel='$x$', ylabel=r'$t/t_c$')
 panel_labels(axs)
-fig.savefig(OUT / 'characteristics.pdf')
+fig.savefig(OUT / 'characteristics.png', dpi=300)
 plt.close(fig)
 
 # Exact nonstationary conformal flow.
@@ -92,7 +92,7 @@ axs[1].set(xlim=(0,1), ylim=(0,26), xlabel=r'$\eta=2a^2\lambda$', ylabel=r'$R(\l
 panel_labels(axs)
 for axis in axs:
     axis.axvline(1, color='.4', ls='--', lw=.8)
-fig.savefig(OUT / 'conformal_flow.pdf')
+fig.savefig(OUT / 'conformal_flow.png', dpi=300)
 plt.close(fig)
 
 # Prescribed rigid wall: nonzero Q differs from vacuum evolution.
@@ -113,6 +113,6 @@ axs[1].plot(zeta,Q,color='black',lw=1.2)
 axs[1].axhline(0,color='.5',lw=.6)
 axs[1].set(xlim=(-2,2),xlabel=r'$X_{\rm c}/R_{\rm b}$',ylabel=r'$Q R_{\rm b}^2$')
 panel_labels(axs)
-fig.savefig(OUT/'rigid_wall.pdf')
+fig.savefig(OUT/'rigid_wall.png', dpi=300)
 plt.close(fig)
-print(f'Created 4 vector figures in {OUT}')
+print(f'Created 4 PNG figures in {OUT}')

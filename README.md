@@ -1,48 +1,55 @@
 # Ricci Flow and Burgers Dynamics in Alcubierre Warp Geometry
 
-Research repository for the study of Ricci flow, the Alcubierre metric, and scalar and vector Burgers equations. The project combines a pedagogical manuscript, symbolic curvature calculations, stationary planar-flow simulations, and reproducible research assets.
-
-The physical coordinate time `t` and the auxiliary Ricci-flow parameter `lambda` are treated as independent variables. The current manuscript discusses the planar vacuum sector, conformal closure, stationary subluminal and superluminal walls, and the full three-component shift sector.
+Research repository for the study of Ricci flow, the Alcubierre metric, and scalar and vector Burgers equations. The project combines a pedagogical manuscript, exact tensor calculations, stationary planar-flow simulations, and reproducible research outputs. Physical coordinate time `t` and the auxiliary Ricci-flow parameter `lambda` are independent variables throughout the calculations.
 
 ## Current manuscript
 
 **Osvaldo L. Santos-Pereira — Ricci Flow and Burgers Dynamics in Alcubierre Warp Geometry: A Pedagogical Study.**
 
-[Read the current PDF](paper/ricci_flow_alcubierre.pdf) · [LaTeX source](paper/ricci_flow_alcubierre.tex) · [Bibliography](paper/references.bib)
+[Manuscript PDF](paper/ricci_flow_alcubierre.pdf) · [LaTeX source](paper/ricci_flow_alcubierre.tex) · [Bibliography](paper/references.bib) · [Revision report](paper/revision_report.md)
 
-The current draft has 41 pages. Its mathematical scope, verification results, numerical qualifications, and outstanding caption and convention issues are recorded in the [revision report](paper/revision_report.md). Numerical evidence is distinguished from a nonlinear convergence proof; the superluminal interior evolution depends on the stated horizon-flux prescription.
+The manuscript treats the smooth planar vacuum sector, conformal closure, stationary subluminal and superluminal walls, and the full three-component shift sector. Numerical qualifications and outstanding caption and convention issues remain explicit in the revision report. In particular, numerical evidence is distinguished from a nonlinear convergence proof, and the superluminal interior calculation uses a prescribed horizon-flux condition.
 
 ## Repository structure
 
+The output directories are directly at the repository root. Calculation reports have their own directory, even when their pages contain rendered mathematical displays.
+
 | Location | Contents |
 | --- | --- |
-| [`src/`](src/) | Python calculations, symbolic checks, numerical solvers, and figure-generation scripts. |
-| [`assets/figures/`](assets/figures/) | The six figures used by the current manuscript. Regenerated figures are written to `assets/figures/generated/`. |
-| [`assets/test_results/`](assets/test_results/) | Executed verification logs, numerical diagnostics, and validation reports. |
-| [`assets/data/`](assets/data/) | Generated simulation data. Large intermediate files are regenerated locally. |
-| [`assets/tables/`](assets/tables/) | Tables and tabulated results for future analyses. |
-| [`paper/`](paper/) | The current manuscript PDF, complete LaTeX source, bibliography, and revision report. |
+| [`src/`](src/) | Tensor-calculus engine, exact verification modules, numerical solvers, and figure-generation scripts. |
+| [`figures/`](figures/) | The six canonical manuscript illustrations as 300 dpi PNG files; regenerated PNGs go to `figures/generated/`. |
+| [`data/`](data/) | Generated simulation datasets and intermediate numerical arrays. |
+| [`tables/`](tables/) | Exported numerical tables and future CSV results. |
+| [`calculations/`](calculations/) | Rendered tensor components, LaTeX/PDF calculation reports, machine-readable expressions, residuals, and the manuscript coverage index. |
+| [`calculations/validation/`](calculations/validation/) | Archived verification logs, numerical diagnostics, and earlier validation reports. |
+| [`paper/`](paper/) | Current manuscript PDF, complete LaTeX source, bibliography, and revision notes. |
 
-All project documentation and source-code comments are maintained in English.
+All project documentation and source-code comments are maintained in English. PDFs are retained for the manuscript and calculation reports; illustrations are stored as PNGs.
 
-## Running the calculations
+## Reproduce the tensor calculations
 
-Install the Python dependencies from the repository root:
+Install the Python dependencies and run the report generator from the repository root:
 
 ```sh
 python -m pip install -r requirements.txt
+python src/verify_all_tensors.py --pdf
 ```
 
-Run the principal exact checks:
+The `--pdf` option requires a standard LaTeX installation with `pdflatex` and the packages declared in the generated source. Without that option, Python writes the LaTeX, JSON, CSV, summary, and execution log without compiling a PDF. No Jupyter installation is required. A notebook can later import the same calculation functions for interactive exploration.
 
-```sh
-python src/symbolic_verification.py
-python src/verify_zhao_benchmark.py
-python src/check_new.py
-python src/check_manuscript.py
-```
+[Calculation PDF](calculations/tensor_calculations.pdf) · [Generated LaTeX](calculations/tensor_calculations.tex) · [Full tensor results](calculations/tensor_results.json) · [Coverage CSV](calculations/coverage.csv) · [Run summary](calculations/summary.json) · [Execution log](calculations/verification_run.log)
 
-See [the source guide](src/README.md) for the numerical workflow, output paths, and the known comparison-prefactor issue in the supplied `asym.py` script. Archived results are included in [`assets/test_results/`](assets/test_results/).
+The report exposes the component expressions as well as their residuals: forty lower-index-symmetric Christoffel slots, twenty algebraically independent Riemann components, and ten independent components of each symmetric Ricci and Einstein tensor, followed by the supplementary geometric, source, flow, chart and junction calculations. The JSON additionally contains complete component tables, including symmetry-related entries. Each calculation group records its assumptions and the manuscript labels it addresses. The driver returns a nonzero exit code if an exact residual is nonzero or a displayed tensor calculation lacks a mapped certificate.
+
+The coverage inventory contains 182 equation labels, including 165 leaf labels. These counts are not counts of independent theorems. Definitions, physical model laws, domain assumptions and analytical statements are identified separately: symbolic residuals do not prove global flow existence, uniqueness, nonlinear convergence, chart injectivity, entropy admissibility or a boundary prescription. The generated summary and coverage files record the evaluated status of a particular run.
+
+The implementation is split between the [coordinate tensor engine](src/tensor_core.py), [geometric checks](src/tensor_geometry_checks.py), [foliation, matter and junction checks](src/tensor_additional_checks.py), and [flow and benchmark checks](src/tensor_flow_checks.py). See [the source guide](src/README.md) and [the calculation guide](calculations/README.md) for reproduction details and output conventions.
+
+## Numerical evolution and figures
+
+The numerical workflow and the original auxiliary checks are documented in [`src/README.md`](src/README.md). Simulation data go to `data/`, numerical diagnostic records go to `calculations/validation/`, and both figure generators write PNG files at 300 dpi to `figures/generated/`. The six canonical figures used by the paper remain in `figures/`.
+
+The supplied `asym.py` retains its documented comparison-prefactor issue. The supplementary diagnostic evaluates the manuscript coefficient separately. The finite computational intervals, conditional superluminal fluxes, and caption qualifications are described in the [numerical verification report](calculations/validation/VERIFICATION_REPORT_2026-12-07.md).
 
 ## Building the paper
 
@@ -56,7 +63,7 @@ pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_alcubierre.tex
 pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_alcubierre.tex
 ```
 
-The source reads its figures from `../assets/figures/`.
+The manuscript reads its PNG illustrations from `../figures/`.
 
 ## About the author
 

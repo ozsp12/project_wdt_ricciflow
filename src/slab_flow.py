@@ -119,7 +119,7 @@ if __name__ == '__main__':
     print('superluminal: X+', b['Xp'], 'kappa', b['kappa'], 'lam*', b['lam_star'], 'M(0) trunc', b['truncated_mass'], 'M0', b['M0'])
     for k in [0, 15, 30, 45, 59]:
         print('  lam=%.4g mass=%.5f predicted=%.5f' % (b['lam'][k], b['mass'][k], b['truncated_mass'] - 4 * b['kappa'] * b['lam'][k]))
-    output = Path(__file__).resolve().parents[1] / 'assets' / 'data' / 'slab_flow.json'
+    output = Path(__file__).resolve().parents[1] / 'data' / 'slab_flow.json'
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('w') as stream:
         json.dump(dict(sub=a, sup=b), stream)

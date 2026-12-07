@@ -5,7 +5,7 @@
 \usepackage[a4paper,margin=24mm,headheight=15pt,headsep=7mm,footskip=11mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{microtype,graphicx,booktabs,longtable,tabularx,array}
-\graphicspath{{../assets/figures/}}
+\graphicspath{{../figures/}}
 \usepackage{float}
 \usepackage{xcolor}
 \usepackage[numbers,sort&compress]{natbib}
@@ -148,7 +148,7 @@ Hamilton introduced Ricci flow as an evolution of Riemannian metrics controlled 
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.94\textwidth]{ricci_flow_intuition.pdf}
+\includegraphics[width=0.94\textwidth]{ricci_flow_intuition.png}
 \caption{A round two-sphere under Riemannian Ricci flow, shown schematically by an isometric embedding in Euclidean three-space. Successive values of $\lambda$ give smaller round metrics; the arrows compare metrics on the same abstract manifold. This elementary example motivates geometric deformation. It does not represent a Lorentzian warp bubble or the flat spatial slices of the Alcubierre foliation.}
 \label{fig:ricci-intuition}
 \end{figure}
@@ -703,7 +703,7 @@ The attainment assumption matters: an infimum approached only at the boundary or
 Figure\,\ref{fig:characteristics} illustrates both the evolving shift and the characteristic map for a smooth initial pulse. The profiles in panel (a) are obtained parametrically from Eqs.\,\eqref{eq:characteristic-position} and \eqref{eq:characteristic-shift}, rather than by imposing a rigid translation. Panel (b) displays the negative initial slope which causes the first loss of invertibility.
 \begin{figure}[tbp]
 \centering
-\includegraphics[width=\textwidth]{characteristics.pdf}
+\includegraphics[width=\textwidth]{characteristics.png}
 \caption{Planar vacuum evolution for the initial profile $\beta_0(\xi)=0.8\exp(-\xi^2)$, with the spatial coordinate expressed in a fixed reference length unit. Panel (a) shows three smooth pre-caustic profiles; panel (b) shows their characteristic curves. The dashed horizontal line marks $t_c$. Dotted extensions beyond it display the failure of a single-valued representation and are not an entropy solution. The smooth pre-caustic spacetime is locally flat.}
 \label{fig:characteristics}
 \end{figure}
@@ -730,7 +730,7 @@ No new named forcing function is needed: $Q$ itself tests the curvature of the p
 Figure\,\ref{fig:rigid-wall} shows this test for the regulating profile of Eq.\,\eqref{eq:shape}. The profile is localised only in $x$ and uniform in the transverse plane, so the example remains an infinite planar slab. Its wall curvature should be compared with the zero-curvature vacuum evolution in Fig.\,\ref{fig:characteristics}.
 \begin{figure}[tbp]
 \centering
-\includegraphics[width=\textwidth]{rigid_wall.pdf}
+\includegraphics[width=\textwidth]{rigid_wall.png}
 \caption{Rigid planar prescription and its curvature quantity for $R_{\rm b}=v_s=1$ and $\sigma R_{\rm b}=8$. Panel (a) gives $\beta_{\rm rigid}/v_s=f_{\rm ev}(X_c)$; panel (b) gives $Q$ from Eq.\,\eqref{eq:rigid-planar}. Each wall has positive and negative curvature contributions whose signed integral is zero under the stated endpoint conditions.}
 \label{fig:rigid-wall}
 \end{figure}
@@ -887,7 +887,7 @@ In the decomposition of Eq.\,\eqref{eq:adm-metric}, this solution has $\alpha=\s
 Figure\,\ref{fig:conformal} compares the multiplier and curvature along this exact solution. Both are functions of the auxiliary parameter, whereas the characteristic evolution in Fig.\,\ref{fig:characteristics} occurs in physical time.
 \begin{figure}[tbp]
 \centering
-\includegraphics[width=0.88\textwidth]{conformal_flow.pdf}
+\includegraphics[width=0.88\textwidth]{conformal_flow.png}
 \caption{Exact conformal Ricci flow for the affine planar seed $\beta_*=ax$. The horizontal variable is the dimensionless auxiliary parameter $\eta=2a^2\lambda$. The multiplier decreases as $1-\eta$, while the scalar curvature relative to its initial value grows as $(1-\eta)^{-1}$. The finite endpoint is a degeneracy of this flowing metric and is unrelated to a Burgers characteristic caustic in physical time.}
 \label{fig:conformal}
 \end{figure}
@@ -981,7 +981,7 @@ In the proof above, the scalar diffusivity $D$ is local notation distinct from t
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\textwidth]{fig_subluminal_flow.pdf}
+\includegraphics[width=\textwidth]{fig_subluminal_flow.png}
 \caption{Stationary Ricci flow of a subluminal planar wall, $v_{s}=1/2$, $\sigma R_{b}=8$. (a) Killing norm $\mathcal{N}=-g(\mathcal{T},\mathcal{T})$ against the tortoise coordinate $X_{*}$ for several values of the auxiliary parameter; the dotted line is the endpoint $\mathcal{N}_{\infty}=1-v_{s}^{2}$. (b) Scalar curvature for the first three values of $\lambda$ in panel (a); the initial profile coincides with $2Q$ of Fig.~\ref{fig:rigid-wall} expressed in $X_{*}$. (c) Maximum of $|R|$ against $\lambda$, with the asymptotic law of Eq.~\eqref{eq:decay}. The computation solves Eq.~\eqref{eq:logdiff} by a conservative finite-volume scheme in the variable $\log\mathcal{N}$.}
 \label{fig:sub}
 \end{figure}
@@ -1018,7 +1018,7 @@ and the region between the horizons disappears at the finite parameter value $\l
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.75\textwidth]{fig_superluminal_interior.pdf}
+\includegraphics[width=0.75\textwidth]{fig_superluminal_interior.png}
 \caption{Interior of a superluminal planar wall, $v_{s}=2$, $\sigma R_{b}=8$, under the stationary reduced flow with the horizon fluxes of Eq.~\eqref{eq:fluxes} held fixed. (a) Killing norm against the tortoise coordinate at several fractions of $\lambda_{\star}$. (b) Integral of $\mathcal{N}$ over the interior (points) and the linear law of Eq.~\eqref{eq:extinction} (dashed line). The result is conditional on the flux prescription, which the backward-parabolic exterior does not determine.}
 \label{fig:sup}
 \end{figure}

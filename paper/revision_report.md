@@ -1,3 +1,9 @@
+# Historical manuscript integration report
+
+This record describes the earlier manuscript integration. The repository now uses PNG figures in `figures/`; the complete current tensor calculations, exact residuals and coverage are in `calculations/`. The prior notes about supplied PDF figures refer to that historical input format, rather than the current repository layout.
+
+---
+
 # Integration change log: revision of the 6 December 2026 edition
 
 The filename records the UTC build date, 7 December 2026.
