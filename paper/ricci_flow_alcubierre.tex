@@ -5,7 +5,6 @@
 \usepackage[a4paper,margin=24mm,headheight=15pt,headsep=7mm,footskip=11mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{microtype,graphicx,booktabs,longtable,tabularx,array}
-\graphicspath{{../figures/}}
 \usepackage{float}
 \usepackage{xcolor}
 \usepackage[numbers,sort&compress]{natbib}
@@ -86,7 +85,7 @@ $R_{\mu\nu}$ & Four-dimensional Ricci tensor; ${}^{(3)}R_{ij}$ is intrinsic spat
 $R$ & Four-dimensional scalar curvature, $R=g^{\mu\nu}R_{\mu\nu}$.\\
 $G_{\mu\nu}$ & Einstein tensor defined in Eq.\,\eqref{eq:einstein-tensor-definition}.\\
 $T_{\mu\nu}$ & Stress-energy tensor of the chosen source model.\\
-$\Lambda$ & Cosmological constant; also a local flow endpoint in Proposition~\ref{prop:conformal}.\\
+$\Lambda$ & Cosmological constant.\\
 $\mathcal E$ & Energy density measured by the Eulerian observer, $T_{\mu\nu}n^\mu n^\nu$.\\
 $\mu$ & Rest-frame density in the dust and fluid source models.\\
 $p$ & Isotropic fluid pressure.\\
@@ -120,11 +119,12 @@ $\mathcal N_0$ & Initial norm, $1-\beta_c^2$.\\
 $\mathcal N_\infty$ & Far-field norm, $1-v_s^2$.\\
 $X_*$ & Tortoise coordinate, $\dd X_*=\dd X_c/\mathcal N_0$.\\
 $\tau_*$ & Static Killing-time coordinate of the planar wall.\\
-$\kappa_\pm$ & Horizon surface gravities at $X_\pm$; distinct from $\kappa_i$ in Proposition~\ref{prop:vector-burgers-flat}.\\
+$\kappa_\pm$ & Surface gravities of $\mathcal T$ on the horizons $X_\pm$.\\
 $\mathcal M$ & Conserved excess Killing norm in the subluminal bounded class.\\
 $L_h$ & Coordinate separation $X_+-X_-$ of the two horizons.\\
 $\lambda_\star$ & Conditional extinction parameter for the prescribed horizon fluxes.\\
-$\omega$ & Planar connection one-form; also Fourier frequency locally in Sec.\,\ref{sec:flow}.\\
+$\omega$ & Planar connection one-form, $\omega=\omega^0{}_1$.\\
+$\varpi$ & Physical-time Fourier frequency in the linearised flow of Sec.\,\ref{sec:flow}.\\
 \bottomrule
 \end{tabularx}
 \par
@@ -148,7 +148,7 @@ Hamilton introduced Ricci flow as an evolution of Riemannian metrics controlled 
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.94\textwidth]{ricci_flow_intuition.png}
+\includegraphics[width=0.94\textwidth]{figs/ricci_flow_intuition.pdf}
 \caption{A round two-sphere under Riemannian Ricci flow, shown schematically by an isometric embedding in Euclidean three-space. Successive values of $\lambda$ give smaller round metrics; the arrows compare metrics on the same abstract manifold. This elementary example motivates geometric deformation. It does not represent a Lorentzian warp bubble or the flat spatial slices of the Alcubierre foliation.}
 \label{fig:ricci-intuition}
 \end{figure}
@@ -344,11 +344,11 @@ The Lorentzian obstruction can be seen without a general existence theorem. Line
  =\left(-\partial_t^2+\Delta_{\mathbf x}\right)k_{\mu\nu}.
  \label{eq:lorentzian-linear-flow}
 \ee
-For a Fourier component with physical-time frequency $\omega$, spatial wave vector $\mathbf p$, and constant amplitude $a_{\mu\nu}$, the resulting solution is
+For a Fourier component with physical-time frequency $\varpi$, spatial wave vector $\mathbf p$, and constant amplitude $a_{\mu\nu}$, the resulting solution is
 \be
  k_{\mu\nu}
- =a_{\mu\nu}\exp\!\left[i\omega t+i\mathbf p\cdot\mathbf x
-                    +(\omega^2-|\mathbf p|^2)\lambda\right].
+ =a_{\mu\nu}\exp\!\left[i\varpi t+i\mathbf p\cdot\mathbf x
+                    +(\varpi^2-|\mathbf p|^2)\lambda\right].
  \label{eq:lorentzian-fourier-growth}
 \ee
 Large spatial frequencies decay, while large physical-time frequencies grow in the forward flow direction. Thus the unrestricted linearised equation has no ordinary forward heat smoothing estimate. This calculation does not rule out every specialised existence result; it identifies why the standard Riemannian argument cannot simply be transferred to arbitrary time-dependent spacetime data.
@@ -534,7 +534,7 @@ This explains why the source equations in Sec.\,\ref{sec:sources} determine a lo
 \subsection{Curvature from Cartan's structure equations}
 \label{sec:cartan}
 
-The coordinate calculation behind Eqs.~\eqref{eq:planar-ricci}--\eqref{eq:planar-einstein} is lengthy, yet the planar curvature can be obtained in a few lines from Cartan's structure equations, and the same calculation explains why the rapidity of Sec.~\ref{sec:planar} and the expansion of the Eulerian congruence enter the problem. We recall the method before applying it. Given an orthonormal coframe $\vartheta^{A}$ of a metric $g=\eta_{AB}\vartheta^{A}\otimes\vartheta^{B}$, the Levi--Civita connection is encoded in one-forms $\omega^{A}{}_{B}$, antisymmetric once the index is lowered with $\eta_{AB}$, which are fixed uniquely by the vanishing of torsion; the curvature is encoded in two-forms $\Omega^{A}{}_{B}$ whose components are those of the Riemann tensor in the coframe \cite{Poisson2004,Wald1984}:
+The coordinate calculation behind Eqs.~\eqref{eq:planar-ricci}--\eqref{eq:planar-einstein} is lengthy, yet the planar curvature can be obtained in a few lines from Cartan's structure equations, and the same calculation explains why the rapidity of Sec.~\ref{sec:planar-charts} and the expansion of the Eulerian congruence enter the problem. We recall the method before applying it. Given an orthonormal coframe $\vartheta^{A}$ of a metric $g=\eta_{AB}\vartheta^{A}\otimes\vartheta^{B}$, the Levi--Civita connection is encoded in one-forms $\omega^{A}{}_{B}$, antisymmetric once the index is lowered with $\eta_{AB}$, which are fixed uniquely by the vanishing of torsion; the curvature is encoded in two-forms $\Omega^{A}{}_{B}$ whose components are those of the Riemann tensor in the coframe \cite{Poisson2004,Wald1984}:
 \begin{align}
 d\vartheta^{A} &= -\,\omega^{A}{}_{B}\wedge\vartheta^{B}, \qquad \omega_{AB}=-\,\omega_{BA}, \label{eq:cartan1}\\
 \Omega^{A}{}_{B} &= d\omega^{A}{}_{B}+\omega^{A}{}_{C}\wedge\omega^{C}{}_{B}
@@ -549,9 +549,7 @@ as one verifies by substitution: $\omega\wedge\vartheta^{1}=0$ and $-\omega\wedg
 \Omega^{0}{}_{1}=d\omega=\big(\theta_{t}+\beta\,\theta_{x}+\theta^{2}\big)\,\vartheta^{0}\wedge\vartheta^{1}
 =\big(D\theta+\theta^{2}\big)\,\vartheta^{0}\wedge\vartheta^{1}=Q\,\vartheta^{0}\wedge\vartheta^{1}, \label{eq:Omega}
 \end{equation}
-because $\theta_{t}+\beta\theta_{x}+\theta^{2}=\beta_{xt}+\beta\beta_{xx}+\beta_{x}^{2}=Q$ by Eq.~\eqref{eq:Q-definition}. Equation~\eqref{eq:Omega} contains three statements at once. The single independent Riemann component is $R^{0}{}_{101}=Q$, which reproduces $R=2Q$ in Eq.~\eqref{eq:planar-ricci-scalar}. Read as an equation for $\theta$, it is the planar Raychaudhuri equation $D\theta=Q-\theta^{2}$ quoted after Eq.~\eqref{eq:caustic-time}: in two dimensions, focusing of the Eulerian geodesics and spacetime curvature are literally the same two-form. Finally, flatness on a simply connected domain is the closure condition $d\omega=0$, and the Poincar\'e lemma then supplies a function $\phi$ with $\omega=d\phi$. Writing $d\phi=\phi_{t}\,dt+\phi_{x}\,dx$ and comparing with Eq.~\eqref{eq:omega} gives $\phi_{x}=\beta_{x}$ and $\phi_{t}=-\beta\beta_{x}$, which are exactly Eqs.~\eqref{eq:chart-integrability-space} and \eqref{eq:chart-integrability-time}. The rapidity introduced in Eq.~\eqref{eq:chart-T} is thus the potential of the connection form, and a local Lorentz rotation of the coframe by $-\phi$ removes the connection altogether; the rotated coframe is closed, and its potentials are the inertial coordinates $T$ and $X$ of Eqs.~\eqref{eq:chart-T}--\eqref{eq:chart-X}. In this language the Burgers relation~\eqref{eq:forced-burgers} is the integrability condition for the existence of a global rapidity, and the characteristic caustic of Eq.~\eqref{eq:caustic-time} is the point at which $\theta=\phi_{x}$ diverges while the two-form $d\omega$ remains zero.
-
-\noindent In the coframe-component convention of Eqs.\,\eqref{eq:chart-T} and \eqref{eq:chart-X}, the displayed Lorentz matrix has rapidity $+\phi$; the opposite sign describes the dual-frame transformation. The focusing identity is $D\theta+\theta^2=Q$: a congruence may focus when $Q=0$, as the characteristic construction below demonstrates. These conventions separate connection components from invariant tidal curvature.
+because $\theta_{t}+\beta\theta_{x}+\theta^{2}=\beta_{xt}+\beta\beta_{xx}+\beta_{x}^{2}=Q$ by Eq.~\eqref{eq:Q-definition}. Equation~\eqref{eq:Omega} contains three statements at once. The single independent Riemann component is $R^{0}{}_{101}=Q$, which reproduces $R=2Q$ in Eq.~\eqref{eq:planar-ricci-scalar}. Read as an equation for $\theta$, it is the planar Raychaudhuri equation $D\theta=Q-\theta^{2}$ quoted after Eq.~\eqref{eq:caustic-time}: in two dimensions the Raychaudhuri combination $D\theta+\theta^{2}$ is the single component of the curvature two-form. The expansion itself is not curvature, since the congruence focuses through the term $-\theta^{2}$ even when $Q=0$, as the characteristic construction below shows. Finally, flatness on a simply connected domain is the closure condition $d\omega=0$, and the Poincar\'e lemma then supplies a function $\phi$ with $\omega=d\phi$. Writing $d\phi=\phi_{t}\,dt+\phi_{x}\,dx$ and comparing with Eq.~\eqref{eq:omega} gives $\phi_{x}=\beta_{x}$ and $\phi_{t}=-\beta\beta_{x}$, which are exactly Eqs.~\eqref{eq:chart-integrability-space} and \eqref{eq:chart-integrability-time}. The rapidity introduced in Eq.~\eqref{eq:chart-T} is thus the potential of the connection form, and the local Lorentz rotation of the coframe written in Eqs.~\eqref{eq:chart-T}--\eqref{eq:chart-X} removes the connection altogether; the rotated coframe is closed, and its potentials are the inertial coordinates $T$ and $X$ of Eqs.~\eqref{eq:chart-T}--\eqref{eq:chart-X}. In this language the Burgers relation~\eqref{eq:forced-burgers} is the integrability condition for the existence of a global rapidity, and the characteristic caustic of Eq.~\eqref{eq:caustic-time} is the point at which $\theta=\phi_{x}$ diverges while the two-form $d\omega$ remains zero.
 
 \subsection{Geodesic separation}\label{sec:geodesic-separation}
 
@@ -703,7 +701,7 @@ The attainment assumption matters: an infimum approached only at the boundary or
 Figure\,\ref{fig:characteristics} illustrates both the evolving shift and the characteristic map for a smooth initial pulse. The profiles in panel (a) are obtained parametrically from Eqs.\,\eqref{eq:characteristic-position} and \eqref{eq:characteristic-shift}, rather than by imposing a rigid translation. Panel (b) displays the negative initial slope which causes the first loss of invertibility.
 \begin{figure}[tbp]
 \centering
-\includegraphics[width=\textwidth]{characteristics.png}
+\includegraphics[width=\textwidth]{figs/characteristics.pdf}
 \caption{Planar vacuum evolution for the initial profile $\beta_0(\xi)=0.8\exp(-\xi^2)$, with the spatial coordinate expressed in a fixed reference length unit. Panel (a) shows three smooth pre-caustic profiles; panel (b) shows their characteristic curves. The dashed horizontal line marks $t_c$. Dotted extensions beyond it display the failure of a single-valued representation and are not an entropy solution. The smooth pre-caustic spacetime is locally flat.}
 \label{fig:characteristics}
 \end{figure}
@@ -730,7 +728,7 @@ No new named forcing function is needed: $Q$ itself tests the curvature of the p
 Figure\,\ref{fig:rigid-wall} shows this test for the regulating profile of Eq.\,\eqref{eq:shape}. The profile is localised only in $x$ and uniform in the transverse plane, so the example remains an infinite planar slab. Its wall curvature should be compared with the zero-curvature vacuum evolution in Fig.\,\ref{fig:characteristics}.
 \begin{figure}[tbp]
 \centering
-\includegraphics[width=\textwidth]{rigid_wall.png}
+\includegraphics[width=\textwidth]{figs/rigid_wall.pdf}
 \caption{Rigid planar prescription and its curvature quantity for $R_{\rm b}=v_s=1$ and $\sigma R_{\rm b}=8$. Panel (a) gives $\beta_{\rm rigid}/v_s=f_{\rm ev}(X_c)$; panel (b) gives $Q$ from Eq.\,\eqref{eq:rigid-planar}. Each wall has positive and negative curvature contributions whose signed integral is zero under the stated endpoint conditions.}
 \label{fig:rigid-wall}
 \end{figure}
@@ -822,10 +820,10 @@ The proposition explains the precise recovery of Burgers from this flow. On conn
 
 Section~\ref{sec:scalar} showed that the formal flow leaves the original single-shift ansatz at first order. For planar data a stronger and more useful statement holds: the flow never leaves a family determined by one scalar function. The reason is a property of two-dimensional geometry. Every two-dimensional metric satisfies $\mathrm{Ric}[g_{2}]=\tfrac12 R[g_{2}]\,g_{2}$, since a symmetric tensor built from a single curvature component must be proportional to the metric; for the coframe of Eq.~\eqref{eq:cartan1} this is the identity $R_{AB}=Q\,\eta_{AB}$ of Eq.~\eqref{eq:planar-ricci-components}. The Ricci-flow velocity of a two-dimensional metric is therefore a multiple of the metric itself, and a metric moving in the direction of its own multiple changes only by a positive factor.
 
-In the following proposition, $\Lambda$ is a positive endpoint of the flow interval, unrelated to the cosmological constant. For its arbitrary seed, the invariant meaning of $Q_*$ in Eq.\,\eqref{eq:conformal-flow} is $R[g_{2,0}]/2$; its acceleration expression below is the specialisation to the unit-lapse shift seed.
+For an arbitrary seed, the invariant meaning of $Q_*$ in Eq.\,\eqref{eq:conformal-flow} is $R[g_{2,0}]/2$; its acceleration expression below is the specialisation to the unit-lapse shift seed.
 
 \begin{proposition}[Conformal closure of the planar flow]\label{prop:conformal}
-Let $g_{2,0}$ be a smooth Lorentzian metric on an open set $U\subset\mathbb{R}^{2}$ with coordinates $(t,x)$, and let $g(0)=g_{2,0}+dy^{2}+dz^{2}$. A smooth family $g(\lambda)=g_{2}(\lambda)+dy^{2}+dz^{2}$, $0\le\lambda<\Lambda$, solves the unnormalised flow~\eqref{eq:ricci-flow} if and only if
+Let $g_{2,0}$ be a smooth Lorentzian metric on an open set $U\subset\mathbb{R}^{2}$ with coordinates $(t,x)$, and let $g(0)=g_{2,0}+dy^{2}+dz^{2}$. A smooth family $g(\lambda)=g_{2}(\lambda)+dy^{2}+dz^{2}$, $0\le\lambda<\lambda_{\max}$, solves the unnormalised flow~\eqref{eq:ricci-flow} if and only if
 \begin{equation}
 g_{2}(\lambda)=\chi(\lambda,t,x)\,g_{2,0}, \qquad \chi=\exp\!\Big(-\!\int_{0}^{\lambda}R[g_{2}(\lambda')]\,d\lambda'\Big), \label{eq:chiexp}
 \end{equation}
@@ -887,7 +885,7 @@ In the decomposition of Eq.\,\eqref{eq:adm-metric}, this solution has $\alpha=\s
 Figure\,\ref{fig:conformal} compares the multiplier and curvature along this exact solution. Both are functions of the auxiliary parameter, whereas the characteristic evolution in Fig.\,\ref{fig:characteristics} occurs in physical time.
 \begin{figure}[tbp]
 \centering
-\includegraphics[width=0.88\textwidth]{conformal_flow.png}
+\includegraphics[width=0.88\textwidth]{figs/conformal_flow.pdf}
 \caption{Exact conformal Ricci flow for the affine planar seed $\beta_*=ax$. The horizontal variable is the dimensionless auxiliary parameter $\eta=2a^2\lambda$. The multiplier decreases as $1-\eta$, while the scalar curvature relative to its initial value grows as $(1-\eta)^{-1}$. The finite endpoint is a degeneracy of this flowing metric and is unrelated to a Burgers characteristic caustic in physical time.}
 \label{fig:conformal}
 \end{figure}
@@ -950,13 +948,13 @@ Along the flow the scalar curvature is $R=-\mathcal{N}^{-1}\partial_{X_{*}}^{2}\
 By Eq.~\eqref{eq:Ndef} the evolving longitudinal metric is $\mathcal{N}$ times the flat metric $-d\tau_{*}^{2}+dX_{*}^{2}$. For $\mathcal{N}>0$ the two-dimensional conformal formula~\eqref{eq:conformal-Ricci} applied to the flat metric $-d\tau_{*}^{2}+dX_{*}^{2}$ gives $R=-\mathcal{N}^{-1}\partial_{X_{*}}^{2}\log\mathcal{N}$ for $\tau_{*}$-independent $\mathcal{N}$; for $\mathcal{N}<0$ one writes $g_{2}=|\mathcal{N}|(d\tau_{*}^{2}-dX_{*}^{2})$, and the reversed sign of the flat metric reverses the sign of its wave operator, giving $R=-\mathcal{N}^{-1}\partial_{X_{*}}^{2}\log|\mathcal{N}|$ in both cases. The flow $\partial_{\lambda}g_{2}=-R\,g_{2}$ becomes $\partial_{\lambda}\mathcal{N}=-R\,\mathcal{N}$, which is Eq.~\eqref{eq:logdiff}. Equation~\eqref{eq:chiXc} follows from $\partial_{X_{*}}=\mathcal{N}_{0}\,\partial_{X_{c}}$, $\mathcal{N}=\chi\mathcal{N}_{0}$ and $\mathcal{N}_{0}\partial_{X_{c}}\log|\mathcal{N}_{0}|=\partial_{X_{c}}\mathcal{N}_{0}$; its right side contains no logarithm of $\mathcal{N}_{0}$ and therefore remains regular where $\mathcal{N}_{0}$ vanishes. It agrees with Eq.~\eqref{eq:conformal-flow} for stationary $\chi$, as verified symbolically.
 \end{proof}
 
-Equation~\eqref{eq:logdiff} deserves a careful reading, because it resolves in this restricted setting the difficulty discussed in Sec.~\ref{sec:flow}. On a Riemannian surface written in conformal gauge, $g_{E}=u\,(dx^{2}+dy^{2})$, Ricci flow is the logarithmic diffusion equation $\partial_{t}u=\Delta\log u$ \cite{Hamilton1988,Wu1993,DaskalopoulosDelPino1995}. The conventional $t$ in this quoted surface-flow notation is an auxiliary flow parameter, not the physical coordinate time retained in our spacetime problem. Equation~\eqref{eq:logdiff} is exactly this equation for a $u$ independent of $y$. The coincidence is not accidental: the substitution $\tau_{*}=-i\tau_{E}$ turns $\mathcal{N}(-d\tau_{*}^{2}+dX_{*}^{2})$ into the Riemannian metric $\mathcal{N}(d\tau_{E}^{2}+dX_{*}^{2})$, and since $\mathcal{N}$ does not depend on $\tau_{*}$ the two flows are identical. The naive continuation criticised after Eq.~\eqref{eq:comoving-killing-norm} fails because the shift produces a complex cross term; here the cross term has been absorbed into the static Killing time $\tau_{*}$ before continuing. Symmetry has removed the time derivative responsible for the indefinite principal symbol in Eq.~\eqref{eq:lorentzian-linear-flow}, and only a second derivative along $X_{*}$ survives.
+Equation~\eqref{eq:logdiff} deserves a careful reading, because it resolves in this restricted setting the difficulty discussed in Sec.~\ref{sec:flow}. On a Riemannian surface written in conformal gauge, $g_{E}=u\,(dx^{2}+dy^{2})$, Ricci flow is the logarithmic diffusion equation $\partial_{\lambda}u=\Delta\log u$ \cite{Hamilton1988,Wu1993,DaskalopoulosDelPino1995}. Equation~\eqref{eq:logdiff} is exactly this equation for a $u$ independent of $y$. The coincidence is not accidental: the substitution $\tau_{*}=-i\tau_{E}$ turns $\mathcal{N}(-d\tau_{*}^{2}+dX_{*}^{2})$ into the Riemannian metric $\mathcal{N}(d\tau_{E}^{2}+dX_{*}^{2})$, and since $\mathcal{N}$ does not depend on $\tau_{*}$ the two flows are identical. The naive continuation criticised after Eq.~\eqref{eq:comoving-killing-norm} fails because the shift produces a complex cross term; here the cross term has been absorbed into the static Killing time $\tau_{*}$ before continuing. Symmetry has removed the time derivative responsible for the indefinite principal symbol in Eq.~\eqref{eq:lorentzian-linear-flow}, and only a second derivative along $X_{*}$ survives.
 
 The positive-definite continuation in the preceding comparison is understood on the sector $\mathcal N>0$. The sign of that surviving derivative is the sign of the Killing norm. Expanding Eq.~\eqref{eq:chiXc}, the coefficient of $\partial_{X_{c}}^{2}\chi$ is $\mathcal{N}_{0}/\chi$; equivalently, writing Eq.~\eqref{eq:logdiff} for $\mathcal{N}=-|\mathcal{N}|$ gives $\partial_{\lambda}|\mathcal{N}|=-\partial_{X_{*}}^{2}\log|\mathcal{N}|$, a logarithmic diffusion run backwards. The reduced flow is therefore forward parabolic where $\mathcal{T}$ is timelike, backward parabolic where $\mathcal{T}$ is spacelike, and degenerate on Killing horizons, where $\mathcal{N}_{0}=0$. Equation~\eqref{eq:comoving-killing-norm} recorded that $\mathcal{T}$ is spacelike at infinity for $|v_{s}|>1$; Theorem~\ref{thm:logdiff} converts that kinematic statement into an analytical one. The subluminal and superluminal cases must accordingly be treated separately.
 
 \subsection{Subluminal walls: flattening and time dilation}
 
-Suppose that $m:=1-\sup\beta_{c}^{2}>0$, which for the Alcubierre profile $0\le B\le v_{s}$ is the condition $|v_{s}|<1$. Then $m\le\mathcal{N}_{0}\le1$ everywhere, $\mathcal{T}$ is timelike, and $X_{*}=\int dX_{c}/\mathcal{N}_{0}$ is a global coordinate on $\mathbb{R}$ that differs from $X_{c}/(1-v_{s}^{2})$ by a bounded amount far from the wall.
+Suppose that $\mathcal{N}_{\min}:=1-\sup\beta_{c}^{2}>0$, which for the Alcubierre profile $0\le B\le v_{s}$ is the condition $|v_{s}|<1$. Then $\mathcal{N}_{\min}\le\mathcal{N}_{0}\le1$ everywhere, $\mathcal{T}$ is timelike, and $X_{*}=\int dX_{c}/\mathcal{N}_{0}$ is a global coordinate on $\mathbb{R}$ that differs from $X_{c}/(1-v_{s}^{2})$ by a bounded amount far from the wall.
 
 \begin{proposition}[Subluminal walls]\label{prop:sub}
 Let $|v_{s}|<1$, $0\le B\le v_{s}$ and $B$ integrable, and write $\mathcal{N}_{\infty}:=1-v_{s}^{2}$. Then:
@@ -974,15 +972,15 @@ R(\lambda,0)\simeq\frac{\mathcal{M}}{4\sqrt{\pi\,\mathcal{N}_{\infty}}}\;\lambda
 \end{proposition}
 
 \begin{proof}
-(a) Written as $\partial_{\lambda}\mathcal{N}=\partial_{X_{*}}\big(\mathcal{N}^{-1}\partial_{X_{*}}\mathcal{N}\big)$, Eq.~\eqref{eq:logdiff} is a quasilinear equation in divergence form with diffusivity $\mathcal{N}^{-1}$. Constants are solutions, so the comparison principle keeps a solution between the constants $\mathcal{N}_{\infty}=\inf\mathcal{N}_{0}$ and $1=\sup\mathcal{N}_{0}$. On that range the diffusivity lies in $[1,\mathcal{N}_{\infty}^{-1}]$, the equation is uniformly parabolic, and classical quasilinear theory gives global existence, smoothness for $\lambda>0$ and uniqueness in the bounded class \cite{LadyzhenskayaSolonnikovUraltseva1968}. The restriction to that class is essential: Rodr\'iguez and V\'azquez constructed infinitely many solutions of logarithmic diffusion on the line even for constant data, distinguished by their behaviour at infinity \cite{RodriguezVazquez1995}. (b) Integrating Eq.~\eqref{eq:logdiff} gives $d\mathcal{M}/d\lambda=\big[\partial_{X_{*}}\log\mathcal{N}\big]_{-\infty}^{\infty}=0$ for solutions that approach the constant $\mathcal{N}_{\infty}$ with decaying derivative; the second form of Eq.~\eqref{eq:mass} follows from $dX_{*}=dX_{c}/\mathcal{N}_{0}$ at $\lambda=0$. (c) A $\lambda$-independent solution has $\partial_{X_{*}}^{2}\log\mathcal{N}=0$, so $\log\mathcal{N}$ is affine in $X_{*}$ and, being bounded, constant. Flatness follows from $R=-\mathcal{N}^{-1}\partial_{X_{*}}^{2}\log\mathcal{N}=0$. (d) Expanding $\log\mathcal{N}=\log\mathcal{N}_{\infty}+\delta/\mathcal{N}_{\infty}+O(\delta^{2})$ gives the heat equation with diffusivity $D=\mathcal{N}_{\infty}^{-1}$. Its solution with integral $\mathcal{M}$ approaches $\mathcal{M}(4\pi D\lambda)^{-1/2}\exp[-X_{*}^{2}/(4D\lambda)]$, and $R\simeq-\mathcal{N}_{\infty}^{-2}\partial_{X_{*}}^{2}\delta$ evaluated at $X_{*}=0$ gives Eq.~\eqref{eq:decay}.
+(a) Written as $\partial_{\lambda}\mathcal{N}=\partial_{X_{*}}\big(\mathcal{N}^{-1}\partial_{X_{*}}\mathcal{N}\big)$, Eq.~\eqref{eq:logdiff} is a quasilinear equation in divergence form with diffusivity $\mathcal{N}^{-1}$. Constants are solutions, so the comparison principle keeps a solution between the constants $\mathcal{N}_{\infty}=\inf\mathcal{N}_{0}$ and $1=\sup\mathcal{N}_{0}$. On that range the diffusivity lies in $[1,\mathcal{N}_{\infty}^{-1}]$, the equation is uniformly parabolic, and classical quasilinear theory gives global existence, smoothness for $\lambda>0$ and uniqueness in the bounded class \cite{LadyzhenskayaSolonnikovUraltseva1968}. The restriction to that class is essential: Rodr\'iguez and V\'azquez constructed infinitely many solutions of logarithmic diffusion on the line even for constant data, distinguished by their behaviour at infinity \cite{RodriguezVazquez1995}. (b) Integrating Eq.~\eqref{eq:logdiff} gives $d\mathcal{M}/d\lambda=\big[\partial_{X_{*}}\log\mathcal{N}\big]_{-\infty}^{\infty}=0$ for solutions that approach the constant $\mathcal{N}_{\infty}$ with decaying derivative; the second form of Eq.~\eqref{eq:mass} follows from $dX_{*}=dX_{c}/\mathcal{N}_{0}$ at $\lambda=0$. (c) A $\lambda$-independent solution has $\partial_{X_{*}}^{2}\log\mathcal{N}=0$, so $\log\mathcal{N}$ is affine in $X_{*}$ and, being bounded, constant. Flatness follows from $R=-\mathcal{N}^{-1}\partial_{X_{*}}^{2}\log\mathcal{N}=0$. (d) Expanding $\log\mathcal{N}=\log\mathcal{N}_{\infty}+\delta/\mathcal{N}_{\infty}+O(\delta^{2})$ gives the heat equation with diffusivity $\mathcal{N}_{\infty}^{-1}$. Its solution with integral $\mathcal{M}$ approaches $\mathcal{M}\,(\mathcal{N}_{\infty}/4\pi\lambda)^{1/2}\exp[-\mathcal{N}_{\infty}X_{*}^{2}/(4\lambda)]$, and $R\simeq-\mathcal{N}_{\infty}^{-2}\partial_{X_{*}}^{2}\delta$ evaluated at $X_{*}=0$ gives Eq.~\eqref{eq:decay}.
 \end{proof}
 
-In the proof above, the scalar diffusivity $D$ is local notation distinct from the Eulerian differential operator used elsewhere. Proposition~\ref{prop:sub} establishes uniform bounds and global existence rigorously; parts (c) and (d) identify the only possible endpoint and the rate at which it is approached in the linear regime, but they do not by themselves prove nonlinear convergence. Figure~\ref{fig:sub} supplies that evidence for $v_{s}=1/2$ and $\sigma R_{b}=8$. The initial Killing norm is a plateau of height one inside the bubble and $\mathcal{N}_{\infty}=3/4$ outside. Under the flow the plateau spreads and lowers while preserving $\mathcal{M}\simeq0.539\,R_{b}$ to the accuracy of the integration, the curvature of the two walls first smooths and then decays, and from $\lambda\approx R_{b}^{2}$ onwards the maximum curvature follows Eq.~\eqref{eq:decay} without adjustable parameters. In this example the reduced Lorentzian flow behaves as the Riemannian intuition of Fig.~\ref{fig:ricci-intuition} suggests: the wall is smoothed and the geometry tends to flat space.
+Proposition~\ref{prop:sub} establishes uniform bounds and global existence rigorously; parts (c) and (d) identify the only possible endpoint and the rate at which it is approached in the linear regime, but they do not by themselves prove nonlinear convergence. Figure~\ref{fig:sub} supplies that evidence for $v_{s}=1/2$ and $\sigma R_{b}=8$. The initial Killing norm is a plateau of height one inside the bubble and $\mathcal{N}_{\infty}=3/4$ outside. Under the flow the plateau spreads and lowers while preserving $\mathcal{M}\simeq0.539\,R_{b}$ to the accuracy of the integration, the curvature of the two walls first smooths and then decays, and the maximum curvature approaches the law of Eq.~\eqref{eq:decay} without adjustable parameters: on a computational interval wide enough to represent the infinite line, the ratio of the central curvature to Eq.~\eqref{eq:decay} is $0.970$ at $\lambda=10\,R_{b}^{2}$, $0.997$ at $100\,R_{b}^{2}$ and $0.9997$ at $1000\,R_{b}^{2}$. In this example the reduced Lorentzian flow behaves as the Riemannian intuition of Fig.~\ref{fig:ricci-intuition} suggests: the wall is smoothed and the geometry tends to flat space.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\textwidth]{fig_subluminal_flow.png}
-\caption{Stationary Ricci flow of a subluminal planar wall, $v_{s}=1/2$, $\sigma R_{b}=8$. (a) Killing norm $\mathcal{N}=-g(\mathcal{T},\mathcal{T})$ against the tortoise coordinate $X_{*}$ for several values of the auxiliary parameter; the dotted line is the endpoint $\mathcal{N}_{\infty}=1-v_{s}^{2}$. (b) Scalar curvature for the first three values of $\lambda$ in panel (a); the initial profile coincides with $2Q$ of Fig.~\ref{fig:rigid-wall} expressed in $X_{*}$. (c) Maximum of $|R|$ against $\lambda$, with the asymptotic law of Eq.~\eqref{eq:decay}. The computation solves Eq.~\eqref{eq:logdiff} by a conservative finite-volume scheme in the variable $\log\mathcal{N}$.}
+\includegraphics[width=\textwidth]{figs/fig_subluminal_flow.pdf}
+\caption{Stationary Ricci flow of a subluminal planar wall, $v_{s}=1/2$, $\sigma R_{b}=8$. (a) Killing norm $\mathcal{N}=-g(\mathcal{T},\mathcal{T})$ against the tortoise coordinate $X_{*}$ for several values of the auxiliary parameter; the dotted line is the endpoint $\mathcal{N}_{\infty}=1-v_{s}^{2}$. (b) Scalar curvature for the same values of $\lambda$; the initial profile is $2Q$ from Eq.~\eqref{eq:rigid-planar} for $v_{s}=1/2$, expressed in $X_{*}$ (Fig.~\ref{fig:rigid-wall} shows $Q$ for $v_{s}=1$). (c) Maximum of $|R|$ against $\lambda$, with the asymptotic law of Eq.~\eqref{eq:decay}. The computation solves Eq.~\eqref{eq:logdiff} by a conservative finite-volume scheme in the variable $\log\mathcal{N}$.}
 \label{fig:sub}
 \end{figure}
 
@@ -1018,7 +1016,7 @@ and the region between the horizons disappears at the finite parameter value $\l
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.75\textwidth]{fig_superluminal_interior.png}
+\includegraphics[width=0.75\textwidth]{figs/fig_superluminal_interior.pdf}
 \caption{Interior of a superluminal planar wall, $v_{s}=2$, $\sigma R_{b}=8$, under the stationary reduced flow with the horizon fluxes of Eq.~\eqref{eq:fluxes} held fixed. (a) Killing norm against the tortoise coordinate at several fractions of $\lambda_{\star}$. (b) Integral of $\mathcal{N}$ over the interior (points) and the linear law of Eq.~\eqref{eq:extinction} (dashed line). The result is conditional on the flux prescription, which the backward-parabolic exterior does not determine.}
 \label{fig:sup}
 \end{figure}
@@ -1162,7 +1160,7 @@ Under vector Burgers, the first line of Eq.\,\eqref{eq:vector-acceleration-ricci
 R_{ij}=\theta S_{ij}-(S^2)_{ij}.
 \label{eq:vector-burgers-rank-condition}
 \ee
-The real symmetric matrix $S$ can be diagonalised. Denote its three eigenvalues by $\kappa_i$, $i=1,2,3$. Each eigenvalue must obey $\kappa_i^2=\theta\kappa_i$. If $\theta=0$, all eigenvalues vanish. If $\theta\ne0$, every nonzero eigenvalue equals $\theta$, and their sum equals $\theta$ only when exactly one is nonzero. This proves the rank condition and its sufficiency for Ricci flatness.
+The real symmetric matrix $S$ can be diagonalised. Denote its three eigenvalues by $s_i$, $i=1,2,3$. Each eigenvalue must obey $s_i^2=\theta s_i$. If $\theta=0$, all eigenvalues vanish. If $\theta\ne0$, every nonzero eigenvalue equals $\theta$, and their sum equals $\theta$ only when exactly one is nonzero. This proves the rank condition and its sufficiency for Ricci flatness.
 
 To establish local flatness, we use the spatial and mixed Riemann projections obtained by Santiago, Schuster and Visser \cite[Eqs.~(3.2)--(3.3)]{Santiago2022}; their Eq.~(3.10) also supplies the normal projection. In our conventions the independent components may be written
 \be
@@ -1380,9 +1378,9 @@ The characteristic-caustic interpretation, the rank-one flatness proposition, th
 
 The separate executable \texttt{verify\_zhao\_benchmark.py} checks Appendix~\ref{app:zhao-benchmark} by Cartesian differentiation with the exact radial chain rule. It verifies tangency, divergence, curl, both convective derivatives, the angular vector-Laplacian term, the steady seed and the full expansion in the perturbation amplitude. A negative control leaves a nonzero residual when the stretching term is omitted. It also checks the instantaneous shift-flow comparison and the radial curvature projections; it does not prove the stability theorem cited for the flat-space model. Its recorded output is supplied with the source package.
 
-The stationary-wall checks in \texttt{code/check\_new.py} verify nine exact identities, including $R=2Q$ for the comoving wall, flatness of $g_2/\mathcal N_0$, the logarithmic-diffusion reduction, the surface-gravity formula and agreement with Eq.\,\eqref{eq:conformal-flow}. The supplied \texttt{slab\_flow.py} solves the positive reduced equation in the variable $\log\mathcal N$ by a conservative finite-volume spatial discretisation followed by numerical time integration. For the supplied subluminal run, the initial excess is $0.5388266800\,R_{\rm b}$, the largest absolute conservation drift is $1.21\times10^{-8}\,R_{\rm b}$, and the initial curvature differs from the $2Q$ comparison by less than $0.343$ percent in the maximum-relative norm used by the diagnostic. Conservation is supported at the integration tolerance, rather than at machine round-off. For the prescribed superluminal horizon fluxes, the largest residual from the linear interior-integral law is $2.07\times10^{-8}\,R_{\rm b}$ before $0.97\lambda_\star$; extinction itself is not crossed numerically.
+The stationary-wall identities of Sec.~\ref{sec:stationary-walls} are checked in \texttt{code/check\_new.py} with unrestricted symbolic profiles: $R=2Q$ for the comoving wall, flatness of $g_{2}/\mathcal N_{0}$, the curvature formula of Theorem~\ref{thm:logdiff}, the identity $\mathrm{Ric}=\tfrac12R\,g_{2}$ underlying Proposition~\ref{prop:conformal}, the surface-gravity formula of Eq.~\eqref{eq:kappa}, agreement of Eq.~\eqref{eq:chiXc} with Eq.~\eqref{eq:conformal-flow} for stationary $\chi$, flatness of the endpoint $\chi_{\infty}g_{2}$, and the initial lapse rate $\partial_{\lambda}\alpha|_{0}=-Q$ of Eq.~\eqref{eq:scalar-other-rates} in the planar case. The script \texttt{code/slab\_flow.py} solves Eq.~\eqref{eq:logdiff} for the positive sector by a conservative finite-volume discretisation in the variable $\log\mathcal N$, followed by stiff numerical integration in $\lambda$. For the subluminal run of Fig.~\ref{fig:sub}, the initial excess is $\mathcal M=0.5388\,R_{\rm b}$, its largest drift along the flow is $1.2\times10^{-8}\,R_{\rm b}$, consistent with the numerical integration accuracy, and the initial curvature agrees with $2Q$ to $0.35$ percent in the maximum norm, the difference being the finite-difference error at the walls. For the superluminal interior with the fluxes of Eq.~\eqref{eq:fluxes}, the integral of $\mathcal N$ follows the linear law of Eq.~\eqref{eq:extinction} to an absolute residual of $2.1\times10^{-8}\,R_{\rm b}$ up to $0.97\lambda_{\star}$; the computation is not continued through extinction.
 
-The supplied \texttt{asym.py} uses a comparison prefactor smaller than Eq.\,\eqref{eq:decay} by $\mathcal N_\infty$. This script is preserved unchanged, and the accompanying \texttt{diagnose\_verification.py} evaluates the manuscript coefficient separately. On the wider computational interval, the ratio of central curvature to Eq.\,\eqref{eq:decay} is approximately $0.96968$, $0.99687$ and $0.99968$ at the dimensionless parameters $10$, $100$ and $1000$, respectively. The shorter closed interval used for the supplied figure cannot test infinite-line asymptotics at arbitrarily late parameter values. The numerical evidence concerns the bounded stationary reduction and the stated flux prescription; it is not a nonlinear convergence proof, a construction of the superluminal exterior, or a result for spherical walls. The separate verification report records the finite-domain, caption and source-code discrepancies without altering the supplied equations or figure files.
+The asymptotic law of Eq.~\eqref{eq:decay} is tested by \texttt{code/asym.py} on the interval $|X_{*}|\le380\,R_{\rm b}$, wide enough that the diffusion length remains inside it. The ratio of the central curvature to Eq.~\eqref{eq:decay} is $0.970$, $0.997$, $0.9997$ and $0.9999$ at $\lambda/R_{\rm b}^{2}=10$, $100$, $1000$ and $3000$. The narrower interval of Fig.~\ref{fig:sub} is used only up to $\lambda=100\,R_{\rm b}^{2}$, before its no-flux boundaries influence the centre. These computations concern the bounded stationary reduction and the stated flux prescription; they are not a proof of nonlinear convergence, a construction of the superluminal exterior, or a result for spherical walls.
 
 \section{A nonradial viscous Burgers benchmark}
 \label{app:zhao-benchmark}\label{sec:zhao-benchmark}

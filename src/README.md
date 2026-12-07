@@ -15,7 +15,8 @@ The modules have the following roles:
 | Module | Role |
 | --- | --- |
 | [`verify_all_tensors.py`](verify_all_tensors.py) | Execute the calculation groups, check manuscript-label coverage, save expressions and residuals, and generate the LaTeX/PDF report. |
-| [`export_research_tables.py`](export_research_tables.py) | Export component/residual data and readable CSV/LaTeX summary tables from the audit packet and archived numerical diagnostics. |
+| [`export_research_tables.py`](export_research_tables.py) | Export component/residual data and readable CSV/LaTeX summary tables from the audit packet and recorded numerical diagnostics. |
+| [`build_submission.py`](build_submission.py) | Assemble the manuscript, vector figures and Appendix B code into `paper/submission.zip`. |
 | [`tensor_core.py`](tensor_core.py) | Coordinate metric differentiation, connection and curvature construction, contractions, adapted-frame transformations, and exact simplification. |
 | [`tensor_geometry_checks.py`](tensor_geometry_checks.py) | General shift, full curvature, planar geometry, conformal and stationary sectors, and representative spacetime examples. |
 | [`tensor_additional_checks.py`](tensor_additional_checks.py) | Foliation/projector identities, source compatibility, normal and shell geometry, and related supplementary calculations. |
@@ -44,7 +45,7 @@ python src/check_manuscript.py
 python src/check_examples.py
 ```
 
-`geom.py` supplies the original coordinate-curvature utilities. These scripts cover general and restricted shifts, conformal transformations, representative examples and the independent vector Burgers benchmark. Several original scripts print diagnostic results without raising exceptions; inspect their output. The consolidated driver evaluates its own residuals and fails on unsuccessful checks. Original printed equation numbers refer to the earlier manuscript snapshot; the label map is included in [`../paper/revision_report.md`](../paper/revision_report.md).
+`geom.py` supplies the original coordinate-curvature utilities. These scripts cover general and restricted shifts, conformal transformations, representative examples and the independent vector Burgers benchmark. Several original scripts print diagnostic results without raising exceptions; inspect their output. The consolidated driver evaluates its own residuals and fails on unsuccessful checks. Original printed equation numbers refer to the earlier manuscript snapshot; current label correspondence is recorded in [`../tables/equation_coverage.csv`](../tables/equation_coverage.csv).
 
 To retain the output of an auxiliary script, redirect it to a new log in `calculations/validation/`, for example:
 
@@ -59,14 +60,16 @@ The consolidated driver manages its own execution log; do not redirect it to the
 ```sh
 python src/slab_flow.py
 python src/figs.py
-python src/diagnose_verification.py
+python src/asym.py
 python src/create_figures.py
 ```
 
-`slab_flow.py` writes `data/slab_flow.json` (approximately 31.5 MB). `figs.py` reads that dataset. Both figure-generation scripts write PNG files at 300 dpi to `figures/generated/`, leaving the six canonical manuscript illustrations in `figures/` unchanged. `diagnose_verification.py` writes `numerical_metrics.json` and `wide_asym_metrics.json` to `calculations/validation/`; it also reruns the wider-domain calculation in `asym.py`. These numerical runs can take longer than the exact tensor checks.
+`slab_flow.py` writes `data/slab_flow.json` (approximately 31.5 MB), and `figs.py` reads that dataset. Both figure-generation scripts write PNG files at 300 dpi to `figures/generated/`, leaving the six PNG copies in `figures/` unchanged. The manuscript uses the original vector PDFs in `paper/figs/`. `asym.py` performs the wider-domain comparison using the manuscript coefficient directly. The optional research diagnostic `diagnose_verification.py` writes `numerical_metrics.json` and `wide_asym_metrics.json` to `calculations/validation/`; it is excluded from the submission package. The latest corrected wide-domain run does not constitute a rerun of the separate finite-domain slab dataset.
 
 ## Recorded qualifications
 
-The supplied `asym.py` comparison prefactor differs from the manuscript by a factor of the far-field Killing norm. That original comparison remains documented; the supplementary diagnostic evaluates the manuscript coefficient separately. Finite computational intervals, prescribed superluminal horizon fluxes and figure-caption discrepancies are recorded in [`../calculations/validation/VERIFICATION_REPORT_2026-12-07.md`](../calculations/validation/VERIFICATION_REPORT_2026-12-07.md) and the manuscript revision notes. Numerical evidence is not a nonlinear convergence proof.
+The corrected `asym.py` uses the coefficient in the manuscript decay law. The measured wider-domain curvature-to-prediction ratios are approximately 0.970, 0.997, 0.9997 and 0.9999 at flow parameters 10, 100, 1000 and 3000. Finite computational intervals and prescribed superluminal horizon fluxes remain explicit in the manuscript. Numerical evidence is not a nonlinear convergence proof.
+
+Create the submission package with `python src/build_submission.py` after building the current paper. The bundle uses `code/` for the scripts cited in Appendix B, whereas the research repository uses `src/`. It excludes the optional diagnostic script and historical reports.
 
 The original flat-space benchmark uses local code aliases: `f` is the manuscript amplitude psi, `W` is its radial speed V_B, and `a` is the constant angular vector c. The scalar finite-volume solver uses `W` for the positive Killing norm and `rho` for the tortoise coordinate. These local names do not denote relativistic matter or physical-time evolution.

@@ -1209,7 +1209,7 @@
     },
     {
       "label": "eq:jacobi-frame",
-      "line": 564,
+      "line": 562,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "49",
@@ -1220,7 +1220,7 @@
     },
     {
       "label": "eq:jacobi-equation",
-      "line": 573,
+      "line": 571,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "50",
@@ -1231,7 +1231,7 @@
     },
     {
       "label": "eq:tidal",
-      "line": 576,
+      "line": 574,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "51",
@@ -1242,7 +1242,7 @@
     },
     {
       "label": "eq:tidal-curvature",
-      "line": 578,
+      "line": 576,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "51a",
@@ -1253,7 +1253,7 @@
     },
     {
       "label": "eq:tidal-separation",
-      "line": 579,
+      "line": 577,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "51b",
@@ -1264,7 +1264,7 @@
     },
     {
       "label": "eq:forced-burgers",
-      "line": 589,
+      "line": 587,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "52",
@@ -1275,7 +1275,7 @@
     },
     {
       "label": "eq:translation-definition",
-      "line": 592,
+      "line": 590,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "53",
@@ -1286,7 +1286,7 @@
     },
     {
       "label": "eq:translation-ode",
-      "line": 594,
+      "line": 592,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "53a",
@@ -1297,7 +1297,7 @@
     },
     {
       "label": "eq:translation-integral",
-      "line": 595,
+      "line": 593,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "53b",
@@ -1308,7 +1308,7 @@
     },
     {
       "label": "eq:translated-chart",
-      "line": 601,
+      "line": 599,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "54",
@@ -1319,7 +1319,7 @@
     },
     {
       "label": "eq:translated-coordinates",
-      "line": 603,
+      "line": 601,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "54a",
@@ -1330,7 +1330,7 @@
     },
     {
       "label": "eq:translated-shift",
-      "line": 606,
+      "line": 604,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "54b",
@@ -1341,7 +1341,7 @@
     },
     {
       "label": "eq:translation-chain-rule",
-      "line": 616,
+      "line": 614,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "55",
@@ -1352,7 +1352,7 @@
     },
     {
       "label": "eq:remove-forcing",
-      "line": 619,
+      "line": 617,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "56",
@@ -1363,7 +1363,7 @@
     },
     {
       "label": "eq:remove-forcing-metric",
-      "line": 623,
+      "line": 621,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "56a",
@@ -1374,7 +1374,7 @@
     },
     {
       "label": "eq:remove-forcing-equation",
-      "line": 626,
+      "line": 624,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "56b",
@@ -1385,7 +1385,7 @@
     },
     {
       "label": "eq:chart-T",
-      "line": 633,
+      "line": 631,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "57",
@@ -1396,7 +1396,7 @@
     },
     {
       "label": "eq:chart-X",
-      "line": 634,
+      "line": 632,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "58",
@@ -1407,7 +1407,7 @@
     },
     {
       "label": "eq:chart-integrability-new",
-      "line": 637,
+      "line": 635,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "59",
@@ -1418,7 +1418,7 @@
     },
     {
       "label": "eq:chart-integrability-space",
-      "line": 639,
+      "line": 637,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "59a",
@@ -1429,7 +1429,7 @@
     },
     {
       "label": "eq:chart-integrability-time",
-      "line": 640,
+      "line": 638,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "59b",
@@ -1440,7 +1440,7 @@
     },
     {
       "label": "eq:chart-unit-det",
-      "line": 646,
+      "line": 644,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "60",
@@ -1451,7 +1451,7 @@
     },
     {
       "label": "eq:initial-profile-definition",
-      "line": 654,
+      "line": 652,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "61",
@@ -1462,7 +1462,7 @@
     },
     {
       "label": "eq:characteristics-main",
-      "line": 657,
+      "line": 655,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "62",
@@ -1473,7 +1473,7 @@
     },
     {
       "label": "eq:characteristic-position",
-      "line": 659,
+      "line": 657,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "62a",
@@ -1484,7 +1484,7 @@
     },
     {
       "label": "eq:characteristic-shift",
-      "line": 660,
+      "line": 658,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "62b",
@@ -1495,7 +1495,7 @@
     },
     {
       "label": "eq:characteristic-Jacobian",
-      "line": 662,
+      "line": 660,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "62c",
@@ -1506,7 +1506,7 @@
     },
     {
       "label": "eq:characteristic-chart-domain",
-      "line": 674,
+      "line": 672,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "63",
@@ -1517,7 +1517,7 @@
     },
     {
       "label": "eq:synchronous-main",
-      "line": 682,
+      "line": 680,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "64",
@@ -1528,7 +1528,7 @@
     },
     {
       "label": "eq:inertial-T",
-      "line": 689,
+      "line": 687,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "65",
@@ -1539,7 +1539,7 @@
     },
     {
       "label": "eq:inertial-X",
-      "line": 690,
+      "line": 688,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "66",
@@ -1550,7 +1550,7 @@
     },
     {
       "label": "eq:caustic-time",
-      "line": 699,
+      "line": 697,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "67",
@@ -1561,7 +1561,7 @@
     },
     {
       "label": "eq:rigid-profile-definition",
-      "line": 715,
+      "line": 713,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "68",
@@ -1572,7 +1572,7 @@
     },
     {
       "label": "eq:rigid-comoving-coordinate",
-      "line": 717,
+      "line": 715,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "68a",
@@ -1583,7 +1583,7 @@
     },
     {
       "label": "eq:rigid-even-profile",
-      "line": 719,
+      "line": 717,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "68b",
@@ -1594,7 +1594,7 @@
     },
     {
       "label": "eq:rigid-planar",
-      "line": 726,
+      "line": 724,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "69",
@@ -1605,7 +1605,7 @@
     },
     {
       "label": "eq:scalar-coframe",
-      "line": 749,
+      "line": 747,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "70",
@@ -1616,7 +1616,7 @@
     },
     {
       "label": "eq:scalar-aux",
-      "line": 757,
+      "line": 755,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "71",
@@ -1627,7 +1627,7 @@
     },
     {
       "label": "eq:scalar-Ricci",
-      "line": 768,
+      "line": 766,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "72",
@@ -1638,7 +1638,7 @@
     },
     {
       "label": "eq:scalar-R",
-      "line": 773,
+      "line": 771,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "73",
@@ -1649,7 +1649,7 @@
     },
     {
       "label": "eq:initial-Taylor",
-      "line": 781,
+      "line": 779,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "74",
@@ -1660,7 +1660,7 @@
     },
     {
       "label": "eq:scalar-hxx",
-      "line": 785,
+      "line": 783,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "75",
@@ -1671,7 +1671,7 @@
     },
     {
       "label": "eq:scalar-hxa",
-      "line": 786,
+      "line": 784,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "76",
@@ -1682,7 +1682,7 @@
     },
     {
       "label": "eq:scalar-hab",
-      "line": 787,
+      "line": 785,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "77",
@@ -1693,7 +1693,7 @@
     },
     {
       "label": "eq:scalar-other-rates",
-      "line": 795,
+      "line": 793,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "78",
@@ -1704,7 +1704,7 @@
     },
     {
       "label": "eq:radial-rates",
-      "line": 806,
+      "line": 804,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "79",
@@ -1715,7 +1715,7 @@
     },
     {
       "label": "eq:chiexp",
-      "line": 830,
+      "line": 828,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "80",
@@ -1726,7 +1726,7 @@
     },
     {
       "label": "eq:conformal-family",
-      "line": 845,
+      "line": 843,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "81",
@@ -1737,7 +1737,7 @@
     },
     {
       "label": "eq:conformal-Ricci",
-      "line": 852,
+      "line": 850,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "82",
@@ -1748,7 +1748,7 @@
     },
     {
       "label": "eq:conformal-flow",
-      "line": 857,
+      "line": 855,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "83",
@@ -1759,7 +1759,7 @@
     },
     {
       "label": "eq:explicit-box",
-      "line": 867,
+      "line": 865,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "84",
@@ -1770,7 +1770,7 @@
     },
     {
       "label": "eq:exact-shrinking",
-      "line": 876,
+      "line": 874,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "85",
@@ -1781,7 +1781,7 @@
     },
     {
       "label": "eq:exact-shrinking-R",
-      "line": 881,
+      "line": 879,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "86",
@@ -1792,7 +1792,7 @@
     },
     {
       "label": "eq:betac",
-      "line": 905,
+      "line": 903,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "87",
@@ -1803,18 +1803,18 @@
     },
     {
       "label": "eq:g2comoving",
-      "line": 910,
+      "line": 908,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "88",
-      "page": 23,
+      "page": 22,
       "category": "static",
       "role": "tensor_and_coordinate_identity",
       "coverage_group": "stationary_coordinate_reduction"
     },
     {
       "label": "eq:square",
-      "line": 916,
+      "line": 914,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "89",
@@ -1825,7 +1825,7 @@
     },
     {
       "label": "eq:tortoise",
-      "line": 921,
+      "line": 919,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "90",
@@ -1836,7 +1836,7 @@
     },
     {
       "label": "eq:Rslab",
-      "line": 926,
+      "line": 924,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "91",
@@ -1847,7 +1847,7 @@
     },
     {
       "label": "eq:Ndef",
-      "line": 934,
+      "line": 932,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "92",
@@ -1858,7 +1858,7 @@
     },
     {
       "label": "eq:logdiff",
-      "line": 940,
+      "line": 938,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "93",
@@ -1869,7 +1869,7 @@
     },
     {
       "label": "eq:chiXc",
-      "line": 944,
+      "line": 942,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "94",
@@ -1880,7 +1880,7 @@
     },
     {
       "label": "eq:mass",
-      "line": 966,
+      "line": 964,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "95",
@@ -1891,7 +1891,7 @@
     },
     {
       "label": "eq:decay",
-      "line": 972,
+      "line": 970,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "96",
@@ -1902,7 +1902,7 @@
     },
     {
       "label": "eq:kappa",
-      "line": 995,
+      "line": 993,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "97",
@@ -1913,7 +1913,7 @@
     },
     {
       "label": "eq:fluxes",
-      "line": 1010,
+      "line": 1008,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "98",
@@ -1924,7 +1924,7 @@
     },
     {
       "label": "eq:extinction",
-      "line": 1015,
+      "line": 1013,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "99",
@@ -1935,7 +1935,7 @@
     },
     {
       "label": "eq:vector-metric",
-      "line": 1039,
+      "line": 1037,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "100",
@@ -1946,7 +1946,7 @@
     },
     {
       "label": "eq:vector-gradient",
-      "line": 1048,
+      "line": 1046,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "101",
@@ -1957,18 +1957,18 @@
     },
     {
       "label": "eq:vector-material",
-      "line": 1057,
+      "line": 1055,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "102",
-      "page": 28,
+      "page": 27,
       "category": "generalshift",
       "role": "definition_and_differential_identity",
       "coverage_group": "general_vector_kinematics"
     },
     {
       "label": "eq:vector-coordinate-acceleration",
-      "line": 1064,
+      "line": 1062,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "103",
@@ -1979,7 +1979,7 @@
     },
     {
       "label": "eq:vector-ricci",
-      "line": 1076,
+      "line": 1074,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "104",
@@ -1990,7 +1990,7 @@
     },
     {
       "label": "eq:vector-ricci-traces",
-      "line": 1083,
+      "line": 1081,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "105",
@@ -2001,7 +2001,7 @@
     },
     {
       "label": "eq:vector-raychaudhuri",
-      "line": 1090,
+      "line": 1088,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "106",
@@ -2012,7 +2012,7 @@
     },
     {
       "label": "eq:vector-shear-ricci",
-      "line": 1096,
+      "line": 1094,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "107",
@@ -2023,18 +2023,18 @@
     },
     {
       "label": "eq:vector-evolved-adm",
-      "line": 1105,
+      "line": 1103,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "108",
-      "page": 29,
+      "page": 28,
       "category": "geometry",
       "role": "definition_and_constructive_identity",
       "coverage_group": "metric_conventions"
     },
     {
       "label": "eq:vector-initial-flow",
-      "line": 1118,
+      "line": 1116,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "109",
@@ -2045,7 +2045,7 @@
     },
     {
       "label": "eq:vector-fixed-system",
-      "line": 1131,
+      "line": 1129,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "110",
@@ -2056,7 +2056,7 @@
     },
     {
       "label": "eq:vector-gradient-acceleration",
-      "line": 1142,
+      "line": 1140,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "111",
@@ -2067,7 +2067,7 @@
     },
     {
       "label": "eq:vector-acceleration-ricci",
-      "line": 1151,
+      "line": 1149,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "112",
@@ -2078,7 +2078,7 @@
     },
     {
       "label": "eq:vector-burgers-rank-condition",
-      "line": 1163,
+      "line": 1161,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "113",
@@ -2089,7 +2089,7 @@
     },
     {
       "label": "eq:vector-riemann-projections",
-      "line": 1174,
+      "line": 1172,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "114",
@@ -2100,7 +2100,7 @@
     },
     {
       "label": "eq:vector-burgers-counterexample",
-      "line": 1182,
+      "line": 1180,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "115",
@@ -2111,7 +2111,7 @@
     },
     {
       "label": "eq:vector-counterexample-curvature",
-      "line": 1190,
+      "line": 1188,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "116",
@@ -2122,7 +2122,7 @@
     },
     {
       "label": "eq:vector-kasner",
-      "line": 1197,
+      "line": 1195,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "117",
@@ -2133,18 +2133,18 @@
     },
     {
       "label": "eq:vector-schwarzschild-pg",
-      "line": 1206,
+      "line": 1204,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "118",
-      "page": 31,
+      "page": 30,
       "category": "examples",
       "role": "exact_tensor_example",
       "coverage_group": "vacuum_examples"
     },
     {
       "label": "eq:vector-localisation-identity",
-      "line": 1214,
+      "line": 1212,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "119",
@@ -2155,7 +2155,7 @@
     },
     {
       "label": "eq:RH",
-      "line": 1228,
+      "line": 1226,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "120",
@@ -2166,7 +2166,7 @@
     },
     {
       "label": "eq:shock-induced",
-      "line": 1237,
+      "line": 1235,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "121",
@@ -2177,7 +2177,7 @@
     },
     {
       "label": "eq:shock-acceleration",
-      "line": 1245,
+      "line": 1243,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "122",
@@ -2188,7 +2188,7 @@
     },
     {
       "label": "eq:shell-geometry",
-      "line": 1248,
+      "line": 1246,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": true,
       "number": "123",
@@ -2199,7 +2199,7 @@
     },
     {
       "label": "eq:shell-induced-definition",
-      "line": 1251,
+      "line": 1249,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "123a",
@@ -2210,7 +2210,7 @@
     },
     {
       "label": "eq:shell-normal-definition",
-      "line": 1252,
+      "line": 1250,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "123b",
@@ -2221,7 +2221,7 @@
     },
     {
       "label": "eq:shell-curvature-definition",
-      "line": 1260,
+      "line": 1258,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "124",
@@ -2232,7 +2232,7 @@
     },
     {
       "label": "eq:israel",
-      "line": 1267,
+      "line": 1265,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "125",
@@ -2243,7 +2243,7 @@
     },
     {
       "label": "eq:surface-pressure",
-      "line": 1274,
+      "line": 1272,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "126",
@@ -2254,7 +2254,7 @@
     },
     {
       "label": "eq:inverse-metric-app",
-      "line": 1320,
+      "line": 1318,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "127",
@@ -2265,7 +2265,7 @@
     },
     {
       "label": "eq:frame-transform-app",
-      "line": 1329,
+      "line": 1327,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "128",
@@ -2276,18 +2276,18 @@
     },
     {
       "label": "eq:full-Einstein-app",
-      "line": 1340,
+      "line": 1338,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "129",
-      "page": 35,
+      "page": 34,
       "category": "onecomponent",
       "role": "tensor_identity",
       "coverage_group": "one_shift_ricci_einstein"
     },
     {
       "label": "eq:adm-component-identities",
-      "line": 1348,
+      "line": 1346,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "130",
@@ -2298,7 +2298,7 @@
     },
     {
       "label": "eq:shift-rate-proof",
-      "line": 1353,
+      "line": 1351,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "131",
@@ -2309,7 +2309,7 @@
     },
     {
       "label": "eq:lapse-rate-proof",
-      "line": 1358,
+      "line": 1356,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "132",
@@ -2320,7 +2320,7 @@
     },
     {
       "label": "eq:planar-invariants-app",
-      "line": 1366,
+      "line": 1364,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "133",
@@ -2331,18 +2331,18 @@
     },
     {
       "label": "eq:zhao-burgers",
-      "line": 1399,
+      "line": 1397,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "134",
-      "page": 37,
+      "page": 36,
       "category": "benchmark",
       "role": "auxiliary_flat_space_pde_and_curvature",
       "coverage_group": "zhao_benchmark"
     },
     {
       "label": "eq:zhao-seed",
-      "line": 1406,
+      "line": 1404,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "135",
@@ -2353,7 +2353,7 @@
     },
     {
       "label": "eq:zhao-steady-check",
-      "line": 1411,
+      "line": 1409,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "136",
@@ -2364,7 +2364,7 @@
     },
     {
       "label": "eq:zhao-perturbation",
-      "line": 1420,
+      "line": 1418,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "137",
@@ -2375,7 +2375,7 @@
     },
     {
       "label": "eq:zhao-div-curl",
-      "line": 1432,
+      "line": 1430,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "138",
@@ -2386,7 +2386,7 @@
     },
     {
       "label": "eq:zhao-two-convective",
-      "line": 1441,
+      "line": 1439,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "139",
@@ -2397,7 +2397,7 @@
     },
     {
       "label": "eq:zhao-vector-laplacian",
-      "line": 1447,
+      "line": 1445,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "140",
@@ -2408,29 +2408,29 @@
     },
     {
       "label": "eq:zhao-linear-amplitude",
-      "line": 1453,
+      "line": 1451,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "141",
-      "page": 38,
+      "page": 37,
       "category": "benchmark",
       "role": "auxiliary_flat_space_pde_and_curvature",
       "coverage_group": "zhao_benchmark"
     },
     {
       "label": "eq:zhao-simplified-amplitude",
-      "line": 1459,
+      "line": 1457,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "142",
-      "page": 38,
+      "page": 37,
       "category": "benchmark",
       "role": "auxiliary_flat_space_pde_and_curvature",
       "coverage_group": "zhao_benchmark"
     },
     {
       "label": "eq:zhao-ricci-projection",
-      "line": 1468,
+      "line": 1466,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "143",
@@ -2441,7 +2441,7 @@
     },
     {
       "label": "eq:zhao-seed-ricci",
-      "line": 1481,
+      "line": 1479,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "144",
@@ -2452,7 +2452,7 @@
     },
     {
       "label": "eq:zhao-quadratic",
-      "line": 1490,
+      "line": 1488,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "145",

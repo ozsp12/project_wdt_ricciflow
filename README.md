@@ -6,9 +6,9 @@ Research repository for the study of Ricci flow, the Alcubierre metric, and scal
 
 **Osvaldo L. Santos-Pereira — Ricci Flow and Burgers Dynamics in Alcubierre Warp Geometry: A Pedagogical Study.**
 
-[Manuscript PDF](paper/ricci_flow_alcubierre.pdf) · [LaTeX source](paper/ricci_flow_alcubierre.tex) · [Bibliography](paper/references.bib) · [Revision report](paper/revision_report.md)
+[Manuscript PDF](paper/ricci_flow_alcubierre.pdf) · [LaTeX source](paper/ricci_flow_alcubierre.tex) · [Bibliography](paper/references.bib) · [Submission package](paper/submission.zip) · [Paper guide](paper/README.md)
 
-The manuscript treats the smooth planar vacuum sector, conformal closure, stationary subluminal and superluminal walls, and the full three-component shift sector. Numerical qualifications and outstanding caption and convention issues remain explicit in the revision report. In particular, numerical evidence is distinguished from a nonlinear convergence proof, and the superluminal interior calculation uses a prescribed horizon-flux condition.
+The manuscript treats the smooth planar vacuum sector, conformal closure, stationary subluminal and superluminal walls, and the full three-component shift sector. Captions, Cartan conventions and notation are corrected in the manuscript source. Numerical evidence remains distinct from a nonlinear convergence proof, and the superluminal interior calculation uses a prescribed horizon-flux condition.
 
 ## Repository structure
 
@@ -17,12 +17,12 @@ The output directories are directly at the repository root. Calculation reports 
 | Location | Contents |
 | --- | --- |
 | [`src/`](src/) | Tensor-calculus engine, exact verification modules, numerical solvers, and figure-generation scripts. |
-| [`figures/`](figures/) | The six canonical manuscript illustrations as 300 dpi PNG files; regenerated PNGs go to `figures/generated/`. |
+| [`figures/`](figures/) | The six manuscript illustrations as 300 dpi PNG copies; regenerated PNGs go to `figures/generated/`. |
 | [`data/`](data/) | Machine-readable tensor components and exact residuals as CSV, plus generated simulation datasets. |
 | [`tables/`](tables/) | Verification and coverage summaries, numerical diagnostic tables, CSV/LaTeX exports, and a compiled table collection. |
 | [`calculations/`](calculations/) | Detailed LaTeX/PDF calculation reports, complete JSON audit records, source hashes, and execution logs. |
 | [`calculations/validation/`](calculations/validation/) | Archived verification logs, numerical diagnostics, and earlier validation reports. |
-| [`paper/`](paper/) | Current manuscript PDF, complete LaTeX source, bibliography, and revision notes. |
+| [`paper/`](paper/) | Current manuscript PDF, LaTeX source, bibliography, vector illustrations in `paper/figs/`, and the submission package. |
 
 All project documentation and source-code comments are maintained in English. This follows the Krasnikov project convention: detailed reports in `calculations/`, machine-readable components in `data/`, readable summaries in `tables/`, and PNG illustrations in `figures/`.
 
@@ -41,7 +41,7 @@ The command recomputes the tensor checks and exports the component data and summ
 
 [Verification table](tables/verification_summary.csv) · [Coverage summary](tables/coverage_summary.csv) · [Numerical diagnostics](tables/numerical_diagnostics.csv) · [Asymptotic comparison](tables/asymptotic_comparison.csv) · [Tables PDF](tables/results_tables.pdf) · [Tensor components CSV](data/tensor_components.csv) · [Residuals CSV](data/tensor_residuals.csv)
 
-The numerical tables export archived diagnostics from `calculations/validation/`; exporting them does not rerun the simulations. The asymptotic comparison labels the original finite domain and wider-domain calculation separately, including the boundary-affected late-flow ratio. The parameter `lambda` is the Ricci-flow parameter, not physical time.
+The numerical tables export recorded diagnostics from `calculations/validation/`; exporting them does not rerun the simulations. The finite-domain metrics retain their recorded run, while the wider-domain comparison has been rerun with the corrected asymptotic coefficient. The two domains remain separate, including the boundary-affected late-flow ratio of the finite interval. The parameter `lambda` is the Ricci-flow parameter, not physical time.
 
 The report exposes the component expressions as well as their residuals: forty lower-index-symmetric Christoffel slots, twenty algebraically independent Riemann components, and ten independent components of each symmetric Ricci and Einstein tensor, followed by the supplementary geometric, source, flow, chart and junction calculations. The JSON additionally contains complete component tables, including symmetry-related entries. Each calculation group records its assumptions and the manuscript labels it addresses. The driver returns a nonzero exit code if an exact residual is nonzero or a displayed tensor calculation lacks a mapped certificate.
 
@@ -51,9 +51,9 @@ The implementation is split between the [coordinate tensor engine](src/tensor_co
 
 ## Numerical evolution and figures
 
-The numerical workflow and the original auxiliary checks are documented in [`src/README.md`](src/README.md). Simulation data go to `data/`, numerical diagnostic records go to `calculations/validation/`, and both figure generators write PNG files at 300 dpi to `figures/generated/`. The six canonical figures used by the paper remain in `figures/`.
+The numerical workflow and the original auxiliary checks are documented in [`src/README.md`](src/README.md). Simulation data go to `data/`, numerical diagnostic records go to `calculations/validation/`, and both figure generators write PNG files at 300 dpi to `figures/generated/`. PNG copies of the six manuscript illustrations remain in `figures/`; the corrected manuscript uses the original vector PDFs in `paper/figs/`.
 
-The supplied `asym.py` retains its documented comparison-prefactor issue. The supplementary diagnostic evaluates the manuscript coefficient separately. The finite computational intervals, conditional superluminal fluxes, and caption qualifications are described in the [numerical verification report](calculations/validation/VERIFICATION_REPORT_2026-12-07.md).
+The corrected [`src/asym.py`](src/asym.py) compares directly with the manuscript coefficient. Its wider-domain run gives curvature-to-prediction ratios of approximately 0.970, 0.997, 0.9997 and 0.9999 at flow parameters 10, 100, 1000 and 3000. The finite computational intervals and prescribed superluminal fluxes retain the limitations stated in the manuscript.
 
 ## Building the paper
 
@@ -67,7 +67,7 @@ pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_alcubierre.tex
 pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_alcubierre.tex
 ```
 
-The manuscript reads its PNG illustrations from `../figures/`.
+The manuscript reads its vector PDF illustrations from `figs/`. Build the journal source package from the repository root with `python src/build_submission.py`; see [`paper/README.md`](paper/README.md). The package omits the supplementary diagnostic script and historical verification reports.
 
 ## About the author
 

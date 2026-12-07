@@ -1,8 +1,8 @@
-"""Supplementary diagnostics; leaves all supplied scripts unchanged.
+"""Supplementary diagnostics for the stationary-wall computations.
 
-Run slab_flow.py first, then run this script. It reads slab_flow.json and reruns
-asym.py on its wider domain; the original printed prediction is deliberately
-retained, followed by comparison with Eq. (decay)'s correct coefficient.
+Run slab_flow.py first, then run this script. It reads data/slab_flow.json and
+runs asym.py on the wider domain, using the manuscript coefficient in Eq.
+(decay) for both the printed and full-precision comparisons.
 """
 from pathlib import Path
 import json
@@ -47,9 +47,11 @@ for target in [1, 10, 100, 1000]:
 (results / 'numerical_metrics.json').write_text(json.dumps(summary, indent=2))
 print('FINITE-DOMAIN METRICS')
 print(json.dumps(summary, indent=2))
-print('ORIGINAL asym.py OUTPUT (its prediction has a factor Ninf error)')
+print('WIDE-DOMAIN asym.py OUTPUT (manuscript Eq. (decay))')
 ns = runpy.run_path(str(root / 'asym.py'))
 rho, sol, h = ns['rho'], ns['s'], ns['h']
+if not np.array_equal(sol.t, ns['lam']) or not np.all(np.isfinite(sol.y)) or np.any(sol.y <= 0):
+    raise RuntimeError('Wide-domain solve did not complete at all requested flow parameters with a finite positive Killing norm.')
 rows = []
 for k in range(1, len(ns['lam'])):
     flow_parameter = float(ns['lam'][k])
@@ -64,5 +66,5 @@ for k in range(1, len(ns['lam'])):
     })
 wide = {'M': ns['M'], 'Ninf': ns['Ninf'], 'rows': rows}
 (results / 'wide_asym_metrics.json').write_text(json.dumps(wide, indent=2))
-print('COMPARISON WITH THE UNCHANGED MANUSCRIPT Eq. (decay)')
+print('FULL-PRECISION COMPARISON WITH MANUSCRIPT Eq. (decay)')
 print(json.dumps(wide, indent=2))

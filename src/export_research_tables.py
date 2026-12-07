@@ -202,7 +202,7 @@ def export_tables(packet: dict[str, Any], root: str | Path) -> dict[str, int]:
                                 'R_centre': row['R_centre'], 'R_max': row['R_max'],
                                 'predicted_correct': row['predicted_correct'],
                                 'ratio_correct': row['ratio_correct'], 'source': WIDE_SOURCE,
-                                'note': 'Manuscript heat-linearisation coefficient, not the erroneous prefactor retained in the archived asym.py; numerical evidence is not a nonlinear convergence proof.'})
+                                'note': 'Corrected manuscript heat-linearisation coefficient; numerical evidence is not a nonlinear convergence proof.'})
 
     datasets = {
         'verification_summary': (table_dir, ['code', 'id', 'title', 'scalar_residuals', 'failed_residuals', 'status'], summary_rows),

@@ -52,7 +52,7 @@ C26 & Fourier growth and the intrinsic flat spatial flow & 10 & PASS\\
 C27 & Conditional flux balance and linearised decay coefficient & 6 & PASS\\
 C28 & Nonradial vector Burgers: explicit Cartesian components & 43 & PASS\\
 \bottomrule\end{longtable}
-The software versions are Python 3.12.16 and SymPy 1.14.0. The manuscript input is identified by SHA-256 \nolinkurl{e72f09c017a5a3bc36ef0e67830f2a4927cae512302c2251c1e9bc3a1e3832be}. The calculation source hashes are recorded in the JSON manifest.
+The software versions are Python 3.12.16 and SymPy 1.14.0. The manuscript input is identified by SHA-256 \nolinkurl{b648a9d8acc5943e689c74e7604556300cddcedb6cb36898f1f05c5fd8c7ee8c}. The calculation source hashes are recorded in the JSON manifest.
 
 \section{Notation for component output}
 Repeated arguments of undefined field functions are suppressed in the component displays. Their full argument signatures remain in the JSON expressions and are listed here. The notation $\partial_{t x}\beta$ means the mixed derivative $\partial_t\partial_x\beta$, and repeated derivative indices indicate repeated coordinate differentiation. An indexed bracket around a matrix expression denotes its row and column in the declared coordinate or orthonormal-frame order. The normal frame is $(n,\partial_x,\partial_y,\partial_z)$ unless a different chart is explicitly stated. There are forty connection slots symmetric in the two lower indices, ten independent components of each symmetric rank-two tensor, and twenty independent algebraic Riemann components in four dimensions. The complete Riemann table and its first Bianchi residuals are included in the machine-readable output.
@@ -3536,13 +3536,13 @@ Exactly 10 scalar residual evaluations have status PASS. All individual residual
 The computed components and auxiliary quantities are given in Eqs.~\eqref{out:flow_fourier:0}--\eqref{out:flow_fourier:10}.
 
 \begin{align}
-\operatorname{k}&=e^{\lambda \omega^{2}} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{i \omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}\label{out:flow_fourier:0}
+\operatorname{k}&=e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{\lambda \varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \varpi}\label{out:flow_fourier:0}
 \end{align}
 \begin{align}
-\partial_\lambda k&=\omega^{2} e^{\lambda \omega^{2}} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{i \omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}\nonumber\\
-&\quad{}- p_{x}^{2} e^{\lambda \omega^{2}} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{i \omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}\nonumber\\
-&\quad{}- p_{y}^{2} e^{\lambda \omega^{2}} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{i \omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}\nonumber\\
-&\quad{}- p_{z}^{2} e^{\lambda \omega^{2}} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{i \omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}\label{out:flow_fourier:1}
+\partial_\lambda k&=\varpi^{2} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{\lambda \varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \varpi}\nonumber\\
+&\quad{}- p_{x}^{2} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{\lambda \varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \varpi}\nonumber\\
+&\quad{}- p_{y}^{2} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{\lambda \varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \varpi}\nonumber\\
+&\quad{}- p_{z}^{2} e^{- \lambda p_{x}^{2}} e^{- \lambda p_{y}^{2}} e^{- \lambda p_{z}^{2}} e^{\lambda \varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \varpi}\label{out:flow_fourier:1}
 \end{align}
 \begin{align}
 \left[{}^{(3)}R_{ij}\right]_{0,0}&=0\label{out:flow_fourier:2}
@@ -3587,29 +3587,26 @@ The manuscript correspondence is indexed in Section~\ref{sec:coverage}, under ca
 Exactly 6 scalar residual evaluations have status PASS. All individual residuals and their names are retained in the JSON output.
 
 
-The computed components and auxiliary quantities are given in Eqs.~\eqref{out:flow_conditional_mass_asymptotic:0}--\eqref{out:flow_conditional_mass_asymptotic:6}.
+The computed components and auxiliary quantities are given in Eqs.~\eqref{out:flow_conditional_mass_asymptotic:0}--\eqref{out:flow_conditional_mass_asymptotic:5}.
 
 \begin{align}
-\operatorname{D}&=\frac{1}{N_{infty}}\label{out:flow_conditional_mass_asymptotic:0}
+\delta&=\frac{M \sqrt{N_{infty}} e^{- \frac{N_{infty} X^{2}}{4 \lambda}}}{2 \sqrt{\pi} \sqrt{\lambda}}\label{out:flow_conditional_mass_asymptotic:0}
 \end{align}
 \begin{align}
-\delta&=\frac{M \sqrt{N_{infty}} e^{- \frac{N_{infty} X^{2}}{4 \lambda}}}{2 \sqrt{\pi} \sqrt{\lambda}}\label{out:flow_conditional_mass_asymptotic:1}
+R_{\mathrm{lin}}(\lambda,0)&=\frac{M}{4 \sqrt{\pi} \sqrt{N_{infty}} \lambda^{\frac{3}{2}}}\label{out:flow_conditional_mass_asymptotic:1}
 \end{align}
 \begin{align}
-R_{\mathrm{lin}}(\lambda,0)&=\frac{M}{4 \sqrt{\pi} \sqrt{N_{infty}} \lambda^{\frac{3}{2}}}\label{out:flow_conditional_mass_asymptotic:2}
-\end{align}
-\begin{align}
-\int_{\mathbb R}\delta\,dX&=M\label{out:flow_conditional_mass_asymptotic:3}
+\int_{\mathbb R}\delta\,dX&=M\label{out:flow_conditional_mass_asymptotic:2}
 \end{align}
 \begin{align}
 I(\lambda)&=L_{h}- 2 \kappa_{minus} \lambda\nonumber\\
-&\quad{}- 2 \kappa_{plus} \lambda\label{out:flow_conditional_mass_asymptotic:4}
+&\quad{}- 2 \kappa_{plus} \lambda\label{out:flow_conditional_mass_asymptotic:3}
 \end{align}
 \begin{align}
-\lambda_\star&=\frac{L_{h}}{2 \kappa_{minus} + 2 \kappa_{plus}}\label{out:flow_conditional_mass_asymptotic:5}
+\lambda_\star&=\frac{L_{h}}{2 \kappa_{minus} + 2 \kappa_{plus}}\label{out:flow_conditional_mass_asymptotic:4}
 \end{align}
 \begin{align}
-\chi&=e^{- \int\limits_{0}^{\lambda} R_{seed}\, d\lambda}\label{out:flow_conditional_mass_asymptotic:6}
+\chi&=e^{- \int\limits_{0}^{\lambda} R_{seed}\, d\lambda}\label{out:flow_conditional_mass_asymptotic:5}
 \end{align}
 Scope: This does not prove nonlinear convergence, supply horizon fluxes from an exterior solution, or establish smooth continuation through extinction.
 

@@ -1,26 +1,27 @@
 {
   "schema_version": 1,
   "metadata": {
-    "generated_utc": "2026-12-07T21:28:22.578206+00:00",
+    "generated_utc": "2026-12-07T22:38:04.637097+00:00",
     "python": "3.12.16",
     "sympy": "1.14.0",
-    "elapsed_seconds": 34.37611104000098,
-    "manuscript_sha256": "e72f09c017a5a3bc36ef0e67830f2a4927cae512302c2251c1e9bc3a1e3832be",
+    "elapsed_seconds": 34.98759050099761,
+    "manuscript_sha256": "b648a9d8acc5943e689c74e7604556300cddcedb6cb36898f1f05c5fd8c7ee8c",
     "source_sha256": {
-      "asym.py": "2c2a8e165fdb1a627d6eea01c915ce6bc1159201fe8d524d65bce40e9f1e6f24",
+      "asym.py": "6f36bf57661070798cbda43bbcf794d100bb39a4f57ff04079d30842ebee5fc9",
+      "build_submission.py": "66336221ff171b62b3a2fe002f3a9295c3f7a93031e4541d9706656c424991f8",
       "check_examples.py": "be783bff7d67dd198070772b6deb40d2d0b8b5365da4c3ddb8cac48ad2b30c4e",
       "check_manuscript.py": "66bee2feda1c0fc09f62d23321384388a647695ba55a02eee4c7b455fcc89dd1",
       "check_new.py": "196959821e3945a224db525327d3399b6839007faa11868b464f8d733e5a8c72",
       "create_figures.py": "eaa405a38a37df7b65df25a130481f662c22a23790d13d6a8f5c74793164a25d",
-      "diagnose_verification.py": "17606d2d1136afb0fa6c67770e188ec1762c8bd838f267e7aac78515a2315315",
-      "export_research_tables.py": "08344a508e482ebcb271c29b81d913f3af1249f489ea83ccd77ec8198302c595",
+      "diagnose_verification.py": "3243a4c06f1219097c33b7792cb127c1ccde20c933407890032be826d2d9f857",
+      "export_research_tables.py": "4ab218c3912648bdbfff24c505593afa84679a1fb4fc00ac042c53b13000fa1a",
       "figs.py": "ea2c415c0d6a1e39bd840a6e1ce61b6b7b3ec7afae1b69c54beb399dd083d0fe",
       "geom.py": "44349ecb85b56bb991405b38cf985e5d249b32090cd68de7ed4a72968386ab5e",
       "slab_flow.py": "31d7f6c284f40d4849d9ae6571e7b354f00486a3dcc3880a3bb37aad6d788051",
       "symbolic_verification.py": "f062c323e526c87ca84bee50c0819bfa5f603ee2f8bcea2a213eeff98956aa87",
       "tensor_additional_checks.py": "6436b2f8c525efdcc2be034534751aa075c7d74dad5bfed8c632369814d9415e",
       "tensor_core.py": "567e95a52f143903ba06cd9e7d6011740674d49e88d60bda88491d544e8d7be1",
-      "tensor_flow_checks.py": "74a6e169a774fe99e29a848e22033bdead9c181c22123a9a5339139304eb8b4a",
+      "tensor_flow_checks.py": "d70ede5e3e7895392e9392c111424ed8252addeac81cecc50f9b5d1297c98f7b",
       "tensor_geometry_checks.py": "494e021b32ef81226d49a92b6444701cd4b4da338b49ea3f77d8552e3d0b540a",
       "verify_all_tensors.py": "0a24050d0237012850441f1ed080d75c30165801f3e694d4ac2793e9d86ae21b",
       "verify_zhao_benchmark.py": "32fe6d80abd02882f5f850e3d99335ff03f6be29ce7d5ac9488ca501f2d9a1da"
@@ -9512,7 +9513,7 @@
           "name": "\\beta_y",
           "index": null,
           "expression": "y*v_s(t)*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))/sqrt(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Symbol('y', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
+          "srepr": "Mul(Symbol('y', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
           "latex": "\\frac{y v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}}{\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}}",
           "latex_lines": [
             "\\frac{y v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}}{\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}}"
@@ -9522,7 +9523,7 @@
           "name": "\\beta_z",
           "index": null,
           "expression": "z*v_s(t)*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))/sqrt(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Symbol('z', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
+          "srepr": "Mul(Symbol('z', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
           "latex": "\\frac{z v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}}{\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}}",
           "latex_lines": [
             "\\frac{z v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}}{\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}}"
@@ -9532,7 +9533,7 @@
           "name": "\\partial_\\lambda h_{yy}\\vert_0",
           "index": null,
           "expression": "-y**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
+          "srepr": "Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
           "latex": "- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}",
           "latex_lines": [
             "- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}^{2}}{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}"
@@ -9542,7 +9543,7 @@
           "name": "\\partial_\\lambda h_{zz}\\vert_0",
           "index": null,
           "expression": "-z**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
+          "srepr": "Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
           "latex": "- \\frac{z^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}",
           "latex_lines": [
             "- \\frac{z^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}^{2}}{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}"
@@ -9552,7 +9553,7 @@
           "name": "\\mathcal E",
           "index": null,
           "expression": "(-y**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2) - z**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2))/(32*pi)",
-          "srepr": "Mul(Rational(1, 32), Pow(pi, Integer(-1)), Add(Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2))), Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))))",
+          "srepr": "Mul(Rational(1, 32), Pow(pi, Integer(-1)), Add(Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2))), Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))))",
           "latex": "\\frac{- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} - \\frac{z^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}}{32 \\pi}",
           "latex_lines": [
             "- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}^{2}}{32 \\pi x^{2} - 64 \\pi x x_{s} + 32 \\pi y^{2} + 32 \\pi z^{2} + 32 \\pi \\left(x_{s}\\right)^{2}}",
@@ -15217,7 +15218,7 @@
           "name": "beta_y",
           "index": null,
           "expression": "y*v_s(t)*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))/sqrt(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Symbol('y', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
+          "srepr": "Mul(Symbol('y', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
           "latex": "\\frac{y v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}}{\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}}",
           "latex_lines": [
             "\\frac{y v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}}{\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}}"
@@ -15227,7 +15228,7 @@
           "name": "beta_z",
           "index": null,
           "expression": "z*v_s(t)*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))/sqrt(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Symbol('z', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
+          "srepr": "Mul(Symbol('z', real=True), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(-1, 2)), Function('v_s')(Symbol('t', real=True)), Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))))",
           "latex": "\\frac{z v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}}{\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}}",
           "latex_lines": [
             "\\frac{z v_{s} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}}{\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}}"
@@ -15237,7 +15238,7 @@
           "name": "Eulerian_energy",
           "index": null,
           "expression": "(-y**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2) - z**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2))/(32*pi)",
-          "srepr": "Mul(Rational(1, 32), Pow(pi, Integer(-1)), Add(Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2))), Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))))",
+          "srepr": "Mul(Rational(1, 32), Pow(pi, Integer(-1)), Add(Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2))), Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))))",
           "latex": "\\frac{- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} - \\frac{z^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}}{32 \\pi}",
           "latex_lines": [
             "- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}^{2}}{32 \\pi x^{2} - 64 \\pi x x_{s} + 32 \\pi y^{2} + 32 \\pi z^{2} + 32 \\pi \\left(x_{s}\\right)^{2}}",
@@ -15248,7 +15249,7 @@
           "name": "initial_h_yy_rate",
           "index": null,
           "expression": "-y**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
+          "srepr": "Mul(Integer(-1), Pow(Symbol('y', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
           "latex": "- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}",
           "latex_lines": [
             "- \\frac{y^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}^{2}}{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}"
@@ -15258,7 +15259,7 @@
           "name": "initial_h_zz_rate",
           "index": null,
           "expression": "-z**2*v_s(t)**2*Subs(Derivative(f(_xi_1), _xi_1), _xi_1, sqrt(y**2 + z**2 + (x - x_s(t))**2))**2/(y**2 + z**2 + (x - x_s(t))**2)",
-          "srepr": "Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Dummy('xi_1', dummy_index=8057675886780780037), Integer(1))), Tuple(Dummy('xi_1', dummy_index=8057675886780780037)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
+          "srepr": "Mul(Integer(-1), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Integer(-1)), Pow(Function('v_s')(Symbol('t', real=True)), Integer(2)), Pow(Subs(Derivative(Function('f')(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905), Integer(1))), Tuple(Dummy('xi_1', dummy_index=-3229023340348698905)), Tuple(Pow(Add(Pow(Symbol('y', real=True), Integer(2)), Pow(Symbol('z', real=True), Integer(2)), Pow(Add(Symbol('x', real=True), Mul(Integer(-1), Function('x_s')(Symbol('t', real=True)))), Integer(2))), Rational(1, 2)))), Integer(2)))",
           "latex": "- \\frac{z^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}} }}^{2}}{y^{2} + z^{2} + \\left(x - x_{s}\\right)^{2}}",
           "latex_lines": [
             "- \\frac{z^{2} \\left(v_{s}\\right)^{2} \\left. \\partial_{\\xi_{1}} f \\right|_{\\substack{ \\xi_{1}=\\sqrt{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}} }}^{2}}{x^{2} - 2 x x_{s} + y^{2} + z^{2} + \\left(x_{s}\\right)^{2}}"
@@ -19525,24 +19526,24 @@
         {
           "name": "k",
           "index": null,
-          "expression": "exp(lambda*(omega**2 - p_x**2 - p_y**2 - p_z**2) + I*(omega*t + p_x*x + p_y*y + p_z*z))",
-          "srepr": "exp(Add(Mul(Symbol('lambda', real=True), Add(Pow(Symbol('omega', real=True), Integer(2)), Mul(Integer(-1), Pow(Symbol('p_x', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_y', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_z', real=True), Integer(2))))), Mul(I, Add(Mul(Symbol('omega', real=True), Symbol('t', real=True)), Mul(Symbol('p_x', real=True), Symbol('x', real=True)), Mul(Symbol('p_y', real=True), Symbol('y', real=True)), Mul(Symbol('p_z', real=True), Symbol('z', real=True))))))",
-          "latex": "e^{\\lambda \\left(\\omega^{2} - p_{x}^{2} - p_{y}^{2} - p_{z}^{2}\\right) + i \\left(\\omega t + p_{x} x + p_{y} y + p_{z} z\\right)}",
+          "expression": "exp(lambda*(-p_x**2 - p_y**2 - p_z**2 + varpi**2) + I*(p_x*x + p_y*y + p_z*z + t*varpi))",
+          "srepr": "exp(Add(Mul(Symbol('lambda', real=True), Add(Mul(Integer(-1), Pow(Symbol('p_x', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_y', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_z', real=True), Integer(2))), Pow(Symbol('varpi', real=True), Integer(2)))), Mul(I, Add(Mul(Symbol('p_x', real=True), Symbol('x', real=True)), Mul(Symbol('p_y', real=True), Symbol('y', real=True)), Mul(Symbol('p_z', real=True), Symbol('z', real=True)), Mul(Symbol('t', real=True), Symbol('varpi', real=True))))))",
+          "latex": "e^{\\lambda \\left(- p_{x}^{2} - p_{y}^{2} - p_{z}^{2} + \\varpi^{2}\\right) + i \\left(p_{x} x + p_{y} y + p_{z} z + t \\varpi\\right)}",
           "latex_lines": [
-            "e^{\\lambda \\omega^{2}} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{i \\omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}"
+            "e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{\\lambda \\varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \\varpi}"
           ]
         },
         {
           "name": "\\partial_\\lambda k",
           "index": null,
-          "expression": "(omega**2 - p_x**2 - p_y**2 - p_z**2)*exp(lambda*(omega**2 - p_x**2 - p_y**2 - p_z**2) + I*(omega*t + p_x*x + p_y*y + p_z*z))",
-          "srepr": "Mul(Add(Pow(Symbol('omega', real=True), Integer(2)), Mul(Integer(-1), Pow(Symbol('p_x', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_y', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_z', real=True), Integer(2)))), exp(Add(Mul(Symbol('lambda', real=True), Add(Pow(Symbol('omega', real=True), Integer(2)), Mul(Integer(-1), Pow(Symbol('p_x', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_y', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_z', real=True), Integer(2))))), Mul(I, Add(Mul(Symbol('omega', real=True), Symbol('t', real=True)), Mul(Symbol('p_x', real=True), Symbol('x', real=True)), Mul(Symbol('p_y', real=True), Symbol('y', real=True)), Mul(Symbol('p_z', real=True), Symbol('z', real=True)))))))",
-          "latex": "\\left(\\omega^{2} - p_{x}^{2} - p_{y}^{2} - p_{z}^{2}\\right) e^{\\lambda \\left(\\omega^{2} - p_{x}^{2} - p_{y}^{2} - p_{z}^{2}\\right) + i \\left(\\omega t + p_{x} x + p_{y} y + p_{z} z\\right)}",
+          "expression": "(-p_x**2 - p_y**2 - p_z**2 + varpi**2)*exp(lambda*(-p_x**2 - p_y**2 - p_z**2 + varpi**2) + I*(p_x*x + p_y*y + p_z*z + t*varpi))",
+          "srepr": "Mul(Add(Mul(Integer(-1), Pow(Symbol('p_x', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_y', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_z', real=True), Integer(2))), Pow(Symbol('varpi', real=True), Integer(2))), exp(Add(Mul(Symbol('lambda', real=True), Add(Mul(Integer(-1), Pow(Symbol('p_x', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_y', real=True), Integer(2))), Mul(Integer(-1), Pow(Symbol('p_z', real=True), Integer(2))), Pow(Symbol('varpi', real=True), Integer(2)))), Mul(I, Add(Mul(Symbol('p_x', real=True), Symbol('x', real=True)), Mul(Symbol('p_y', real=True), Symbol('y', real=True)), Mul(Symbol('p_z', real=True), Symbol('z', real=True)), Mul(Symbol('t', real=True), Symbol('varpi', real=True)))))))",
+          "latex": "\\left(- p_{x}^{2} - p_{y}^{2} - p_{z}^{2} + \\varpi^{2}\\right) e^{\\lambda \\left(- p_{x}^{2} - p_{y}^{2} - p_{z}^{2} + \\varpi^{2}\\right) + i \\left(p_{x} x + p_{y} y + p_{z} z + t \\varpi\\right)}",
           "latex_lines": [
-            "\\omega^{2} e^{\\lambda \\omega^{2}} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{i \\omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}",
-            "- p_{x}^{2} e^{\\lambda \\omega^{2}} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{i \\omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}",
-            "- p_{y}^{2} e^{\\lambda \\omega^{2}} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{i \\omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}",
-            "- p_{z}^{2} e^{\\lambda \\omega^{2}} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{i \\omega t} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z}"
+            "\\varpi^{2} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{\\lambda \\varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \\varpi}",
+            "- p_{x}^{2} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{\\lambda \\varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \\varpi}",
+            "- p_{y}^{2} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{\\lambda \\varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \\varpi}",
+            "- p_{z}^{2} e^{- \\lambda p_{x}^{2}} e^{- \\lambda p_{y}^{2}} e^{- \\lambda p_{z}^{2}} e^{\\lambda \\varpi^{2}} e^{i p_{x} x} e^{i p_{y} y} e^{i p_{z} z} e^{i t \\varpi}"
           ]
         },
         {
@@ -19739,16 +19740,6 @@
       "scalar_residuals": 6,
       "failed_residuals": [],
       "expressions": [
-        {
-          "name": "D",
-          "index": null,
-          "expression": "1/N_infty",
-          "srepr": "Pow(Symbol('N_infty', positive=True), Integer(-1))",
-          "latex": "\\frac{1}{N_{infty}}",
-          "latex_lines": [
-            "\\frac{1}{N_{infty}}"
-          ]
-        },
         {
           "name": "\\delta",
           "index": null,
@@ -21592,7 +21583,7 @@
     },
     {
       "label": "eq:jacobi-frame",
-      "line": 564,
+      "line": 562,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "49",
@@ -21608,7 +21599,7 @@
     },
     {
       "label": "eq:jacobi-equation",
-      "line": 573,
+      "line": 571,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "50",
@@ -21624,7 +21615,7 @@
     },
     {
       "label": "eq:tidal",
-      "line": 576,
+      "line": 574,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "51",
@@ -21638,7 +21629,7 @@
     },
     {
       "label": "eq:tidal-curvature",
-      "line": 578,
+      "line": 576,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "51a",
@@ -21655,7 +21646,7 @@
     },
     {
       "label": "eq:tidal-separation",
-      "line": 579,
+      "line": 577,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "51b",
@@ -21671,7 +21662,7 @@
     },
     {
       "label": "eq:forced-burgers",
-      "line": 589,
+      "line": 587,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "52",
@@ -21687,7 +21678,7 @@
     },
     {
       "label": "eq:translation-definition",
-      "line": 592,
+      "line": 590,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "53",
@@ -21701,7 +21692,7 @@
     },
     {
       "label": "eq:translation-ode",
-      "line": 594,
+      "line": 592,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "53a",
@@ -21717,7 +21708,7 @@
     },
     {
       "label": "eq:translation-integral",
-      "line": 595,
+      "line": 593,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "53b",
@@ -21733,7 +21724,7 @@
     },
     {
       "label": "eq:translated-chart",
-      "line": 601,
+      "line": 599,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "54",
@@ -21747,7 +21738,7 @@
     },
     {
       "label": "eq:translated-coordinates",
-      "line": 603,
+      "line": 601,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "54a",
@@ -21763,7 +21754,7 @@
     },
     {
       "label": "eq:translated-shift",
-      "line": 606,
+      "line": 604,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "54b",
@@ -21779,7 +21770,7 @@
     },
     {
       "label": "eq:translation-chain-rule",
-      "line": 616,
+      "line": 614,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "55",
@@ -21795,7 +21786,7 @@
     },
     {
       "label": "eq:remove-forcing",
-      "line": 619,
+      "line": 617,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "56",
@@ -21809,7 +21800,7 @@
     },
     {
       "label": "eq:remove-forcing-metric",
-      "line": 623,
+      "line": 621,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "56a",
@@ -21825,7 +21816,7 @@
     },
     {
       "label": "eq:remove-forcing-equation",
-      "line": 626,
+      "line": 624,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "56b",
@@ -21841,7 +21832,7 @@
     },
     {
       "label": "eq:chart-T",
-      "line": 633,
+      "line": 631,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "57",
@@ -21857,7 +21848,7 @@
     },
     {
       "label": "eq:chart-X",
-      "line": 634,
+      "line": 632,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "58",
@@ -21873,7 +21864,7 @@
     },
     {
       "label": "eq:chart-integrability-new",
-      "line": 637,
+      "line": 635,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "59",
@@ -21887,7 +21878,7 @@
     },
     {
       "label": "eq:chart-integrability-space",
-      "line": 639,
+      "line": 637,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "59a",
@@ -21903,7 +21894,7 @@
     },
     {
       "label": "eq:chart-integrability-time",
-      "line": 640,
+      "line": 638,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "59b",
@@ -21919,7 +21910,7 @@
     },
     {
       "label": "eq:chart-unit-det",
-      "line": 646,
+      "line": 644,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "60",
@@ -21935,7 +21926,7 @@
     },
     {
       "label": "eq:initial-profile-definition",
-      "line": 654,
+      "line": 652,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "61",
@@ -21951,7 +21942,7 @@
     },
     {
       "label": "eq:characteristics-main",
-      "line": 657,
+      "line": 655,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "62",
@@ -21965,7 +21956,7 @@
     },
     {
       "label": "eq:characteristic-position",
-      "line": 659,
+      "line": 657,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "62a",
@@ -21981,7 +21972,7 @@
     },
     {
       "label": "eq:characteristic-shift",
-      "line": 660,
+      "line": 658,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "62b",
@@ -21997,7 +21988,7 @@
     },
     {
       "label": "eq:characteristic-Jacobian",
-      "line": 662,
+      "line": 660,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "62c",
@@ -22013,7 +22004,7 @@
     },
     {
       "label": "eq:characteristic-chart-domain",
-      "line": 674,
+      "line": 672,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "63",
@@ -22029,7 +22020,7 @@
     },
     {
       "label": "eq:synchronous-main",
-      "line": 682,
+      "line": 680,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "64",
@@ -22045,7 +22036,7 @@
     },
     {
       "label": "eq:inertial-T",
-      "line": 689,
+      "line": 687,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "65",
@@ -22061,7 +22052,7 @@
     },
     {
       "label": "eq:inertial-X",
-      "line": 690,
+      "line": 688,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "66",
@@ -22077,7 +22068,7 @@
     },
     {
       "label": "eq:caustic-time",
-      "line": 699,
+      "line": 697,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "67",
@@ -22093,7 +22084,7 @@
     },
     {
       "label": "eq:rigid-profile-definition",
-      "line": 715,
+      "line": 713,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": true,
       "number": "68",
@@ -22107,7 +22098,7 @@
     },
     {
       "label": "eq:rigid-comoving-coordinate",
-      "line": 717,
+      "line": 715,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "68a",
@@ -22121,7 +22112,7 @@
     },
     {
       "label": "eq:rigid-even-profile",
-      "line": 719,
+      "line": 717,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "68b",
@@ -22135,7 +22126,7 @@
     },
     {
       "label": "eq:rigid-planar",
-      "line": 726,
+      "line": 724,
       "section": "Planar curvature, Burgers dynamics, and local Minkowski charts",
       "group_parent": false,
       "number": "69",
@@ -22151,7 +22142,7 @@
     },
     {
       "label": "eq:scalar-coframe",
-      "line": 749,
+      "line": 747,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "70",
@@ -22167,7 +22158,7 @@
     },
     {
       "label": "eq:scalar-aux",
-      "line": 757,
+      "line": 755,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "71",
@@ -22183,7 +22174,7 @@
     },
     {
       "label": "eq:scalar-Ricci",
-      "line": 768,
+      "line": 766,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "72",
@@ -22199,7 +22190,7 @@
     },
     {
       "label": "eq:scalar-R",
-      "line": 773,
+      "line": 771,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "73",
@@ -22215,7 +22206,7 @@
     },
     {
       "label": "eq:initial-Taylor",
-      "line": 781,
+      "line": 779,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "74",
@@ -22231,7 +22222,7 @@
     },
     {
       "label": "eq:scalar-hxx",
-      "line": 785,
+      "line": 783,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "75",
@@ -22247,7 +22238,7 @@
     },
     {
       "label": "eq:scalar-hxa",
-      "line": 786,
+      "line": 784,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "76",
@@ -22263,7 +22254,7 @@
     },
     {
       "label": "eq:scalar-hab",
-      "line": 787,
+      "line": 785,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "77",
@@ -22279,7 +22270,7 @@
     },
     {
       "label": "eq:scalar-other-rates",
-      "line": 795,
+      "line": 793,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "78",
@@ -22295,7 +22286,7 @@
     },
     {
       "label": "eq:radial-rates",
-      "line": 806,
+      "line": 804,
       "section": "Ricci flow of an unrestricted longitudinal shift",
       "group_parent": false,
       "number": "79",
@@ -22312,7 +22303,7 @@
     },
     {
       "label": "eq:chiexp",
-      "line": 830,
+      "line": 828,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "80",
@@ -22328,7 +22319,7 @@
     },
     {
       "label": "eq:conformal-family",
-      "line": 845,
+      "line": 843,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "81",
@@ -22344,7 +22335,7 @@
     },
     {
       "label": "eq:conformal-Ricci",
-      "line": 852,
+      "line": 850,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "82",
@@ -22360,7 +22351,7 @@
     },
     {
       "label": "eq:conformal-flow",
-      "line": 857,
+      "line": 855,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "83",
@@ -22376,7 +22367,7 @@
     },
     {
       "label": "eq:explicit-box",
-      "line": 867,
+      "line": 865,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "84",
@@ -22392,7 +22383,7 @@
     },
     {
       "label": "eq:exact-shrinking",
-      "line": 876,
+      "line": 874,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "85",
@@ -22408,7 +22399,7 @@
     },
     {
       "label": "eq:exact-shrinking-R",
-      "line": 881,
+      "line": 879,
       "section": "The planar flow is conformal",
       "group_parent": false,
       "number": "86",
@@ -22424,7 +22415,7 @@
     },
     {
       "label": "eq:betac",
-      "line": 905,
+      "line": 903,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "87",
@@ -22440,11 +22431,11 @@
     },
     {
       "label": "eq:g2comoving",
-      "line": 910,
+      "line": 908,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "88",
-      "page": 23,
+      "page": 22,
       "category": "static",
       "role": "tensor_and_coordinate_identity",
       "coverage_group": "stationary_coordinate_reduction",
@@ -22456,7 +22447,7 @@
     },
     {
       "label": "eq:square",
-      "line": 916,
+      "line": 914,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "89",
@@ -22472,7 +22463,7 @@
     },
     {
       "label": "eq:tortoise",
-      "line": 921,
+      "line": 919,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "90",
@@ -22488,7 +22479,7 @@
     },
     {
       "label": "eq:Rslab",
-      "line": 926,
+      "line": 924,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "91",
@@ -22504,7 +22495,7 @@
     },
     {
       "label": "eq:Ndef",
-      "line": 934,
+      "line": 932,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "92",
@@ -22520,7 +22511,7 @@
     },
     {
       "label": "eq:logdiff",
-      "line": 940,
+      "line": 938,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "93",
@@ -22536,7 +22527,7 @@
     },
     {
       "label": "eq:chiXc",
-      "line": 944,
+      "line": 942,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "94",
@@ -22552,7 +22543,7 @@
     },
     {
       "label": "eq:mass",
-      "line": 966,
+      "line": 964,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "95",
@@ -22568,7 +22559,7 @@
     },
     {
       "label": "eq:decay",
-      "line": 972,
+      "line": 970,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "96",
@@ -22584,7 +22575,7 @@
     },
     {
       "label": "eq:kappa",
-      "line": 995,
+      "line": 993,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "97",
@@ -22600,7 +22591,7 @@
     },
     {
       "label": "eq:fluxes",
-      "line": 1010,
+      "line": 1008,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "98",
@@ -22616,7 +22607,7 @@
     },
     {
       "label": "eq:extinction",
-      "line": 1015,
+      "line": 1013,
       "section": "Stationary walls and logarithmic diffusion",
       "group_parent": false,
       "number": "99",
@@ -22632,7 +22623,7 @@
     },
     {
       "label": "eq:vector-metric",
-      "line": 1039,
+      "line": 1037,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "100",
@@ -22648,7 +22639,7 @@
     },
     {
       "label": "eq:vector-gradient",
-      "line": 1048,
+      "line": 1046,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "101",
@@ -22665,11 +22656,11 @@
     },
     {
       "label": "eq:vector-material",
-      "line": 1057,
+      "line": 1055,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "102",
-      "page": 28,
+      "page": 27,
       "category": "generalshift",
       "role": "definition_and_differential_identity",
       "coverage_group": "general_vector_kinematics",
@@ -22682,7 +22673,7 @@
     },
     {
       "label": "eq:vector-coordinate-acceleration",
-      "line": 1064,
+      "line": 1062,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "103",
@@ -22698,7 +22689,7 @@
     },
     {
       "label": "eq:vector-ricci",
-      "line": 1076,
+      "line": 1074,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "104",
@@ -22714,7 +22705,7 @@
     },
     {
       "label": "eq:vector-ricci-traces",
-      "line": 1083,
+      "line": 1081,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "105",
@@ -22730,7 +22721,7 @@
     },
     {
       "label": "eq:vector-raychaudhuri",
-      "line": 1090,
+      "line": 1088,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "106",
@@ -22746,7 +22737,7 @@
     },
     {
       "label": "eq:vector-shear-ricci",
-      "line": 1096,
+      "line": 1094,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "107",
@@ -22762,11 +22753,11 @@
     },
     {
       "label": "eq:vector-evolved-adm",
-      "line": 1105,
+      "line": 1103,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "108",
-      "page": 29,
+      "page": 28,
       "category": "geometry",
       "role": "definition_and_constructive_identity",
       "coverage_group": "metric_conventions",
@@ -22778,7 +22769,7 @@
     },
     {
       "label": "eq:vector-initial-flow",
-      "line": 1118,
+      "line": 1116,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "109",
@@ -22794,7 +22785,7 @@
     },
     {
       "label": "eq:vector-fixed-system",
-      "line": 1131,
+      "line": 1129,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "110",
@@ -22810,7 +22801,7 @@
     },
     {
       "label": "eq:vector-gradient-acceleration",
-      "line": 1142,
+      "line": 1140,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "111",
@@ -22826,7 +22817,7 @@
     },
     {
       "label": "eq:vector-acceleration-ricci",
-      "line": 1151,
+      "line": 1149,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "112",
@@ -22842,7 +22833,7 @@
     },
     {
       "label": "eq:vector-burgers-rank-condition",
-      "line": 1163,
+      "line": 1161,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "113",
@@ -22858,7 +22849,7 @@
     },
     {
       "label": "eq:vector-riemann-projections",
-      "line": 1174,
+      "line": 1172,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "114",
@@ -22875,7 +22866,7 @@
     },
     {
       "label": "eq:vector-burgers-counterexample",
-      "line": 1182,
+      "line": 1180,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "115",
@@ -22891,7 +22882,7 @@
     },
     {
       "label": "eq:vector-counterexample-curvature",
-      "line": 1190,
+      "line": 1188,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "116",
@@ -22907,7 +22898,7 @@
     },
     {
       "label": "eq:vector-kasner",
-      "line": 1197,
+      "line": 1195,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "117",
@@ -22923,11 +22914,11 @@
     },
     {
       "label": "eq:vector-schwarzschild-pg",
-      "line": 1206,
+      "line": 1204,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "118",
-      "page": 31,
+      "page": 30,
       "category": "examples",
       "role": "exact_tensor_example",
       "coverage_group": "vacuum_examples",
@@ -22939,7 +22930,7 @@
     },
     {
       "label": "eq:vector-localisation-identity",
-      "line": 1214,
+      "line": 1212,
       "section": "The full three-component shift sector",
       "group_parent": false,
       "number": "119",
@@ -22955,7 +22946,7 @@
     },
     {
       "label": "eq:RH",
-      "line": 1228,
+      "line": 1226,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "120",
@@ -22971,7 +22962,7 @@
     },
     {
       "label": "eq:shock-induced",
-      "line": 1237,
+      "line": 1235,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "121",
@@ -22987,7 +22978,7 @@
     },
     {
       "label": "eq:shock-acceleration",
-      "line": 1245,
+      "line": 1243,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "122",
@@ -23003,7 +22994,7 @@
     },
     {
       "label": "eq:shell-geometry",
-      "line": 1248,
+      "line": 1246,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": true,
       "number": "123",
@@ -23017,7 +23008,7 @@
     },
     {
       "label": "eq:shell-induced-definition",
-      "line": 1251,
+      "line": 1249,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "123a",
@@ -23033,7 +23024,7 @@
     },
     {
       "label": "eq:shell-normal-definition",
-      "line": 1252,
+      "line": 1250,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "123b",
@@ -23049,7 +23040,7 @@
     },
     {
       "label": "eq:shell-curvature-definition",
-      "line": 1260,
+      "line": 1258,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "124",
@@ -23065,7 +23056,7 @@
     },
     {
       "label": "eq:israel",
-      "line": 1267,
+      "line": 1265,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "125",
@@ -23081,7 +23072,7 @@
     },
     {
       "label": "eq:surface-pressure",
-      "line": 1274,
+      "line": 1272,
       "section": "Caustics, weak continuations, and the limits of smoothing",
       "group_parent": false,
       "number": "126",
@@ -23097,7 +23088,7 @@
     },
     {
       "label": "eq:inverse-metric-app",
-      "line": 1320,
+      "line": 1318,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "127",
@@ -23113,7 +23104,7 @@
     },
     {
       "label": "eq:frame-transform-app",
-      "line": 1329,
+      "line": 1327,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "128",
@@ -23130,11 +23121,11 @@
     },
     {
       "label": "eq:full-Einstein-app",
-      "line": 1340,
+      "line": 1338,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "129",
-      "page": 35,
+      "page": 34,
       "category": "onecomponent",
       "role": "tensor_identity",
       "coverage_group": "one_shift_ricci_einstein",
@@ -23146,7 +23137,7 @@
     },
     {
       "label": "eq:adm-component-identities",
-      "line": 1348,
+      "line": 1346,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "130",
@@ -23163,7 +23154,7 @@
     },
     {
       "label": "eq:shift-rate-proof",
-      "line": 1353,
+      "line": 1351,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "131",
@@ -23179,7 +23170,7 @@
     },
     {
       "label": "eq:lapse-rate-proof",
-      "line": 1358,
+      "line": 1356,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "132",
@@ -23195,7 +23186,7 @@
     },
     {
       "label": "eq:planar-invariants-app",
-      "line": 1366,
+      "line": 1364,
       "section": "Tensor components and the initial decomposition of the flow",
       "group_parent": false,
       "number": "133",
@@ -23211,11 +23202,11 @@
     },
     {
       "label": "eq:zhao-burgers",
-      "line": 1399,
+      "line": 1397,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "134",
-      "page": 37,
+      "page": 36,
       "category": "benchmark",
       "role": "auxiliary_flat_space_pde_and_curvature",
       "coverage_group": "zhao_benchmark",
@@ -23227,7 +23218,7 @@
     },
     {
       "label": "eq:zhao-seed",
-      "line": 1406,
+      "line": 1404,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "135",
@@ -23243,7 +23234,7 @@
     },
     {
       "label": "eq:zhao-steady-check",
-      "line": 1411,
+      "line": 1409,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "136",
@@ -23259,7 +23250,7 @@
     },
     {
       "label": "eq:zhao-perturbation",
-      "line": 1420,
+      "line": 1418,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "137",
@@ -23275,7 +23266,7 @@
     },
     {
       "label": "eq:zhao-div-curl",
-      "line": 1432,
+      "line": 1430,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "138",
@@ -23291,7 +23282,7 @@
     },
     {
       "label": "eq:zhao-two-convective",
-      "line": 1441,
+      "line": 1439,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "139",
@@ -23307,7 +23298,7 @@
     },
     {
       "label": "eq:zhao-vector-laplacian",
-      "line": 1447,
+      "line": 1445,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "140",
@@ -23323,11 +23314,11 @@
     },
     {
       "label": "eq:zhao-linear-amplitude",
-      "line": 1453,
+      "line": 1451,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "141",
-      "page": 38,
+      "page": 37,
       "category": "benchmark",
       "role": "auxiliary_flat_space_pde_and_curvature",
       "coverage_group": "zhao_benchmark",
@@ -23339,11 +23330,11 @@
     },
     {
       "label": "eq:zhao-simplified-amplitude",
-      "line": 1459,
+      "line": 1457,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "142",
-      "page": 38,
+      "page": 37,
       "category": "benchmark",
       "role": "auxiliary_flat_space_pde_and_curvature",
       "coverage_group": "zhao_benchmark",
@@ -23355,7 +23346,7 @@
     },
     {
       "label": "eq:zhao-ricci-projection",
-      "line": 1468,
+      "line": 1466,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "143",
@@ -23371,7 +23362,7 @@
     },
     {
       "label": "eq:zhao-seed-ricci",
-      "line": 1481,
+      "line": 1479,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "144",
@@ -23387,7 +23378,7 @@
     },
     {
       "label": "eq:zhao-quadratic",
-      "line": 1490,
+      "line": 1488,
       "section": "A nonradial viscous Burgers benchmark",
       "group_parent": false,
       "number": "145",

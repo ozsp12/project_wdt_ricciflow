@@ -29,5 +29,5 @@ flow_linearised_deturck: PASS (16 scalar residuals)
 flow_fourier: PASS (10 scalar residuals)
 flow_conditional_mass_asymptotic: PASS (6 scalar residuals)
 flow_zhao_components: PASS (43 scalar residuals)
-Exported root-level tables and component data: {"asymptotic_comparison": 8, "coverage_summary": 5, "equation_coverage": 182, "numerical_diagnostics": 13, "tensor_components": 1194, "tensor_residuals": 1456, "verification_summary": 28}
+Exported root-level tables and component data: {"asymptotic_comparison": 8, "coverage_summary": 5, "equation_coverage": 182, "numerical_diagnostics": 13, "tensor_components": 1193, "tensor_residuals": 1456, "verification_summary": 28}
 All exact residuals vanish; every displayed calculation is mapped or explicitly scoped.

@@ -87,8 +87,8 @@ def run_checks():
         expressions={r'h_{ab}':h,r'Z^a':Z,r'R^{(1)}_{ab}':ric,r'(\mathcal L_Z\eta)_{ab}':lie,r'\Box h_{ab}':boxh},
         residuals={r'-2 R^{(1)}+\mathcal L_Z\eta-\Box h':simplify(-2*ric+lie-boxh)},
         limitations=['This verifies the principal linear operator, not nonlinear Lorentzian well-posedness.']))
-    lam, omega, px, py, pz = sp.symbols('lambda omega p_x p_y p_z', real=True)
-    mode=sp.exp(sp.I*(omega*t+px*x+py*y+pz*z)+(omega**2-px**2-py**2-pz**2)*lam)
+    lam, varpi, px, py, pz = sp.symbols('lambda varpi p_x p_y p_z', real=True)
+    mode=sp.exp(sp.I*(varpi*t+px*x+py*y+pz*z)+(varpi**2-px**2-py**2-pz**2)*lam)
     records.append(dict(id='flow_fourier',title='Fourier growth and the intrinsic flat spatial flow',
         equation_labels=['eq:lorentzian-fourier-growth','eq:spatial-flow-zero'],
         assumptions=['Physical time t and the independent flow parameter lambda are distinct.','The spatial metric is the constant Euclidean identity.'],
@@ -99,8 +99,8 @@ def run_checks():
         limitations=['Fourier growth diagnoses the linear smoothing obstruction; it is not a general existence theorem.']))
 
     X = sp.Symbol('X',real=True);L=sp.Symbol('lambda',positive=True)
-    M,N=sp.symbols('M N_infty',positive=True);D=1/N
-    delta=M/sp.sqrt(4*sp.pi*D*L)*sp.exp(-X**2/(4*D*L))
+    M,N=sp.symbols('M N_infty',positive=True)
+    delta=M/sp.sqrt(4*sp.pi*L/N)*sp.exp(-X**2/(4*L/N))
     curvature=-sp.diff(delta,X,2)/N**2
     km,kp,Lh=sp.symbols('kappa_minus kappa_plus L_h',positive=True)
     mass=Lh-2*(km+kp)*L;endpoint=Lh/(2*(km+kp))
@@ -113,9 +113,9 @@ def run_checks():
                      'The interior mass balance assumes the prescribed fixed end fluxes +2 kappa_minus and -2 kappa_plus.',
                      'Conservation of the subluminal excess assumes vanishing end fluxes.'],
         method='Differentiate the Gaussian fundamental solution and integrate it exactly; compute its central linearised curvature. Integrate the separately prescribed constant mass-loss rate algebraically.',
-        expressions={r'D':D,r'\delta':delta,r'R_{\mathrm{lin}}(\lambda,0)':simplify(curvature.subs(X,0)),
+        expressions={r'\delta':delta,r'R_{\mathrm{lin}}(\lambda,0)':simplify(curvature.subs(X,0)),
                      r'\int_{\mathbb R}\delta\,dX':sp.integrate(delta,(X,-sp.oo,sp.oo)),r'I(\lambda)':mass,r'\lambda_\star':endpoint,r'\chi':chi},
-        residuals={'heat equation':simplify(sp.diff(delta,L)-D*sp.diff(delta,X,2)),
+        residuals={'heat equation':simplify(sp.diff(delta,L)-sp.diff(delta,X,2)/N),
                    'Gaussian mass':simplify(sp.integrate(delta,(X,-sp.oo,sp.oo))-M),
                    'decay coefficient':simplify(curvature.subs(X,0)-M/(4*sp.sqrt(sp.pi*N))*L**(-sp.Rational(3,2))),
                    'specified flux balance':simplify(sp.diff(mass,L)+2*(km+kp)),

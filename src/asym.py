@@ -13,5 +13,5 @@ Ninf = 1 - vs**2
 M = np.sum(W0 - Ninf)*h
 for k in range(1, len(lam)):
     R = curvature(s.y[:, k], h)
-    pred = M*np.sqrt(Ninf)/(4*np.sqrt(np.pi))*lam[k]**-1.5
+    pred = M/(4*np.sqrt(np.pi*Ninf))*lam[k]**-1.5  # Eq. (decay)
     print(lam[k], 'R(0)=%.4e  max|R|=%.4e  pred=%.4e ratio=%.3f' % (R[len(R)//2], np.abs(R[5:-5]).max(), pred, R[len(R)//2]/pred))

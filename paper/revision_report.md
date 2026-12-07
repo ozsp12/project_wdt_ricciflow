@@ -1,3 +1,11 @@
+# Current source correction and historical integration record
+
+The corrected manuscript incorporates the author's caption, Cartan, notation and Appendix B revisions at their source. The asymptotic comparison script now uses the manuscript coefficient and has been rerun on the wider domain. The manuscript uses the original vector PDFs in `paper/figs/`; the PNG copies remain in the root-level `figures/` directory.
+
+The record below is preserved as a historical account of the preceding integration. Its statements about unchanged captions, outstanding convention issues, the old comparison coefficient and PNG manuscript inputs are superseded. It is excluded from the journal submission package, as are the optional diagnostic script and the historical verification report.
+
+---
+
 # Historical manuscript integration report
 
 This record describes the earlier manuscript integration. The repository now uses PNG figures in `figures/`; the complete current tensor calculations, exact residuals and coverage are in `calculations/`. The prior notes about supplied PDF figures refer to that historical input format, rather than the current repository layout.
