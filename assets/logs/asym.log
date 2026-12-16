@@ -1,0 +1,5 @@
+cells=38001, spacing=0.02, fluxes=(0, 0), samples=5, function evaluations=1369, relative tolerance=1e-09, absolute tolerance=1e-10
+lambda/R_b^2=10  central=0.00269099134152  prediction=0.00277513130768  ratio=0.969680726125  |ratio-1|<=0.05: PASS
+lambda/R_b^2=100  central=8.74829381969e-05  prediction=8.77573573831e-05  ratio=0.996872978012  |ratio-1|<=0.05: PASS
+lambda/R_b^2=1000  central=2.77424987551e-06  prediction=2.77513130768e-06  ratio=0.999682381815  |ratio-1|<=0.05: PASS
+lambda/R_b^2=3000  central=5.34018283349e-07  prediction=5.34074269175e-07  ratio=0.999895172208  |ratio-1|<=0.05: PASS

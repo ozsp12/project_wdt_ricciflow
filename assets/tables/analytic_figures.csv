@@ -1,0 +1,8 @@
+check_id,figure,panel,quantity,value,reference,residual,tolerance,units,status
+characteristics.a.initial_amplitude,characteristics,a,initial_amplitude,0.8000000000000003,0.8,2.220446049250313e-16,1e-12,1,PASS
+characteristics.a.profile_count,characteristics,a,profile_count,3.0,3.0,0.0,1e-12,count,PASS
+characteristics.b.caustic_time,characteristics,b,caustic_time,1.4572774884982025,1.4572774884982025,0.0,1e-12,reference length,PASS
+rigid_wall.a.radius,rigid_wall,a,radius,1.0,1.0,0.0,1e-12,reference length,PASS
+rigid_wall.a.speed,rigid_wall,a,speed,1.0,1.0,0.0,1e-12,1,PASS
+rigid_wall.a.sigma_Rb,rigid_wall,a,sigma_Rb,8.0,8.0,0.0,1e-12,1,PASS
+rigid_wall.b.reflection_error,rigid_wall,b,reflection_error,1.8474111129762605e-13,0.0,1.8474111129762605e-13,1e-12,1,PASS

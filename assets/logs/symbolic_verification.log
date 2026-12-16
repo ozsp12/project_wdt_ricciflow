@@ -1,0 +1,43 @@
+PASS S-001 eq:vector-ricci (158) Two-jet seed 7, adapted-frame Ricci tensor residual 0
+PASS S-002 eq:vector-initial-flow (164) Two-jet seed 7, spatial metric rate residual 0
+PASS S-003 eq:vector-initial-flow (164) Two-jet seed 7, shift rate residual 0
+PASS S-004 eq:vector-initial-flow (164) Two-jet seed 7, lapse rate residual 0
+PASS S-005 eq:vector-acceleration-ricci (168) Two-jet seed 7, acceleration form of spatial Ricci tensor residual 0
+PASS S-006 eq:vector-acceleration-ricci (168) Two-jet seed 7, acceleration form of normal Ricci component residual 0
+PASS S-007 eq:vector-ricci (158) Two-jet seed 29, adapted-frame Ricci tensor residual 0
+PASS S-008 eq:vector-initial-flow (164) Two-jet seed 29, spatial metric rate residual 0
+PASS S-009 eq:vector-initial-flow (164) Two-jet seed 29, shift rate residual 0
+PASS S-010 eq:vector-initial-flow (164) Two-jet seed 29, lapse rate residual 0
+PASS S-011 eq:vector-acceleration-ricci (168) Two-jet seed 29, acceleration form of spatial Ricci tensor residual 0
+PASS S-012 eq:vector-acceleration-ricci (168) Two-jet seed 29, acceleration form of normal Ricci component residual 0
+PASS S-013 eq:vector-ricci (158) Two-jet seed 113, adapted-frame Ricci tensor residual 0
+PASS S-014 eq:vector-initial-flow (164) Two-jet seed 113, spatial metric rate residual 0
+PASS S-015 eq:vector-initial-flow (164) Two-jet seed 113, shift rate residual 0
+PASS S-016 eq:vector-initial-flow (164) Two-jet seed 113, lapse rate residual 0
+PASS S-017 eq:vector-acceleration-ricci (168) Two-jet seed 113, acceleration form of spatial Ricci tensor residual 0
+PASS S-018 eq:vector-acceleration-ricci (168) Two-jet seed 113, acceleration form of normal Ricci component residual 0
+PASS S-019 eq:scalar-Ricci (73) Reduction of the vector formula to a longitudinal shift residual 0
+PASS S-020 eq:radial-rates (80) Radial wall, spatial metric rate h_yy residual 0
+PASS S-021 eq:radial-rates (80) Radial wall, spatial metric rate h_zz residual 0
+PASS S-022 eq:exact-shrinking (101) Affine multiplier rate residual 0
+PASS S-023 eq:exact-shrinking-R (103) Scalar curvature times affine multiplier residual 0
+PASS S-024 eq:vector-counterexample-strain (176) Isotropic Burgers acceleration coefficient residual 0
+PASS S-025 eq:vector-counterexample-curvature (177) Isotropic spatial Ricci eigenvalue residual 0
+PASS S-026 eq:vector-kasner-shift (179) Kasner exponent sum residual 0
+PASS S-027 eq:vector-kasner-shift (179) Kasner sum of squares residual 0
+PASS S-028 eq:vector-kasner (181) Kasner spatial Ricci component R_xx residual 0
+PASS S-029 eq:vector-kasner (181) Kasner spatial Ricci component R_yy residual 0
+PASS S-030 eq:vector-kasner (181) Kasner spatial Ricci component R_zz residual 0
+PASS S-031 eq:vector-kasner-invariant (183) Kasner Kretschmann scalar residual 0
+PASS S-032 eq:vector-schwarzschild-pg (184) Schwarzschild normal Ricci component residual 0
+PASS S-033 eq:vector-schwarzschild-pg (184) Schwarzschild radial Ricci eigenvalue residual 0
+PASS S-034 eq:vector-schwarzschild-pg (184) Schwarzschild tangential Ricci eigenvalue residual 0
+PASS S-035 eq:vector-schwarzschild-acceleration (185) Radial coordinate acceleration residual 0
+PASS S-036 eq:conformal-Ricci (89) Conformal Ricci law from direct connection derivatives residual 0
+PASS S-037 eq:conformal-Ricci (89) Scalar contraction of the conformal Ricci law residual 0
+PASS S-038 eq:synchronous-main (62) Minkowski pullback to characteristic coordinates residual 0
+PASS S-039 eq:characteristic-Jacobian (59c) Jacobian of inertial coordinates in (t,xi) residual 0
+PASS S-040 eq:characteristic-Jacobian (59c) Spatial derivative of the characteristic map residual 0
+PASS S-041 eq:characteristic-odes (58) Characteristic velocity residual 0
+PASS S-042 eq:chart-unit-det (55) Jacobian of the inertial chart in (t,x) residual 0
+symbolic_verification.py checked 42 identities, 0 failed.

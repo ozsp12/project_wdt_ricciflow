@@ -1,0 +1,11 @@
+table,checks,passed,failed,status,tolerance
+symbolic_checks.csv,93,93,0,PASS,0
+stationary_identities.csv,26,26,0,PASS,0
+subluminal_flow.csv,121,121,0,PASS,0
+subluminal_summary.csv,1,1,0,PASS,0
+superluminal_mass_law.csv,60,60,0,PASS,0
+superluminal_summary.csv,1,1,0,PASS,0
+curvature_decay.csv,4,4,0,PASS,0
+analytic_figures.csv,7,7,0,PASS,0
+geometry_maps.csv,13,13,0,PASS,0
+profile_samples.csv,12,12,0,PASS,0
