@@ -1,9 +1,0 @@
-R = 2Q : True
-(1/N^2) g2 Ricci-flat : True
-R = -N^-2 (log N^2)_rhorho : True
-R[W ghat] = -(log W)_rhorho / W : True
-2D Ric = R g/2 : True
-kappa^2 = gamma(X)**2*Derivative(gamma(X), X)**2  -> at gamma^2=1 equals gamma'^2 : True
-Eq78 stationary = divergence form : True
-chi=c/N2 flat : True
-d_lam alpha|0 = -Q : True
