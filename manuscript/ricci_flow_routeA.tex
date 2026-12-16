@@ -1075,7 +1075,7 @@ The clock that initially kept exterior coordinate time now exhibits the time dil
 
 \subsection{Superluminal walls: horizons and collapse}
 
-The two horizons of a superluminal wall obstruct a flat endpoint and fix the rate at which the interior loses mass. The interval between them supports forward diffusion on the entire tortoise line, while the exterior obeys the backward equation~\eqref{eq:backward-log}.
+The two horizons of a superluminal wall obstruct a flat endpoint and fix the rate at which the interior loses its integrated Killing norm. The interval between them supports forward diffusion on the entire tortoise line, while the exterior obeys the backward equation~\eqref{eq:backward-log}.
 
 The Alcubierre profile with $|v_s|>1$ has two Killing horizons \cite{Hiscock1997,FinazziLiberatiBarcelo2009} at the simple zeros $X_-<X_+$ of $\mathcal N_0$, separated by $L_h=X_+-X_-$. The norm is positive in the timelike interior and negative outside. In the normalisation of $\mathcal T$ in Eq.~\eqref{eq:g2comoving}, the surface gravity at a horizon satisfies
 \be
@@ -1189,7 +1189,7 @@ The loss rate in Eq.~\eqref{eq:horizon-balance} is the integrated scalar curvatu
 \qquad \chi_{\rm E}=2.
 \label{eq:euclidean-integral}
 \ee
-Here $\chi_{\rm E}$ is the Euler characteristic. The interior mass law is the Lorentzian counterpart of the linear decrease in area of a round two-sphere under Ricci flow.
+Here $\chi_{\rm E}$ is the Euler characteristic. The linear loss of the integrated interior norm is the Lorentzian counterpart of the linear decrease in area of a round two-sphere under Ricci flow.
 
 \begin{figure}[!htb]
 \centering
@@ -1473,7 +1473,7 @@ The causal character of the stationary Killing field determines the type of the 
 
 The planar source equations select the vacuum branch $Q=0$ of Eq.~\eqref{eq:Q-definition}. The product structure then makes the full spacetime locally flat, so the metric remains fixed under unnormalised Ricci flow even as the geodesic coordinate congruence changes in physical time. Intrinsic spatial Ricci flow is stationary independently of this condition because the prescribed spatial slices are Euclidean. A generic radial wall changes its lapse, spatial metric and shift at first order under spacetime flow, so retaining the original ansatz requires additional component equations. Proposition~\ref{prop:conformal} identifies the family preserved by any flow that remains a product with a fixed flat transverse plane. The affine example illustrates a deformation within this family, and the stationary-wall reduction follows a localised profile.
 
-Proposition~\ref{prop:sub}(e) proves uniform convergence to the flat endpoint, with large-$\lambda$ bounds of $O(\lambda^{-1/2})$ for the deviation and $O(\lambda^{-3/2})$ for the curvature. The numerical ratios in Appendix~\ref{app:verification} test the coefficient in Eq.~\eqref{eq:decay} obtained by linearisation. A comoving plateau approaches uniform motion with ordinary special-relativistic time dilation, whereas Proposition~\ref{prop:obstruction} excludes a smooth positive flat endpoint across both superluminal horizons. Regularity fixes the surface gravities and hence the two fluxes, so the interior mass decreases linearly and $\lambda_\star$ bounds the lifetime of a regular flow. Figures~\ref{fig:maps} and~\ref{fig:diagnostics} compare the two evolutions through the Killing norm, curvature and interior integral.
+Proposition~\ref{prop:sub}(e) proves uniform convergence to the flat endpoint, with large-$\lambda$ bounds of $O(\lambda^{-1/2})$ for the deviation and $O(\lambda^{-3/2})$ for the curvature. The numerical ratios in Appendix~\ref{app:verification} test the coefficient in Eq.~\eqref{eq:decay} obtained by linearisation. A comoving plateau approaches uniform motion with ordinary special-relativistic time dilation, whereas Proposition~\ref{prop:obstruction} excludes a smooth positive flat endpoint across both superluminal horizons. Regularity fixes the surface gravities and hence the two fluxes, so the integrated interior Killing norm decreases linearly and $\lambda_\star$ bounds the lifetime of a regular flow. Figures~\ref{fig:maps} and~\ref{fig:diagnostics} compare the two evolutions through the Killing norm, curvature and interior integral.
 
 The general three-component shift requires coupled equations for expansion, symmetric strain and the antisymmetric spatial gradient. Proposition~\ref{prop:vector-burgers-flat} shows that a smooth vector Burgers metric is Ricci-flat if and only if the shift curl vanishes and the strain has rank at most one. These conditions also imply local flatness, while the isotropic-expansion counterexample satisfies vector Burgers and retains curvature. The broader unit-lapse, flat-slice class includes curved vacuum examples such as Kasner and Schwarzschild in Painlev\'e--Gullstrand form, so the planar equivalence between vacuum and local flatness depends on the product structure. A scalar Burgers relation or an instantaneous shift projection leaves additional tensor equations for a general vector profile.
 
@@ -1613,7 +1613,7 @@ The table collects the geometric, kinematic and flow variables used in the text.
 \endfoot
 \bottomrule
 \endlastfoot
-$\dd s^2$ & Spacetime line element with interval parameter $s$.\\
+$\dd s^2$ & Spacetime line element.\\
 $t$ & Physical coordinate time, equal to Eulerian proper time when $\alpha=1$.\\
 $\lambda$ & Independent Ricci-flow parameter, with dimensions of length squared.\\
 $g_{\mu\nu}$ & Four-dimensional Lorentzian spacetime metric.\\

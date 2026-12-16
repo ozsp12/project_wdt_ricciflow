@@ -1,4 +1,4 @@
-# Python == 3.12.16 (interpreter checked by run_all.py, not a pip package)
+# Python 3.12.x is required. The reference interpreter is 3.12.16.
 numpy==2.3.5
 scipy==1.17.0
 sympy==1.14.0

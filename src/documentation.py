@@ -191,8 +191,7 @@ def render(runtime_seconds, commit, overall, total, passed):
     table = _markdown(list(summary[0]), [list(row.values()) for row in summary]) if summary else ""
     revision = (f"[`{commit[:12]}`]({URL}/commit/{commit})" if re.fullmatch("[0-9a-f]{40}", commit)
                 else f"`{commit}`")
-    python = re.search(r"python=([0-9.]+)", (p.ROOT / "environment.yml").read_text(encoding="utf-8"))[1]
-    short_python = python.rsplit(".", 1)[0]
+    python_series = re.search(r"python=([0-9.]+)", (p.ROOT / "environment.yml").read_text(encoding="utf-8"))[1]
     guide = rf"""# {title}
 
 {author} · [Read the article](manuscript/ricci_flow_routeA.pdf) · [Browse the evidence](assets/README.md)
@@ -253,17 +252,17 @@ The following links use the equation numbering of this manuscript and the figure
 
 ## Reproduction
 
-Start at the root of a clean Git clone. The [environment specification](environment.yml) pins Python {python} and the numerical and symbolic packages. On Windows, run the following commands in Anaconda Prompt.
+Start at the root of a clean Git clone. The [environment specification](environment.yml) requires Python {python_series}.x and pins all four packages. The runner warns about differences from the reference patch release (3.12.16) or package versions and continues with the same acceptance criteria. It records the actual versions in the [run log](assets/logs/run_all.log) and [manifest](assets/manifest.csv). On Windows, run the following commands in Anaconda Prompt.
 
 ```shell
 conda env create -f environment.yml
 conda activate warp-flow
 ```
 
-On Linux the same Anaconda commands work. Alternatively, with Git and Python {python} installed, create an isolated environment using the matching interpreter.
+On Linux the same Anaconda commands work. Alternatively, with Git and Python {python_series}.x installed, create an isolated environment using the matching interpreter.
 
 ```shell
-python{short_python} -m venv .venv
+python{python_series} -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
@@ -273,6 +272,8 @@ Run the following command in the activated environment on either platform.
 ```shell
 python run_all.py
 ```
+
+The symbolic and figure-check tables are expected to reproduce byte for byte in any conforming environment. For byte-for-byte comparisons of `subluminal_flow.csv`, `subluminal_summary.csv`, `curvature_decay.csv`, `superluminal_mass_law.csv`, `superluminal_summary.csv` and `slab_flow.json.xz`, use the recorded interpreter and library builds. Other Python {python_series} builds may produce small floating-point differences. In a comparison of Python 3.12.10 and 3.12.16 on the same host with the pinned libraries, the tables and compressed solution were byte-identical. Both runs met every acceptance criterion and reproduced the article’s numerical results at the quoted precision.
 
 The scripts ran in approximately **{runtime_seconds:.1f} seconds** on Python {platform.python_version()}. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
 
@@ -323,7 +324,7 @@ The plotting tables identify the figure, panel and quantity tested. The absolute
 
 ## Integrity and regeneration
 
-The manifest gives each path, producing script, byte count, generation time in Coordinated Universal Time (UTC), code revision and 256-bit Secure Hash Algorithm (SHA-256) digest. From the repository root, check the distributed record with
+The manifest gives each path, producing script, byte count, generation time in Coordinated Universal Time (UTC), code revision, the versions of Python, NumPy, SciPy, SymPy and Matplotlib used for the run, and the 256-bit Secure Hash Algorithm (SHA-256) digest. From the repository root, check the distributed record with
 
 ```shell
 python run_all.py --verify

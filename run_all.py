@@ -46,6 +46,18 @@ PINS = {"python": "3.12.16", "numpy": "2.3.5", "scipy": "1.17.0",
         "sympy": "1.14.0", "matplotlib": "3.10.8"}
 
 
+def environment_versions():
+    """Record the runtime, including deviations from the reference build."""
+    versions = {"python": platform.python_version()}
+    for package in PINS:
+        if package != "python":
+            try:
+                versions[package] = importlib.metadata.version(package)
+            except importlib.metadata.PackageNotFoundError:
+                versions[package] = "not installed"
+    return versions
+
+
 def git_version():
     """Only attribute a run to a commit when the computational sources match."""
     def git(*args):
@@ -96,16 +108,18 @@ def utc(t):
     return datetime.fromtimestamp(t, timezone.utc).isoformat(timespec="seconds")
 
 
-def seal(commit):
+def seal(commit, versions):
     """Self row hashes a canonical copy with only its own digest zeroed."""
     rows = []
+    version_fields = {f"{name}_version": value for name, value in versions.items()}
     for path, script in sorted(producers().items()):
         own = path == MANIFEST
         rows.append(dict(path=path.relative_to(ROOT).as_posix(), producing_script=script,
                          sha256=ZERO if own else digest(path),
                          size_bytes=0 if own else path.stat().st_size,
                          generated_utc=utc(time.time() if own else path.stat().st_mtime),
-                         git_commit=commit, hash_scope="self-field-zeroed" if own else "file"))
+                         git_commit=commit, hash_scope="self-field-zeroed" if own else "file",
+                         **version_fields))
     own = next(row for row in rows if row["hash_scope"] == "self-field-zeroed")
     while own["size_bytes"] != len(csv_bytes(rows)):
         own["size_bytes"] = len(csv_bytes(rows))
@@ -169,6 +183,10 @@ def summarise():
 
 
 def run():
+    # Refuse unsupported interpreters before replacing any existing evidence.
+    if sys.version_info[:2] != (3, 12):
+        print(f"Python 3.12.x is required. Found {platform.python_version()}.", file=sys.stderr)
+        return 1
     start = time.perf_counter()
     commit = git_version()
     # A rerun may replace generated files, but never discard an unrecognised file.
@@ -187,12 +205,13 @@ def run():
             print(message, file=master, flush=True)
 
         try:
-            versions = {p: platform.python_version() if p == "python" else importlib.metadata.version(p)
-                        for p in PINS}
+            versions = environment_versions()
             log(f"Start {utc(time.time())} | commit {commit}")
-            log("Environment " + ", ".join(f"{k}={v}" for k,v in versions.items()))
-            if versions != PINS:
-                raise RuntimeError(f"Use the pinned environment: {PINS}")
+            log("Environment " + ", ".join(f"{k}={v}" for k, v in versions.items()))
+            for name, pinned in PINS.items():
+                if versions[name] != pinned:
+                    log(f"WARNING: {name}={versions[name]} differs from reference {pinned}. "
+                        "Continuing with the same acceptance criteria.")
             env = dict(os.environ, PYTHONUTF8="1", PYTHONDONTWRITEBYTECODE="1",
                        PYTHONHASHSEED="0", MPLBACKEND="Agg", OPENBLAS_NUM_THREADS="1",
                        MKL_NUM_THREADS="1", OMP_NUM_THREADS="1", NUMEXPR_NUM_THREADS="1")
@@ -229,7 +248,7 @@ def run():
             log(traceback.format_exc())
             log("Overall FAIL | incomplete evidence")
             return 1
-    seal(commit)
+    seal(commit, versions)
     verify()
     return int(overall != "PASS")
 
