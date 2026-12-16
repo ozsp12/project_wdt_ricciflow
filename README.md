@@ -6,7 +6,7 @@ Lorentzian Ricci flow removes the curvature of a subluminal planar warp-drive wa
 
 **Article.** Osvaldo L. Santos-Pereira (16 December 2026). [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
 
-**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/wdt_ricci_flow_warped). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`15405dd855d5`](https://github.com/ozsp12/wdt_ricci_flow_warped/commit/15405dd855d52f1f55adf1126c14100cf6c0c923).
+**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/wdt_ricci_flow_warped). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`942c3b0d28a9`](https://github.com/ozsp12/wdt_ricci_flow_warped/commit/942c3b0d28a93c5718471dc52d9b486699936456).
 
 ## Scope
 
@@ -72,14 +72,14 @@ The following links use the equation numbering of this manuscript and the figure
 
 ## Reproduction
 
-Start at the root of a clean Git clone. The [environment specification](environment.yml) pins Python 3.12.16 and the numerical and symbolic packages. On Windows, run the following commands in Anaconda Prompt.
+Start at the root of a clean Git clone. The [environment specification](environment.yml) requires Python 3.12.x and pins all four packages. The runner warns about differences from the reference patch release (3.12.16) or package versions and continues with the same acceptance criteria. It records the actual versions in the [run log](assets/logs/run_all.log) and [manifest](assets/manifest.csv). On Windows, run the following commands in Anaconda Prompt.
 
 ```shell
 conda env create -f environment.yml
 conda activate warp-flow
 ```
 
-On Linux the same Anaconda commands work. Alternatively, with Git and Python 3.12.16 installed, create an isolated environment using the matching interpreter.
+On Linux the same Anaconda commands work. Alternatively, with Git and Python 3.12.x installed, create an isolated environment using the matching interpreter.
 
 ```shell
 python3.12 -m venv .venv
@@ -93,7 +93,9 @@ Run the following command in the activated environment on either platform.
 python run_all.py
 ```
 
-The scripts ran in approximately **60.6 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
+The symbolic and figure-check tables are expected to reproduce byte for byte in any conforming environment. For byte-for-byte comparisons of `subluminal_flow.csv`, `subluminal_summary.csv`, `curvature_decay.csv`, `superluminal_mass_law.csv`, `superluminal_summary.csv` and `slab_flow.json.xz`, use the recorded interpreter and library builds. Other Python 3.12 builds may produce small floating-point differences. In a comparison of Python 3.12.10 and 3.12.16 on the same host with the pinned libraries, the tables and compressed solution were byte-identical. Both runs met every acceptance criterion and reproduced the article’s numerical results at the quoted precision.
+
+The scripts ran in approximately **67.0 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
 
 ## Numerical methods
 
