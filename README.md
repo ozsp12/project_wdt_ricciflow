@@ -1,16 +1,20 @@
 # Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp
 
-Osvaldo L. Santos-Pereira · [Read the article](manuscript/ricci_flow_routeA.pdf) · [Browse the evidence](assets/README.md)
+Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro · [Read the article](manuscript/ricci_flow_routeA.pdf) · [Browse the evidence](assets/README.md)
 
 Lorentzian Ricci flow removes the curvature of a subluminal planar warp-drive wall. For a superluminal wall, Killing horizons obstruct a smooth flat endpoint. For a rigid wall the stationary reduction gives logarithmic diffusion of the Killing norm in a tortoise coordinate. A bounded positive subluminal solution converges uniformly to flat spacetime. In the superluminal case regularity at the two horizons fixes the fluxes and bounds the lifetime of regular flow. The selected interior solution loses its integrated Killing norm at a finite flow parameter. The article also characterises the Ricci-flat shifts that solve the vector Burgers equation.
 
-**Article.** Osvaldo L. Santos-Pereira (16 December 2026). [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
+**Article.** Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro (16 December 2026). [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
 
-**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/wdt_ricci_flow_warped). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`942c3b0d28a9`](https://github.com/ozsp12/wdt_ricci_flow_warped/commit/942c3b0d28a93c5718471dc52d9b486699936456).
+**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/project_wdt_ricciflow). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`ac8cd6123487`](https://github.com/ozsp12/project_wdt_ricciflow/commit/ac8cd61234871c0a6722029c2d845f52c7138f5f).
+
+## 2026 research baseline
+
+This repository contains the version 6 research manuscript and its computational evidence. Development conventions are recorded in [AGENTS.md](AGENTS.md). The [2027 research backlog](BACKLOG_2027.md) separates open mathematical problems from the remaining publication steps. The manuscript is a pre-submission draft, and the computational release does not imply journal acceptance.
 
 ## Scope
 
-The scripts check tensor identities for the sign-reversed Alcubierre and Natário shifts by symbolic simplification and independent evaluations at exact rational data. They also check the stationary reduction to logarithmic diffusion, compare subluminal decay with its linear prediction and test the superluminal interior mass law. The finite grids measure selected solutions, while the uniform convergence proof in the article applies to the stated bounded positive class.
+The scripts check tensor identities for the sign-reversed Alcubierre and Natário shifts by symbolic simplification and independent evaluations at exact rational data. They also check the stationary reduction to logarithmic diffusion, compare subluminal decay with its linear prediction and test the superluminal integrated Killing-norm loss law. The finite grids measure selected solutions, while the uniform convergence proof in the article applies to the stated bounded positive class.
 
 Existence for unrestricted Lorentzian data, continuation through the superluminal exterior and evolution of spherical walls remain outside these computations. The article treats chart injectivity and entropy admissibility analytically. Checking a local Jacobian does not establish a global chart.
 
@@ -33,6 +37,8 @@ The auxiliary flow parameter $\lambda$ has dimensions of length squared. The sca
 ```text
 .
 ├── README.md
+├── AGENTS.md
+├── BACKLOG_2027.md
 ├── LICENSE
 ├── CITATION.cff
 ├── run_all.py
@@ -95,7 +101,21 @@ python run_all.py
 
 The symbolic and figure-check tables are expected to reproduce byte for byte in any conforming environment. For byte-for-byte comparisons of `subluminal_flow.csv`, `subluminal_summary.csv`, `curvature_decay.csv`, `superluminal_mass_law.csv`, `superluminal_summary.csv` and `slab_flow.json.xz`, use the recorded interpreter and library builds. Other Python 3.12 builds may produce small floating-point differences. In a comparison of Python 3.12.10 and 3.12.16 on the same host with the pinned libraries, the tables and compressed solution were byte-identical. Both runs met every acceptance criterion and reproduced the article’s numerical results at the quoted precision.
 
-The scripts ran in approximately **67.0 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
+The scripts ran in approximately **58.3 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
+
+## Manuscript build
+
+From the repository root, change to `manuscript/` and run the following with a TeX distribution containing the packages in the preamble and the `unsrtnat` bibliography style.
+
+```shell
+cd manuscript
+pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_routeA.tex
+bibtex ricci_flow_routeA
+pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_routeA.tex
+pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_routeA.tex
+```
+
+The manuscript figures are generated by the runner and copied into `manuscript/figs/` for standalone typesetting. After an equation renumbering, run `python src/equations.py` from the repository root after compiling and rerun the checks.
 
 ## Numerical methods
 
@@ -132,10 +152,10 @@ The following table reproduces [summary.csv](assets/tables/summary.csv).
 
 ## Use of artificial intelligence
 
-The author used the large language models ChatGPT (OpenAI) and Claude (Anthropic) to write and debug the symbolic and numerical verification code, to check mathematical derivations and carry out calculations, to organise the code repository and write its documentation, to check spelling and grammar, and to compose the LaTeX source and render the PDF. The author reviewed, verified and takes full responsibility for all content, including every derivation, result and statement. The models are not authors of this article.
+O. L. Santos-Pereira used the large language models ChatGPT (OpenAI) and Claude (Anthropic) to write and debug the symbolic and numerical verification code, to check mathematical derivations and carry out calculations, to organise the code repository and write its documentation, to check spelling and grammar, and to compose the LaTeX source and render the PDF. O. L. Santos-Pereira reviewed and verified the output. The authors take full responsibility for all content, including every derivation, result and statement, as stated in the manuscript. The models are not authors of this article.
 
 ## Licence, citation and contact
 
 The code is distributed under the [Massachusetts Institute of Technology (MIT) licence](LICENSE). The generated data and figures are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Please cite the article and the repository snapshot used in your work. [CITATION.cff](CITATION.cff) provides the citation metadata in Citation File Format. Contact Osvaldo L. Santos-Pereira at [olsp@if.ufrj.br](mailto:olsp@if.ufrj.br). The author’s Open Researcher and Contributor Identifier (ORCID) is [0000-0003-2231-517X](https://orcid.org/0000-0003-2231-517X).
+Please cite the article and the repository snapshot used in your work. [CITATION.cff](CITATION.cff) provides the citation metadata in Citation File Format. Contact Osvaldo L. Santos-Pereira at [olsp@if.ufrj.br](mailto:olsp@if.ufrj.br). The corresponding author’s Open Researcher and Contributor Identifier (ORCID) is [0000-0003-2231-517X](https://orcid.org/0000-0003-2231-517X).
