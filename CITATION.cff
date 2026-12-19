@@ -6,9 +6,9 @@ authors:
   - family-names: Santos-Pereira
     given-names: Osvaldo L.
     orcid: https://orcid.org/0000-0003-2231-517X
-repository-code: https://github.com/ozsp12/wdt_ricci_flow_warped
+repository-code: https://github.com/ozsp12/project_wdt_ricciflow
 license: MIT
-version: "3"
+version: "1.0.0"
 preferred-citation:
   type: manuscript
   title: "Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp"
@@ -16,5 +16,8 @@ preferred-citation:
     - family-names: Santos-Pereira
       given-names: Osvaldo L.
       orcid: https://orcid.org/0000-0003-2231-517X
+    - family-names: Ribeiro
+      given-names: Marcelo B.
+      orcid: https://orcid.org/0000-0002-6919-2624
   year: 2026
-  url: https://github.com/ozsp12/wdt_ricci_flow_warped
+  url: https://github.com/ozsp12/project_wdt_ricciflow

@@ -18,16 +18,16 @@
 \usepackage{hyperref}
 \hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black,
  pdftitle={Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp},
- pdfauthor={Osvaldo L. Santos-Pereira}}
+ pdfauthor={Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro}}
 \urlstyle{same}
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small\textsc{Lorentzian Ricci flow of warp-drive walls}}
-\fancyhead[R]{\small Santos-Pereira}
+\fancyhead[R]{\small Santos-Pereira \& Ribeiro}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0.4pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyhead[L]{\small\textsc{Lorentzian Ricci flow of warp-drive walls}}\fancyhead[R]{\small Santos-Pereira}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0.4pt}\renewcommand{\footrulewidth}{0.4pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[L]{\small\textsc{Lorentzian Ricci flow of warp-drive walls}}\fancyhead[R]{\small Santos-Pereira \& Ribeiro}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0.4pt}\renewcommand{\footrulewidth}{0.4pt}}
 \setlength{\parindent}{1.3em}
 \setlength{\parskip}{0.1em}
 \setlength{\emergencystretch}{2em}
@@ -48,6 +48,15 @@
 \newcommand{\AuthorAffiliation}{Physics Institute, Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil}
 \newcommand{\AuthorEmail}{olsp@if.ufrj.br}
 \newcommand{\AuthorORCID}{0000-0003-2231-517X}
+\newcommand{\CoauthorName}{Marcelo B.\ Ribeiro}
+\newcommand{\CoauthorEmail}{mbr@if.ufrj.br}
+\newcommand{\CoauthorORCID}{0000-0002-6919-2624}
+% Place the author's linked ORCID and email in a title footnote.
+\newcommand{\AuthorContact}[2]{%
+  \thanks{\hspace{.3em}ORCID~\href{https://orcid.org/#1}{\texttt{#1}}%
+    \enspace\textperiodcentered\enspace
+    \href{mailto:#2}{\texttt{#2}}}%
+  \kern.35em} % Allow for the zero-width title footnote mark in article.cls.
 \newtheorem{proposition}{Proposition}[section]
 \newtheorem{theorem}[proposition]{Theorem}
 \newtheorem{corollary}[proposition]{Corollary}
@@ -56,10 +65,14 @@
 \title{\LARGE\bfseries Lorentzian Ricci Flow of Warp-Drive Walls:\\
 Logarithmic Diffusion, Killing Horizons\\
 and the Dissolution of the Warp}
-\author{\AuthorName\\[2mm]\small\AuthorAffiliation\\[1mm]\small\href{https://orcid.org/\AuthorORCID}{\texttt{https://orcid.org/\AuthorORCID}}\quad\href{mailto:\AuthorEmail}{\texttt{\AuthorEmail}}}
+\author{%
+  \AuthorName\AuthorContact{\AuthorORCID}{\AuthorEmail}%
+  \enspace and\enspace \CoauthorName\AuthorContact{\CoauthorORCID}{\CoauthorEmail}\\[2mm]
+  \small\AuthorAffiliation}
 \date{16 December 2026}
 \begin{document}
 \maketitle
+\vspace{-1.5em} % Remove the extra space beneath the title block.
 \setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}
 \setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}
 \setlength{\abovedisplayshortskip}{1pt plus 2pt}
@@ -76,7 +89,7 @@ We use unnormalised Lorentzian Ricci flow to determine which features of an Alcu
 
 We use Ricci flow as a geometric diagnostic of warp-drive walls. A smooth deformation removes the curvature of a subluminal wall and leaves a uniformly moving flat region, while Killing horizons obstruct a smooth flat endpoint in the superluminal case. The flow parameter is auxiliary and remains distinct from physical time. Alcubierre's construction prescribes a unit-lapse spacetime with Euclidean spatial slices and a localised longitudinal shift tied to a trajectory \cite{Alcubierre1994}. The central trajectory remains timelike even when its displacement relative to the asymptotic coordinates exceeds the corresponding Minkowski light-travel rate. The curvature and causal structure therefore carry information absent from the intrinsic spatial metric. Nat\'ario's vector-shift construction extends this class and permits warp geometries without local expansion or contraction \cite{Natario2002}. The stress-energy restrictions established for these geometries \cite{LoboVisser2004,Santiago2022} motivate examining their complete curvature. We determine which metric restrictions the flow preserves and how its fixed points relate to Burgers dynamics.
 
-Our source studies with Abreu and Ribeiro identify a planar vacuum branch governed by an inviscid Burgers relation. We first obtained this branch from the dust equations \cite{Dust2020}, then examined perfect and parametrised fluids, electromagnetic contributions and a cosmological constant \cite{Fluids2021,Charged2021,Lambda2021,Sources2023}. The vanishing density leaves no material dust fluid governed by the surviving equation. We subsequently considered matching to an exterior Minkowski region and the role of shift conventions in Burgers-type reductions \cite{Matching2026,Sign2026}. Those papers associated the Burgers relation with a curvature condition on a joining hypersurface, or with selected Einstein components and that matching argument, and concluded that global flatness did not follow. The smooth planar vacuum relation establishes a locally Minkowskian spacetime throughout any open domain on which it holds. A relation imposed on a joining hypersurface is weaker than a curvature identity on an open spacetime domain, and local flatness alone does not determine a global joining or continuation. The complementary local-chart analysis \cite{LocalCharts2026} develops the focusing of the Eulerian geodesic congruence and a separately prescribed thin-shell continuation. These distinctions identify the geometric content of the Burgers branch without assigning it a physical viscosity.
+In earlier work with Abreu, we identified a planar vacuum branch governed by an inviscid Burgers relation. We first obtained this branch from the dust equations \cite{Dust2020}, then examined perfect and parametrised fluids, electromagnetic contributions and a cosmological constant \cite{Fluids2021,Charged2021,Lambda2021,Sources2023}. The vanishing density leaves no material dust fluid governed by the surviving equation. We subsequently considered matching to an exterior Minkowski region and the role of shift conventions in Burgers-type reductions \cite{Matching2026,Sign2026}. Those papers associated the Burgers relation with a curvature condition on a joining hypersurface, or with selected Einstein components and that matching argument, and concluded that global flatness did not follow. The smooth planar vacuum relation establishes a locally Minkowskian spacetime throughout any open domain on which it holds. A relation imposed on a joining hypersurface is weaker than a curvature identity on an open spacetime domain, and local flatness alone does not determine a global joining or continuation. The complementary local-chart analysis \cite{LocalCharts2026} develops the focusing of the Eulerian geodesic congruence and a separately prescribed thin-shell continuation. These distinctions identify the geometric content of the Burgers branch without assigning it a physical viscosity.
 
 Lorentzian signature changes the analytical character of Ricci flow. Hamilton's flow deforms Riemannian metrics through their Ricci curvature \cite{Hamilton1982}, and DeTurck's gauge treatment removes the degeneracy due to diffeomorphism invariance to yield a strictly parabolic Riemannian system \cite{DeTurck1983}. The gauge-fixed Lorentzian principal symbol is indefinite, so the unrestricted spacetime equation does not inherit that forward smoothing argument. Symmetry permits other formulations. Headrick and Wiseman study black-hole Ricci flows through Euclidean sections \cite{HeadrickWiseman2006}. Akbar and Woolgar identify List's flow \cite{List2008} with Ricci flow modulo diffeomorphism \cite{AkbarWoolgar2009}. Adam, Kitchen and Wiseman obtain elliptic stationary reductions under specified symmetry and causal assumptions \cite{AKW2012}, while Chatterjee and Harris establish short-time existence for standard static spacetimes with a closed compact Riemannian spatial component \cite{ChatterjeeHarris2024}. Luo's coupled metric--density framework adds normalisation and spacetime boundary conditions \cite{Luo2026}. Our stationary planar reduction uses stated symmetry, boundedness and horizon regularity hypotheses to isolate a solvable problem within the Lorentzian equation.
 
@@ -1464,7 +1477,7 @@ The Ricci conditions make the left integrand zero. Hence the curl and mixed Ricc
 
 \section{Data availability}\label{sec:data-availability}
 
-The scripts, stored numerical solutions, result tables and figures that support this article are available at \url{https://github.com/ozsp12/wdt_ricci_flow_warped}. The folder \texttt{src} contains the symbolic and numerical scripts, and \texttt{assets} contains the tables, figures, logs and checksums they generate. The command \texttt{python run\_all.py} reproduces the calculations and figures. Appendix~\ref{app:verification} identifies the scripts and associated tables.
+The scripts, stored numerical solutions, result tables and figures that support this article are available at \url{https://github.com/ozsp12/project_wdt_ricciflow}. The folder \texttt{src} contains the symbolic and numerical scripts, and \texttt{assets} contains the tables, figures, logs and checksums they generate. The command \texttt{python run\_all.py} reproduces the calculations and figures. Appendix~\ref{app:verification} identifies the scripts and associated tables.
 
 \section{Discussion}
 \label{sec:discussion}\label{sec:weak}
@@ -1482,20 +1495,22 @@ Characteristic crossing in a smooth planar vacuum solution marks the failure of 
 The spherical wall and the superluminal exterior pose two open problems. The transverse metric of a spherical wall also flows, so the stationary reduction requires more variables than the planar Killing norm and becomes an elliptic--parabolic problem in the two-dimensional comoving meridian plane. The second problem is whether the backward-parabolic exterior admits a solution that joins the interior regularly at both horizons, realising the fluxes of Proposition~\ref{prop:obstruction} within a single spacetime geometry.
 
 \section*{Acknowledgements}
-\noindent [AUTHOR TO COMPLETE]
+\noindent We dedicate this article to the memory of our colleague and collaborator, Professor Everton Murilo Carvalho de Abreu. Our joint study of pressureless dust in the Alcubierre spacetime first led us to the inviscid Burgers equation. We return to that equation here with gratitude for the years we spent working together.
 
 \section*{Declarations}
 \noindent\textbf{Funding.} [AUTHOR TO COMPLETE]
 
-\noindent\textbf{Competing interests.} The author declares no competing interests.
+\noindent\textbf{Competing interests.} O.\,L.\ Santos-Pereira declares no competing interests.
 
-\noindent\textbf{Use of artificial intelligence.} The author used the large language models ChatGPT (OpenAI) and Claude (Anthropic) to write and debug the symbolic and numerical verification code, to check mathematical derivations and carry out calculations, to organise the code repository and write its documentation, to check spelling and grammar, and to compose the \LaTeX{} source and render the PDF. The author reviewed, verified and takes full responsibility for all content, including every derivation, result and statement. The models are not authors of this article.
+\noindent\textbf{Use of artificial intelligence.} O.\,L.\ Santos-Pereira used the large language models ChatGPT (OpenAI) and Claude (Anthropic) to write and debug the symbolic and numerical verification code, to check mathematical derivations and carry out calculations, to organise the code repository and write its documentation, to check spelling and grammar, and to compose the \LaTeX{} source and render the PDF. O.\,L.\ Santos-Pereira reviewed and verified the output. The authors take full responsibility for all content, including every derivation, result and statement. The models are not authors of this article.
 
-\noindent\textbf{Data availability.} See Section~\ref{sec:data-availability}.
+\noindent\textbf{Data availability.} The scripts, stored numerical solutions, result tables and figures that support this article are available at \url{https://github.com/ozsp12/project_wdt_ricciflow}. The folder \texttt{src} contains the symbolic and numerical scripts, and \texttt{assets} contains the tables, figures, logs and checksums they generate. The command \texttt{python run\_all.py} reproduces the calculations and figures. Appendix~\ref{app:verification} identifies the scripts and associated tables.
 
+\clearpage
 \bibliographystyle{unsrtnat}
 \bibliography{references}
 
+\clearpage
 \section*{Supplementary material}
 \appendix
 \section{Tensor components}
@@ -1576,6 +1591,7 @@ R=2Q,\qquad R_{\mu\nu}R^{\mu\nu}=2Q^2,
 \ee
 The product identity in Eq.~\eqref{eq:two-dimensional-riemann} establishes flatness. Vanishing scalar invariants alone need not imply flatness for an arbitrary Lorentzian metric.
 
+\clearpage
 \section{Symbolic and numerical verification}
 \label{app:verification}
 

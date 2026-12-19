@@ -12,7 +12,7 @@ from pathlib import Path
 import paths as p
 from equations import NUMBERS
 
-URL = "https://github.com/ozsp12/wdt_ricci_flow_warped"
+URL = "https://github.com/ozsp12/project_wdt_ricciflow"
 
 
 def _metadata():
@@ -26,7 +26,8 @@ def _metadata():
     orcid = grab(r"\\newcommand\{\\AuthorORCID\}\{([^}]+)\}")
     date = grab(r"\\date\{([^}]+)\}")
     figures = re.findall(r"\\includegraphics(?:\[[^]]*\])?\{figs/([^}]+)\}", source)
-    return title, author, email, orcid, date, figures
+    coauthor = grab(r"\\newcommand\{\\CoauthorName\}\{([^}]+)\}").replace(r"\ ", " ")
+    return title, author, coauthor, email, orcid, date, figures
 
 
 def _rows(name):
@@ -177,7 +178,7 @@ def _table_guide():
 
 def render(runtime_seconds, commit, overall, total, passed):
     """Write both guides using the completed run, including unsuccessful runs."""
-    title, author, email, orcid, date, figures = _metadata()
+    title, author, coauthor, email, orcid, date, figures = _metadata()
     summary = _rows("summary.csv")
     complete = bool(summary) and all(
         row["status"] == "PASS" and int(row["failed"]) == 0
@@ -194,17 +195,21 @@ def render(runtime_seconds, commit, overall, total, passed):
     python_series = re.search(r"python=([0-9.]+)", (p.ROOT / "environment.yml").read_text(encoding="utf-8"))[1]
     guide = rf"""# {title}
 
-{author} · [Read the article](manuscript/ricci_flow_routeA.pdf) · [Browse the evidence](assets/README.md)
+{author} and {coauthor} · [Read the article](manuscript/ricci_flow_routeA.pdf) · [Browse the evidence](assets/README.md)
 
 Lorentzian Ricci flow removes the curvature of a subluminal planar warp-drive wall. For a superluminal wall, Killing horizons obstruct a smooth flat endpoint. For a rigid wall the stationary reduction gives logarithmic diffusion of the Killing norm in a tortoise coordinate. A bounded positive subluminal solution converges uniformly to flat spacetime. In the superluminal case regularity at the two horizons fixes the fluxes and bounds the lifetime of regular flow. The selected interior solution loses its integrated Killing norm at a finite flow parameter. The article also characterises the Ricci-flat shifts that solve the vector Burgers equation.
 
-**Article.** {author} ({date}). [*{title}*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
+**Article.** {author} and {coauthor} ({date}). [*{title}*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
 
 **Repository.** {author}. [*{title}*]({URL}). Verification code, numerical solutions and figures. The calculation recorded here uses revision {revision}.
 
+## 2026 research baseline
+
+This repository contains the version 6 research manuscript and its computational evidence. Development conventions are recorded in [AGENTS.md](AGENTS.md). The [2027 research backlog](BACKLOG_2027.md) separates open mathematical problems from the remaining publication steps. The manuscript is a pre-submission draft, and the computational release does not imply journal acceptance.
+
 ## Scope
 
-The scripts check tensor identities for the sign-reversed Alcubierre and Natário shifts by symbolic simplification and independent evaluations at exact rational data. They also check the stationary reduction to logarithmic diffusion, compare subluminal decay with its linear prediction and test the superluminal interior mass law. The finite grids measure selected solutions, while the uniform convergence proof in the article applies to the stated bounded positive class.
+The scripts check tensor identities for the sign-reversed Alcubierre and Natário shifts by symbolic simplification and independent evaluations at exact rational data. They also check the stationary reduction to logarithmic diffusion, compare subluminal decay with its linear prediction and test the superluminal integrated Killing-norm loss law. The finite grids measure selected solutions, while the uniform convergence proof in the article applies to the stated bounded positive class.
 
 Existence for unrestricted Lorentzian data, continuation through the superluminal exterior and evolution of spherical walls remain outside these computations. The article treats chart injectivity and entropy admissibility analytically. Checking a local Jacobian does not establish a global chart.
 
@@ -227,6 +232,8 @@ The auxiliary flow parameter $\lambda$ has dimensions of length squared. The sca
 ```text
 .
 ├── README.md
+├── AGENTS.md
+├── BACKLOG_2027.md
 ├── LICENSE
 ├── CITATION.cff
 ├── run_all.py
@@ -277,6 +284,20 @@ The symbolic and figure-check tables are expected to reproduce byte for byte in 
 
 The scripts ran in approximately **{runtime_seconds:.1f} seconds** on Python {platform.python_version()}. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
 
+## Manuscript build
+
+From the repository root, change to `manuscript/` and run the following with a TeX distribution containing the packages in the preamble and the `unsrtnat` bibliography style.
+
+```shell
+cd manuscript
+pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_routeA.tex
+bibtex ricci_flow_routeA
+pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_routeA.tex
+pdflatex -interaction=nonstopmode -halt-on-error ricci_flow_routeA.tex
+```
+
+The manuscript figures are generated by the runner and copied into `manuscript/figs/` for standalone typesetting. After an equation renumbering, run `python src/equations.py` from the repository root after compiling and rerun the checks.
+
 ## Numerical methods
 
 {_numerics()}
@@ -291,13 +312,13 @@ The following table reproduces [summary.csv](assets/tables/summary.csv).
 
 ## Use of artificial intelligence
 
-The author used the large language models ChatGPT (OpenAI) and Claude (Anthropic) to write and debug the symbolic and numerical verification code, to check mathematical derivations and carry out calculations, to organise the code repository and write its documentation, to check spelling and grammar, and to compose the LaTeX source and render the PDF. The author reviewed, verified and takes full responsibility for all content, including every derivation, result and statement. The models are not authors of this article.
+O. L. Santos-Pereira used the large language models ChatGPT (OpenAI) and Claude (Anthropic) to write and debug the symbolic and numerical verification code, to check mathematical derivations and carry out calculations, to organise the code repository and write its documentation, to check spelling and grammar, and to compose the LaTeX source and render the PDF. O. L. Santos-Pereira reviewed and verified the output. The authors take full responsibility for all content, including every derivation, result and statement, as stated in the manuscript. The models are not authors of this article.
 
 ## Licence, citation and contact
 
 The code is distributed under the [Massachusetts Institute of Technology (MIT) licence](LICENSE). The generated data and figures are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Please cite the article and the repository snapshot used in your work. [CITATION.cff](CITATION.cff) provides the citation metadata in Citation File Format. Contact {author} at [{email}](mailto:{email}). The author’s Open Researcher and Contributor Identifier (ORCID) is [{orcid}](https://orcid.org/{orcid}).
+Please cite the article and the repository snapshot used in your work. [CITATION.cff](CITATION.cff) provides the citation metadata in Citation File Format. Contact {author} at [{email}](mailto:{email}). The corresponding author’s Open Researcher and Contributor Identifier (ORCID) is [{orcid}](https://orcid.org/{orcid}).
 """
 
     evidence = rf"""# Computational evidence and artefact record
