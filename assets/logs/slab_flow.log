@@ -1,0 +1,9 @@
+cells=9001, spacing=0.01, fluxes=(0, 0), samples=121, function evaluations=1475, relative tolerance=1e-09, absolute tolerance=1e-10
+cells=2401, spacing=0.0025, fluxes=(16.0000036011, -16.0000036011), samples=60, function evaluations=3725, relative tolerance=1e-09, absolute tolerance=1e-10
+subluminal_flow.csv: 121 rows
+subluminal_summary.csv: 1 rows
+superluminal_mass_law.csv: 60 rows
+superluminal_summary.csv: 1 rows
+{"M": 0.5388266800204837, "largest_drift": 1.204687027911433e-08, "initial_curvature_error": 0.0034245852147879842, "initial_curvature_error_percent": 0.3424585214787984, "tolerance": 1e-07, "initial_curvature_tolerance": 0.005, "bound_tolerance": 1e-10, "R_b": 1.0, "sigma_Rb": 8.0, "v_s": 0.5, "norm_infinity": 0.75, "linear_prediction": 0.24430125595145996, "half_width_Rb": 45.0, "cells": 9001, "samples": 121, "mass_unit": "R_b", "curvature_error_unit": "relative", "solver_rtol": 1e-09, "solver_atol": 1e-10, "status": "PASS"}
+{"L_h": 2.000000056267572, "kappa_minus": 8.000001800562188, "kappa_plus": 8.000001800562188, "lambda_star": 0.062499987691472296, "initial_numerical_integral": 2.000040410109625, "largest_residual": 2.066105331266499e-08, "discrepancy_against_analytic_intercept": 4.035387647227662e-05, "tolerance": 1e-07, "continuum_tolerance": 0.0001, "initial_intercept_offset": 4.035384205325343e-05, "root_error": 2.220446049250313e-14, "root_tolerance": 1e-10, "X_minus": -1.000000028133786, "X_plus": 1.000000028133786, "R_b": 1.0, "sigma_Rb": 8.0, "v_s": 2.0, "half_width_Rb": 3.0, "cells": 2401, "samples": 60, "final_fraction": 0.97, "integral_unit": "R_b", "kappa_unit": "R_b^-1", "lambda_unit": "R_b^2", "solver_rtol": 1e-09, "solver_atol": 1e-10, "status": "PASS"}
+slab_flow.json.xz SHA-256: cd8afd3ce05b04863092e22a4c5a9d1e2e6a0d354051b33d367f4f2ed466e264

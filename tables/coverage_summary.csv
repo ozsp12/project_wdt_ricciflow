@@ -1,6 +1,0 @@
-status,equation_labels,scope
-EXACT CHECK,151,Label mapped to exact residual checks under its recorded assumptions.
-GROUP LABEL,11,Parent label of separately catalogued subequations.
-DEFINITION,11,Definition or notation; not an independent theorem.
-MODEL LAW,6,Chosen evolution or physical model law; not derived by the tensor check.
-DOMAIN/ANALYSIS,3,Domain restriction or analytical assumption; no global PDE proof is claimed.

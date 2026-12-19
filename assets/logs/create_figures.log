@@ -1,0 +1,11 @@
+Wrote characteristics.pdf (30271 bytes)
+Wrote characteristics.png (249986 bytes)
+PASS characteristics.a.initial_amplitude value=0.8000000000000003 reference=0.8 residual=2.22045e-16 tolerance=1e-12
+PASS characteristics.a.profile_count value=3 reference=3 residual=0 tolerance=1e-12
+PASS characteristics.b.caustic_time value=1.457277488498202 reference=1.457277488498202 residual=0 tolerance=1e-12
+Wrote rigid_wall.pdf (19054 bytes)
+Wrote rigid_wall.png (81965 bytes)
+PASS rigid_wall.a.radius value=1 reference=1 residual=0 tolerance=1e-12
+PASS rigid_wall.a.speed value=1 reference=1 residual=0 tolerance=1e-12
+PASS rigid_wall.a.sigma_Rb value=8 reference=8 residual=0 tolerance=1e-12
+PASS rigid_wall.b.reflection_error value=1.84741111297626e-13 reference=0 residual=1.84741e-13 tolerance=1e-12

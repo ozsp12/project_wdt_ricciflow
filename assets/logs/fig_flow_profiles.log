@@ -1,0 +1,14 @@
+PASS fig_flow_profiles.a.lambda_over_Rb2_0 value=0 reference=0 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.a.lambda_over_Rb2_1 value=0.01 reference=0.01 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.a.lambda_over_Rb2_2 value=0.1 reference=0.1 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.a.lambda_over_Rb2_3 value=1 reference=1 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.a.lambda_over_Rb2_4 value=10 reference=10 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.a.profile_count value=5 reference=5 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.a.speed value=0.5 reference=0.5 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.b.max_profile_discrepancy value=0 reference=0 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.b.linear_coefficient value=0.08775735644610641 reference=0.08775735644610641 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.c.last_lambda_over_lambda_star value=0.97 reference=0.97 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.c.initial_linear_law value=2.000000056267572 reference=2.000000056267572 residual=0 tolerance=1e-12
+PASS fig_flow_profiles.c.exhausted_linear_law value=0 reference=0 residual=0 tolerance=1e-12
+Wrote fig_flow_profiles.pdf (42966 bytes)
+Wrote fig_flow_profiles.png (160024 bytes)

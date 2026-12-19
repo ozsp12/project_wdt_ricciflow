@@ -5,7 +5,7 @@ The principal check constructs coordinate Christoffel symbols and Ricci curvatur
 from arbitrary metric two-jets, then compares their orthonormal projections with
 the compact strain/vorticity formula. No relativity package is required.
 
-Run with Python 3 and SymPy: python symbolic_verification.py
+Run from the repository root with python src/symbolic_verification.py.
 """
 from __future__ import annotations
 
@@ -13,10 +13,7 @@ import random
 import sympy as sp
 
 
-def zero_matrix(matrix: sp.Matrix, label: str) -> None:
-    residual = matrix.applyfunc(sp.simplify)
-    if residual != sp.zeros(*matrix.shape):
-        raise AssertionError(f"{label}: {residual}")
+from symbolic_records import Checks
 
 
 def coordinate_ricci_from_jets(g, dg, ddg):
@@ -48,7 +45,7 @@ def coordinate_ricci_from_jets(g, dg, ddg):
         for a in range(n)))
 
 
-def generic_two_jet_check(seed: int) -> None:
+def generic_two_jet_check(tests: Checks, seed: int) -> None:
     """Exact dense second-jet check, including nonzero velocity and vorticity."""
     random_generator = random.Random(seed)
     rational = lambda: sp.Rational(random_generator.randint(-5, 5), 7)
@@ -102,16 +99,20 @@ def generic_two_jet_check(seed: int) -> None:
     expected[1:4, 1:4] = spatial
     for i in range(3):
         expected[0, i + 1] = expected[i + 1, 0] = mixed[i]
-    zero_matrix(ricci_frame - expected, f"Ricci two-jet seed {seed}")
+    def check(label, description, residual):
+        tests.check(label, f"Two-jet seed {seed}, {description}", residual, rational=True)
 
-    # Reconstruct ADM variations directly from g_s=-2 Ricci in coordinates.
+    check("eq:vector-ricci", "adapted-frame Ricci tensor", ricci_frame - expected)
+
+    # Reconstruct lapse, shift and spatial rates from the coordinate Ricci tensor.
     h_s = -2 * ricci_coordinate[1:4, 1:4]
     v_s = 2 * ricci_coordinate[0, 1:4].T - h_s * velocity
     alpha_s = (2 * ricci_coordinate[0, 0]
                + (velocity.T * h_s * velocity)[0]
                + 2 * velocity.dot(v_s)) / 2
-    zero_matrix(v_s - 2 * mixed, f"ADM shift seed {seed}")
-    assert sp.simplify(alpha_s - expected[0, 0]) == 0
+    check("eq:vector-initial-flow", "spatial metric rate", h_s + 2*spatial)
+    check("eq:vector-initial-flow", "shift rate", v_s - 2*mixed)
+    check("eq:vector-initial-flow", "lapse rate", alpha_s - expected[0, 0])
 
     # Independent acceleration-gradient rewriting.
     acceleration_gradient = sp.Matrix(3, 3, lambda i, j:
@@ -122,12 +123,13 @@ def generic_two_jet_check(seed: int) -> None:
                             + expansion * strain - strain * strain
                             - rotation * rotation
                             + strain * rotation - rotation * strain)
-    zero_matrix(spatial - acceleration_spatial, f"acceleration rewrite seed {seed}")
-    assert sp.simplify(expected[0, 0] + sp.trace(acceleration_gradient)
-                       - sp.trace(rotation * rotation)) == 0
+    check("eq:vector-acceleration-ricci", "acceleration form of spatial Ricci tensor",
+          spatial - acceleration_spatial)
+    check("eq:vector-acceleration-ricci", "acceleration form of normal Ricci component",
+          expected[0, 0] + sp.trace(acceleration_gradient) - sp.trace(rotation * rotation))
 
 
-def scalar_and_example_checks() -> None:
+def scalar_and_example_checks(tests: Checks) -> None:
     t, x, y, z, s = sp.symbols("t x y z s", real=True)
     beta = sp.Function("beta")(t, x, y, z)
     gradient = sp.Matrix([[sp.diff(beta, x), sp.diff(beta, y), sp.diff(beta, z)],
@@ -144,34 +146,61 @@ def scalar_and_example_checks() -> None:
          sp.diff(beta, y)**2/2, sp.diff(beta, y)*sp.diff(beta, z)/2],
         [material(sp.diff(beta, z))/2 + sp.diff(beta, x)*sp.diff(beta, z),
          sp.diff(beta, y)*sp.diff(beta, z)/2, sp.diff(beta, z)**2/2]])
-    zero_matrix(spatial - expected, "general one-shift reduction")
-    a = sp.symbols("a", real=True, nonzero=True)
-    chi = 1 - 2*a*a*s
-    assert sp.diff(chi, s) == -2*a*a
-    assert sp.simplify((2*a*a/chi) * chi - 2*a*a) == 0
-    # Isotropic vector Burgers: v=x/t, yet Ricci spatial=2/t² I.
+    check = tests.check
+    check("eq:scalar-Ricci", "Reduction of the vector formula to a longitudinal shift",
+          spatial - expected)
+
+    # Substitute the smooth radial profile away from its origin.
+    speed = sp.symbols("v_s", real=True)
+    radius = sp.sqrt((x-sp.Function("x_s")(t))**2 + y**2 + z**2)
+    f = sp.Function("f")
+    r = sp.Symbol("r", positive=True)
+    derivative = sp.diff(f(r), r).subs(r, radius)
+    for j, transverse in enumerate((y,z), start=1):
+        rate = -2*expected[j,j].subs(beta, speed*f(radius)).doit()
+        check("eq:radial-rates", f"Radial wall, spatial metric rate h_{transverse}{transverse}",
+              rate + speed**2 * derivative**2 * transverse**2 / radius**2)
+
+    gamma = sp.symbols("gamma", real=True, nonzero=True)
+    chi = 1 - 2*gamma**2*s
+    check("eq:exact-shrinking", "Affine multiplier rate", sp.diff(chi, s) + 2*gamma**2)
+    check("eq:exact-shrinking-R", "Scalar curvature times affine multiplier",
+          (2*gamma**2/chi) * chi - 2*gamma**2)
+
     H = 1/t
-    assert sp.simplify(sp.diff(H, t) + H*H) == 0
-    assert sp.simplify(sp.diff(H, t) + 3*H*H) == 2/t**2
-    # A curved Ricci-flat fixed point: generic Kasner exponents.
+    check("eq:vector-counterexample-strain", "Isotropic Burgers acceleration coefficient",
+          sp.diff(H, t) + H**2)
+    check("eq:vector-counterexample-curvature", "Isotropic spatial Ricci eigenvalue",
+          sp.diff(H, t) + 3*H**2 - 2/t**2)
+
+    # The particular Kasner exponents used for the curvature invariant.
     p = [sp.Rational(-1, 3), sp.Rational(2, 3), sp.Rational(2, 3)]
-    assert sum(p) == sum(pi*pi for pi in p) == 1
-    assert all(sp.simplify(pi*(sum(p)-1)/t**2) == 0 for pi in p)
+    check("eq:vector-kasner-shift", "Kasner exponent sum", sum(p)-1, rational=True)
+    check("eq:vector-kasner-shift", "Kasner sum of squares",
+          sum(pi**2 for pi in p)-1, rational=True)
+    for axis, pi in zip((x,y,z), p):
+        check("eq:vector-kasner", f"Kasner spatial Ricci component R_{axis}{axis}",
+              pi * (sum(p)-1) / t**2)
     kretschmann = 4 * (sum(pi*pi*(pi-1)**2 for pi in p)
         + sum(p[i]**2*p[j]**2 for i in range(3) for j in range(i+1, 3))) / t**4
-    assert sp.simplify(kretschmann - sp.Rational(64, 27)/t**4) == 0
-    # Schwarzschild PG eigenvalues, cancellation against coordinate acceleration.
-    r, mass = sp.symbols("r M", positive=True)
-    f = -sp.sqrt(2*mass/r)
-    radial_strain, tangential_strain = sp.diff(f, r), f/r
+    check("eq:vector-kasner-invariant", "Kasner Kretschmann scalar",
+          kretschmann - sp.Rational(64, 27)/t**4)
+
+    # Schwarzschild in Painlevé–Gullstrand coordinates.
+    mass = sp.symbols("M", positive=True)
+    velocity = -sp.sqrt(2*mass/r)
+    radial_strain, tangential_strain = sp.diff(velocity, r), velocity/r
     theta = radial_strain + 2*tangential_strain
-    assert sp.simplify(f*sp.diff(theta, r) + radial_strain**2 + 2*tangential_strain**2) == 0
-    for eigenvalue in [radial_strain, tangential_strain]:
-        assert sp.simplify(f*sp.diff(eigenvalue, r) + theta*eigenvalue) == 0
-    assert sp.simplify(f*sp.diff(f, r)) == -mass/r**2
+    check("eq:vector-schwarzschild-pg", "Schwarzschild normal Ricci component",
+          -velocity*sp.diff(theta, r) - radial_strain**2 - 2*tangential_strain**2)
+    for direction, eigenvalue in (("radial",radial_strain),("tangential",tangential_strain)):
+        check("eq:vector-schwarzschild-pg", f"Schwarzschild {direction} Ricci eigenvalue",
+              velocity*sp.diff(eigenvalue, r) + theta*eigenvalue)
+    check("eq:vector-schwarzschild-acceleration", "Radial coordinate acceleration",
+          velocity*sp.diff(velocity, r) + mass/r**2)
 
 
-def general_conformal_ricci_check() -> None:
+def general_conformal_ricci_check(tests: Checks) -> None:
     """Derive conformal Ricci directly, without using the conformal law."""
     t, x = sp.symbols("t x", real=True)
     coordinates = (t, x)
@@ -197,48 +226,51 @@ def general_conformal_ricci_check() -> None:
              + (1-beta**2)*sp.diff(u, x, x)
              - sp.diff(beta, x)*sp.diff(u, t)
              - (sp.diff(beta, t) + 2*beta*sp.diff(beta, x))*sp.diff(u, x))
-    zero_matrix(ricci - (Q-box_u)*seed, "general symbolic conformal Ricci law")
+    tests.check("eq:conformal-Ricci", "Conformal Ricci law from direct connection derivatives",
+                ricci - (Q-box_u)*seed)
     # With chi=exp(2u), g_s=-2 Ric reduces to chi_s=Box(log chi)-2Q.
     scalar_curvature = sp.trace(inverse*ricci)
     # Expand the residual before simplifying: this also avoids SymPy's
     # exponential/trigonometric collector on multivariate Derivative objects.
-    assert sp.simplify(sp.expand(scalar_curvature
-                       - sp.exp(-2*u)*(2*Q-2*box_u))) == 0
+    tests.check("eq:conformal-Ricci", "Scalar contraction of the conformal Ricci law",
+                sp.expand(scalar_curvature - sp.exp(-2*u)*(2*Q-2*box_u)))
 
 
-def characteristic_minkowski_chart_check() -> None:
+def characteristic_minkowski_chart_check(tests: Checks) -> None:
     """Check exact pullback and Jacobians for arbitrary smooth initial b(xi)."""
-    t, xi, eta, xi0, rapidity0 = sp.symbols("t xi eta xi0 rapidity0", real=True)
+    t, xi, zeta, xi0, rapidity0 = sp.symbols("t xi zeta xi0 rapidity0", real=True)
     b = sp.Function("b")
     rapidity = b(xi) + rapidity0
     J = 1 + t*sp.diff(b(xi), xi)
     T = (t*sp.cosh(rapidity)
-         + sp.Integral(sp.sinh(b(eta)+rapidity0), (eta, xi0, xi)))
+         + sp.Integral(sp.sinh(b(zeta)+rapidity0), (zeta, xi0, xi)))
     X = (t*sp.sinh(rapidity)
-         + sp.Integral(sp.cosh(b(eta)+rapidity0), (eta, xi0, xi)))
+         + sp.Integral(sp.cosh(b(zeta)+rapidity0), (zeta, xi0, xi)))
     jacobian = sp.Matrix([T, X]).jacobian([t, xi])
     pullback = jacobian.T * sp.diag(-1, 1) * jacobian
-    zero_matrix(pullback - sp.diag(-1, J**2), "characteristic Minkowski pullback")
-    assert sp.simplify(jacobian.det()-J) == 0
+    tests.check("eq:synchronous-main", "Minkowski pullback to characteristic coordinates",
+                pullback - sp.diag(-1, J**2))
+    tests.check("eq:characteristic-Jacobian", "Jacobian of inertial coordinates in (t,xi)",
+                jacobian.det() - J)
     characteristic_x = xi + t*b(xi)
-    assert sp.diff(characteristic_x, xi) == J
-    assert sp.diff(characteristic_x, t) == b(xi)
-    # Compose with d(t,xi)/d(t,x) only on a domain where J != 0.
+    tests.check("eq:characteristic-Jacobian", "Spatial derivative of the characteristic map",
+                sp.diff(characteristic_x, xi) - J)
+    tests.check("eq:characteristic-odes", "Characteristic velocity",
+                sp.diff(characteristic_x, t) - b(xi))
+    # Compose with d(t,xi)/d(t,x) only where J is nonzero.
     inverse_characteristic_jacobian = sp.Matrix([[1, 0], [-b(xi)/J, 1/J]])
-    assert sp.simplify((jacobian*inverse_characteristic_jacobian).det()-1) == 0
+    tests.check("eq:chart-unit-det", "Jacobian of the inertial chart in (t,x)",
+                (jacobian*inverse_characteristic_jacobian).det()-1)
 
 
 def main() -> None:
+    tests = Checks("S", "symbolic_verification.py")
     for seed in [7, 29, 113]:
-        generic_two_jet_check(seed)
-        print(f"PASS: direct coordinate Ricci, 3+1 variations, acceleration form (seed {seed})")
-    scalar_and_example_checks()
-    print("PASS: one-shift reduction, conformal scaling, Burgers counterexample, Kasner, Schwarzschild PG")
-    general_conformal_ricci_check()
-    print("PASS: general symbolic two-dimensional conformal Ricci tensor and scalar")
-    characteristic_minkowski_chart_check()
-    print("PASS: exact characteristic Minkowski pullback and both Jacobians")
-    print("All exact symbolic checks passed.")
+        generic_two_jet_check(tests, seed)
+    scalar_and_example_checks(tests)
+    general_conformal_ricci_check(tests)
+    characteristic_minkowski_chart_check(tests)
+    tests.save()
 
 
 if __name__ == "__main__":

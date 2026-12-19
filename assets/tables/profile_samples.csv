@@ -1,0 +1,13 @@
+check_id,figure,panel,quantity,value,reference,residual,tolerance,units,status
+fig_flow_profiles.a.lambda_over_Rb2_0,fig_flow_profiles,a,lambda_over_Rb2_0,0.0,0.0,0.0,1e-12,1,PASS
+fig_flow_profiles.a.lambda_over_Rb2_1,fig_flow_profiles,a,lambda_over_Rb2_1,0.01,0.01,0.0,1e-12,1,PASS
+fig_flow_profiles.a.lambda_over_Rb2_2,fig_flow_profiles,a,lambda_over_Rb2_2,0.1,0.1,0.0,1e-12,1,PASS
+fig_flow_profiles.a.lambda_over_Rb2_3,fig_flow_profiles,a,lambda_over_Rb2_3,1.0,1.0,0.0,1e-12,1,PASS
+fig_flow_profiles.a.lambda_over_Rb2_4,fig_flow_profiles,a,lambda_over_Rb2_4,10.0,10.0,0.0,1e-12,1,PASS
+fig_flow_profiles.a.profile_count,fig_flow_profiles,a,profile_count,5.0,5.0,0.0,1e-12,count,PASS
+fig_flow_profiles.a.speed,fig_flow_profiles,a,speed,0.5,0.5,0.0,1e-12,1,PASS
+fig_flow_profiles.b.max_profile_discrepancy,fig_flow_profiles,b,max_profile_discrepancy,0.0,0.0,0.0,1e-12,1,PASS
+fig_flow_profiles.b.linear_coefficient,fig_flow_profiles,b,linear_coefficient,0.08775735644610641,0.08775735644610641,0.0,1e-12,1,PASS
+fig_flow_profiles.c.last_lambda_over_lambda_star,fig_flow_profiles,c,last_lambda_over_lambda_star,0.97,0.97,0.0,1e-12,1,PASS
+fig_flow_profiles.c.initial_linear_law,fig_flow_profiles,c,initial_linear_law,2.000000056267572,2.000000056267572,0.0,1e-12,R_b,PASS
+fig_flow_profiles.c.exhausted_linear_law,fig_flow_profiles,c,exhausted_linear_law,0.0,0.0,0.0,1e-12,R_b,PASS
