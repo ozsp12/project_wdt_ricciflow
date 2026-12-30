@@ -4,13 +4,13 @@ Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro · [Read the article](manuscrip
 
 Lorentzian Ricci flow removes the curvature of a subluminal planar warp-drive wall. For a superluminal wall, Killing horizons obstruct a smooth flat endpoint. For a rigid wall the stationary reduction gives logarithmic diffusion of the Killing norm in a tortoise coordinate. A bounded positive subluminal solution converges uniformly to flat spacetime. In the superluminal case regularity at the two horizons fixes the fluxes and bounds the lifetime of regular flow. The selected interior solution loses its integrated Killing norm at a finite flow parameter. The article also characterises the Ricci-flat shifts that solve the vector Burgers equation.
 
-**Article.** Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro (16 December 2026). [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
+**Article.** Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro (30 December 2026). [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
 
-**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/project_wdt_ricciflow). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`ac8cd6123487`](https://github.com/ozsp12/project_wdt_ricciflow/commit/ac8cd61234871c0a6722029c2d845f52c7138f5f).
+**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/project_wdt_ricciflow). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`c322beebf554`](https://github.com/ozsp12/project_wdt_ricciflow/commit/c322beebf55461fdafef15a2bec4d794f2b611bd).
 
 ## 2026 research baseline
 
-This repository contains the version 6 research manuscript and its computational evidence. Development conventions are recorded in [AGENTS.md](AGENTS.md). The [2027 research backlog](BACKLOG_2027.md) separates open mathematical problems from the remaining publication steps. The manuscript is a pre-submission draft, and the computational release does not imply journal acceptance.
+This repository contains the version 7 research manuscript and its computational evidence. Development conventions are recorded in [AGENTS.md](AGENTS.md). The [2027 research backlog](BACKLOG_2027.md) separates open mathematical problems from the remaining publication steps. The manuscript is a pre-submission draft, and the computational release does not imply journal acceptance.
 
 ## Scope
 
@@ -101,7 +101,7 @@ python run_all.py
 
 The symbolic and figure-check tables are expected to reproduce byte for byte in any conforming environment. For byte-for-byte comparisons of `subluminal_flow.csv`, `subluminal_summary.csv`, `curvature_decay.csv`, `superluminal_mass_law.csv`, `superluminal_summary.csv` and `slab_flow.json.xz`, use the recorded interpreter and library builds. Other Python 3.12 builds may produce small floating-point differences. In a comparison of Python 3.12.10 and 3.12.16 on the same host with the pinned libraries, the tables and compressed solution were byte-identical. Both runs met every acceptance criterion and reproduced the article’s numerical results at the quoted precision.
 
-The scripts ran in approximately **58.3 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
+The scripts ran in approximately **67.3 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
 
 ## Manuscript build
 
