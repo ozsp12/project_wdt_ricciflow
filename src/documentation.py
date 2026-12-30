@@ -6,6 +6,7 @@ asset directory. The row totals in the article guide are read back from disk.
 from __future__ import annotations
 
 import platform
+from datetime import date as calendar_date
 import re
 from pathlib import Path
 
@@ -25,6 +26,9 @@ def _metadata():
     email = grab(r"\\newcommand\{\\AuthorEmail\}\{([^}]+)\}")
     orcid = grab(r"\\newcommand\{\\AuthorORCID\}\{([^}]+)\}")
     date = grab(r"\\date\{([^}]+)\}")
+    if date == r"\today":
+        today = calendar_date.today()
+        date = f"{today.day} {today:%B %Y}"
     figures = re.findall(r"\\includegraphics(?:\[[^]]*\])?\{figs/([^}]+)\}", source)
     coauthor = grab(r"\\newcommand\{\\CoauthorName\}\{([^}]+)\}").replace(r"\ ", " ")
     return title, author, coauthor, email, orcid, date, figures
@@ -205,7 +209,7 @@ Lorentzian Ricci flow removes the curvature of a subluminal planar warp-drive wa
 
 ## 2026 research baseline
 
-This repository contains the version 6 research manuscript and its computational evidence. Development conventions are recorded in [AGENTS.md](AGENTS.md). The [2027 research backlog](BACKLOG_2027.md) separates open mathematical problems from the remaining publication steps. The manuscript is a pre-submission draft, and the computational release does not imply journal acceptance.
+This repository contains the version 7 research manuscript and its computational evidence. Development conventions are recorded in [AGENTS.md](AGENTS.md). The [2027 research backlog](BACKLOG_2027.md) separates open mathematical problems from the remaining publication steps. The manuscript is a pre-submission draft, and the computational release does not imply journal acceptance.
 
 ## Scope
 

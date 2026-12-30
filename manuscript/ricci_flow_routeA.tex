@@ -69,7 +69,7 @@ and the Dissolution of the Warp}
   \AuthorName\AuthorContact{\AuthorORCID}{\AuthorEmail}%
   \enspace and\enspace \CoauthorName\AuthorContact{\CoauthorORCID}{\CoauthorEmail}\\[2mm]
   \small\AuthorAffiliation}
-\date{16 December 2026}
+\date{\today}
 \begin{document}
 \maketitle
 \vspace{-1.5em} % Remove the extra space beneath the title block.
@@ -1498,13 +1498,13 @@ The spherical wall and the superluminal exterior pose two open problems. The tra
 \noindent We dedicate this article to the memory of our colleague and collaborator, Professor Everton Murilo Carvalho de Abreu. Our joint study of pressureless dust in the Alcubierre spacetime first led us to the inviscid Burgers equation. We return to that equation here with gratitude for the years we spent working together.
 
 \section*{Declarations}
-\noindent\textbf{Funding.} [AUTHOR TO COMPLETE]
+\noindent\textbf{Funding.} The authors received no specific funding for this work.
 
-\noindent\textbf{Competing interests.} O.\,L.\ Santos-Pereira declares no competing interests.
+\noindent\textbf{Competing interests.} The authors declare no competing interests.
 
 \noindent\textbf{Use of artificial intelligence.} O.\,L.\ Santos-Pereira used the large language models ChatGPT (OpenAI) and Claude (Anthropic) to write and debug the symbolic and numerical verification code, to check mathematical derivations and carry out calculations, to organise the code repository and write its documentation, to check spelling and grammar, and to compose the \LaTeX{} source and render the PDF. O.\,L.\ Santos-Pereira reviewed and verified the output. The authors take full responsibility for all content, including every derivation, result and statement. The models are not authors of this article.
 
-\noindent\textbf{Data availability.} The scripts, stored numerical solutions, result tables and figures that support this article are available at \url{https://github.com/ozsp12/project_wdt_ricciflow}. The folder \texttt{src} contains the symbolic and numerical scripts, and \texttt{assets} contains the tables, figures, logs and checksums they generate. The command \texttt{python run\_all.py} reproduces the calculations and figures. Appendix~\ref{app:verification} identifies the scripts and associated tables.
+\noindent\textbf{Data availability.} See Section 8.
 
 \clearpage
 \bibliographystyle{unsrtnat}
@@ -1601,7 +1601,7 @@ The script \nolinkurl{src/symbolic_verification.py} constructs the metric, its d
 
 The script \nolinkurl{src/check_new.py} checks the planar curvature relation, flatness of the rescaled seed, the curvature formula of Theorem~\ref{thm:logdiff}, conformal closure and equivalence of Eqs.~\eqref{eq:chiXc} and~\eqref{eq:conformal-flow} for stationary $\chi$. The results in \nolinkurl{stationary_identities.csv} include the surface gravities, the horizon-curvature identity in Proposition~\ref{prop:obstruction}, flatness of the endpoint and the initial lapse rate.
 
-The finite-volume solver \nolinkurl{src/slab_flow.py} discretises Eq.~\eqref{eq:logdiff} in $\log\mathcal N$ and uses stiff integration in $\lambda$, storing the solutions in \nolinkurl{assets/data/slab_flow.json.xz}. The subluminal data in Figs.~\ref{fig:maps} and~\ref{fig:diagnostics} start with excess mass $0.5388\,R_{\rm b}$ and have a largest mass drift of $1.2\times10^{-8}\,R_{\rm b}$. The initial curvature agrees with $2Q$ to $0.34$ per cent in the maximum norm, with the discrepancy arising from the wall finite-difference error. The time series and summary are in \nolinkurl{subluminal_flow.csv} and \nolinkurl{subluminal_summary.csv}.
+The finite-volume solver \nolinkurl{src/slab_flow.py} discretises Eq.~\eqref{eq:logdiff} in $\log\mathcal N$ and uses stiff integration in $\lambda$, storing the solutions in \nolinkurl{assets/data/slab_flow.json.xz}. The subluminal data in Figs.~\ref{fig:maps} and~\ref{fig:diagnostics} start with excess Killing norm $\mathcal M=0.5388\,R_{\rm b}$ and $\mathcal M$ drifts by at most $1.2\times10^{-8}\,R_{\rm b}$. The initial curvature agrees with $2Q$ to $0.34$ per cent in the maximum norm, with the discrepancy arising from the wall finite-difference error. The time series and summary are in \nolinkurl{subluminal_flow.csv} and \nolinkurl{subluminal_summary.csv}.
 
 The superluminal calculation in \nolinkurl{superluminal_mass_law.csv} and \nolinkurl{superluminal_summary.csv} uses the fluxes fixed by horizon regularity. The largest absolute residual in the linear mass law through $0.97\lambda_\star$ is $2.1\times10^{-8}\,R_{\rm b}$ relative to the computed initial integral. The finite grid gives an initial integral of $2.00004041\,R_{\rm b}$, compared with the horizon separation $2.00000006\,R_{\rm b}$. The largest discrepancy from the continuum law with that separation as its intercept is $4.04\times10^{-5}\,R_{\rm b}$. Integration stops before extinction.
 
