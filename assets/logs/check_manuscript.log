@@ -1,26 +1,26 @@
-PASS M-001 eq:vector-ricci (158) General shift, normal Ricci component R_nn residual 0
-PASS M-002 eq:vector-ricci (158) General shift, mixed Ricci component R_nx residual 0
-PASS M-003 eq:vector-ricci (158) General shift, mixed Ricci component R_ny residual 0
-PASS M-004 eq:vector-ricci (158) General shift, mixed Ricci component R_nz residual 0
-PASS M-005 eq:vector-ricci (158) General shift, spatial Ricci component R_xx residual 0
-PASS M-006 eq:vector-ricci (158) General shift, spatial Ricci component R_xy residual 0
-PASS M-007 eq:vector-ricci (158) General shift, spatial Ricci component R_xz residual 0
-PASS M-008 eq:vector-ricci (158) General shift, spatial Ricci component R_yy residual 0
-PASS M-009 eq:vector-ricci (158) General shift, spatial Ricci component R_yz residual 0
-PASS M-010 eq:vector-ricci (158) General shift, spatial Ricci component R_zz residual 0
-PASS M-011 eq:vector-ricci-traces (160) Scalar curvature for the general shift residual 0
-PASS M-012 eq:scalar-Ricci (73) Full adapted-frame Ricci matrix for one shift residual 0
-PASS M-013 eq:scalar-R (74) Scalar curvature for a single shift residual 0
-PASS M-014 eq:full-Einstein-app (190) Normal Einstein component G_nn residual 0
-PASS M-015 eq:full-Einstein-app (190) Spatial Einstein component G_xx residual 0
-PASS M-016 eq:full-Einstein-app (190) Spatial Einstein component G_yy residual 0
-PASS M-017 eq:full-Einstein-app (190) Spatial Einstein component G_zz residual 0
-PASS M-018 eq:full-Einstein-app (190) Spatial Einstein component G_yz residual 0
-PASS M-019 eq:planar-invariants-app (196) Planar scalar curvature residual 0
-PASS M-020 eq:planar-invariants-app (196) Planar squared Ricci norm residual 0
-PASS M-021 eq:planar-invariants-app (196) Planar Kretschmann scalar residual 0
-PASS M-022 eq:conformal-Ricci (89) Conformal Ricci tensor from an arbitrary shift seed residual 0
-PASS M-023 eq:explicit-box (99) Longitudinal scalar wave operator residual 0
-PASS M-024 eq:exact-shrinking (101) Ricci flow of the affine seed residual 0
-PASS M-025 eq:exact-shrinking-R (103) Scalar curvature for the affine seed residual 0
+PASS M-001 eq:vector-ricci (232) General shift, normal Ricci component R_nn residual 0
+PASS M-002 eq:vector-ricci (232) General shift, mixed Ricci component R_nx residual 0
+PASS M-003 eq:vector-ricci (232) General shift, mixed Ricci component R_ny residual 0
+PASS M-004 eq:vector-ricci (232) General shift, mixed Ricci component R_nz residual 0
+PASS M-005 eq:vector-ricci (232) General shift, spatial Ricci component R_xx residual 0
+PASS M-006 eq:vector-ricci (232) General shift, spatial Ricci component R_xy residual 0
+PASS M-007 eq:vector-ricci (232) General shift, spatial Ricci component R_xz residual 0
+PASS M-008 eq:vector-ricci (232) General shift, spatial Ricci component R_yy residual 0
+PASS M-009 eq:vector-ricci (232) General shift, spatial Ricci component R_yz residual 0
+PASS M-010 eq:vector-ricci (232) General shift, spatial Ricci component R_zz residual 0
+PASS M-011 eq:vector-ricci-traces (235) Scalar curvature for the general shift residual 0
+PASS M-012 eq:scalar-Ricci (103) Full adapted-frame Ricci matrix for one shift residual 0
+PASS M-013 eq:scalar-R (104) Scalar curvature for a single shift residual 0
+PASS M-014 eq:full-Einstein-app (276) Normal Einstein component G_nn residual 0
+PASS M-015 eq:full-Einstein-app (276) Spatial Einstein component G_xx residual 0
+PASS M-016 eq:full-Einstein-app (276) Spatial Einstein component G_yy residual 0
+PASS M-017 eq:full-Einstein-app (276) Spatial Einstein component G_zz residual 0
+PASS M-018 eq:full-Einstein-app (276) Spatial Einstein component G_yz residual 0
+PASS M-019 eq:planar-invariants-app (282) Planar scalar curvature residual 0
+PASS M-020 eq:planar-invariants-app (282) Planar squared Ricci norm residual 0
+PASS M-021 eq:planar-invariants-app (282) Planar Kretschmann scalar residual 0
+PASS M-022 eq:conformal-Ricci (122) Conformal Ricci tensor from an arbitrary shift seed residual 0
+PASS M-023 eq:explicit-box (136) Longitudinal scalar wave operator residual 0
+PASS M-024 eq:exact-shrinking (140) Ricci flow of the affine seed residual 0
+PASS M-025 eq:exact-shrinking-R (143) Scalar curvature for the affine seed residual 0
 check_manuscript.py checked 25 identities, 0 failed.

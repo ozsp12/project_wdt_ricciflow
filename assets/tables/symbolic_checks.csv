@@ -1,94 +1,94 @@
 check_id,manuscript_equation,description,method,residual,status,tolerance,script
-S-001,eq:vector-ricci (158),"Two-jet seed 7, adapted-frame Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-002,eq:vector-initial-flow (164),"Two-jet seed 7, spatial metric rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-003,eq:vector-initial-flow (164),"Two-jet seed 7, shift rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-004,eq:vector-initial-flow (164),"Two-jet seed 7, lapse rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-005,eq:vector-acceleration-ricci (168),"Two-jet seed 7, acceleration form of spatial Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-006,eq:vector-acceleration-ricci (168),"Two-jet seed 7, acceleration form of normal Ricci component",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-007,eq:vector-ricci (158),"Two-jet seed 29, adapted-frame Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-008,eq:vector-initial-flow (164),"Two-jet seed 29, spatial metric rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-009,eq:vector-initial-flow (164),"Two-jet seed 29, shift rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-010,eq:vector-initial-flow (164),"Two-jet seed 29, lapse rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-011,eq:vector-acceleration-ricci (168),"Two-jet seed 29, acceleration form of spatial Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-012,eq:vector-acceleration-ricci (168),"Two-jet seed 29, acceleration form of normal Ricci component",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-013,eq:vector-ricci (158),"Two-jet seed 113, adapted-frame Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-014,eq:vector-initial-flow (164),"Two-jet seed 113, spatial metric rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-015,eq:vector-initial-flow (164),"Two-jet seed 113, shift rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-016,eq:vector-initial-flow (164),"Two-jet seed 113, lapse rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-017,eq:vector-acceleration-ricci (168),"Two-jet seed 113, acceleration form of spatial Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-018,eq:vector-acceleration-ricci (168),"Two-jet seed 113, acceleration form of normal Ricci component",exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-019,eq:scalar-Ricci (73),Reduction of the vector formula to a longitudinal shift,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-020,eq:radial-rates (80),"Radial wall, spatial metric rate h_yy",symbolic simplification,0,PASS,0,symbolic_verification.py
-S-021,eq:radial-rates (80),"Radial wall, spatial metric rate h_zz",symbolic simplification,0,PASS,0,symbolic_verification.py
-S-022,eq:exact-shrinking (101),Affine multiplier rate,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-023,eq:exact-shrinking-R (103),Scalar curvature times affine multiplier,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-024,eq:vector-counterexample-strain (176),Isotropic Burgers acceleration coefficient,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-025,eq:vector-counterexample-curvature (177),Isotropic spatial Ricci eigenvalue,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-026,eq:vector-kasner-shift (179),Kasner exponent sum,exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-027,eq:vector-kasner-shift (179),Kasner sum of squares,exact rational evaluation,0,PASS,0,symbolic_verification.py
-S-028,eq:vector-kasner (181),Kasner spatial Ricci component R_xx,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-029,eq:vector-kasner (181),Kasner spatial Ricci component R_yy,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-030,eq:vector-kasner (181),Kasner spatial Ricci component R_zz,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-031,eq:vector-kasner-invariant (183),Kasner Kretschmann scalar,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-032,eq:vector-schwarzschild-pg (184),Schwarzschild normal Ricci component,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-033,eq:vector-schwarzschild-pg (184),Schwarzschild radial Ricci eigenvalue,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-034,eq:vector-schwarzschild-pg (184),Schwarzschild tangential Ricci eigenvalue,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-035,eq:vector-schwarzschild-acceleration (185),Radial coordinate acceleration,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-036,eq:conformal-Ricci (89),Conformal Ricci law from direct connection derivatives,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-037,eq:conformal-Ricci (89),Scalar contraction of the conformal Ricci law,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-038,eq:synchronous-main (62),Minkowski pullback to characteristic coordinates,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-039,eq:characteristic-Jacobian (59c),"Jacobian of inertial coordinates in (t,xi)",symbolic simplification,0,PASS,0,symbolic_verification.py
-S-040,eq:characteristic-Jacobian (59c),Spatial derivative of the characteristic map,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-041,eq:characteristic-odes (58),Characteristic velocity,symbolic simplification,0,PASS,0,symbolic_verification.py
-S-042,eq:chart-unit-det (55),"Jacobian of the inertial chart in (t,x)",symbolic simplification,0,PASS,0,symbolic_verification.py
-M-001,eq:vector-ricci (158),"General shift, normal Ricci component R_nn",symbolic simplification,0,PASS,0,check_manuscript.py
-M-002,eq:vector-ricci (158),"General shift, mixed Ricci component R_nx",symbolic simplification,0,PASS,0,check_manuscript.py
-M-003,eq:vector-ricci (158),"General shift, mixed Ricci component R_ny",symbolic simplification,0,PASS,0,check_manuscript.py
-M-004,eq:vector-ricci (158),"General shift, mixed Ricci component R_nz",symbolic simplification,0,PASS,0,check_manuscript.py
-M-005,eq:vector-ricci (158),"General shift, spatial Ricci component R_xx",symbolic simplification,0,PASS,0,check_manuscript.py
-M-006,eq:vector-ricci (158),"General shift, spatial Ricci component R_xy",symbolic simplification,0,PASS,0,check_manuscript.py
-M-007,eq:vector-ricci (158),"General shift, spatial Ricci component R_xz",symbolic simplification,0,PASS,0,check_manuscript.py
-M-008,eq:vector-ricci (158),"General shift, spatial Ricci component R_yy",symbolic simplification,0,PASS,0,check_manuscript.py
-M-009,eq:vector-ricci (158),"General shift, spatial Ricci component R_yz",symbolic simplification,0,PASS,0,check_manuscript.py
-M-010,eq:vector-ricci (158),"General shift, spatial Ricci component R_zz",symbolic simplification,0,PASS,0,check_manuscript.py
-M-011,eq:vector-ricci-traces (160),Scalar curvature for the general shift,symbolic simplification,0,PASS,0,check_manuscript.py
-M-012,eq:scalar-Ricci (73),Full adapted-frame Ricci matrix for one shift,symbolic simplification,0,PASS,0,check_manuscript.py
-M-013,eq:scalar-R (74),Scalar curvature for a single shift,symbolic simplification,0,PASS,0,check_manuscript.py
-M-014,eq:full-Einstein-app (190),Normal Einstein component G_nn,symbolic simplification,0,PASS,0,check_manuscript.py
-M-015,eq:full-Einstein-app (190),Spatial Einstein component G_xx,symbolic simplification,0,PASS,0,check_manuscript.py
-M-016,eq:full-Einstein-app (190),Spatial Einstein component G_yy,symbolic simplification,0,PASS,0,check_manuscript.py
-M-017,eq:full-Einstein-app (190),Spatial Einstein component G_zz,symbolic simplification,0,PASS,0,check_manuscript.py
-M-018,eq:full-Einstein-app (190),Spatial Einstein component G_yz,symbolic simplification,0,PASS,0,check_manuscript.py
-M-019,eq:planar-invariants-app (196),Planar scalar curvature,symbolic simplification,0,PASS,0,check_manuscript.py
-M-020,eq:planar-invariants-app (196),Planar squared Ricci norm,symbolic simplification,0,PASS,0,check_manuscript.py
-M-021,eq:planar-invariants-app (196),Planar Kretschmann scalar,symbolic simplification,0,PASS,0,check_manuscript.py
-M-022,eq:conformal-Ricci (89),Conformal Ricci tensor from an arbitrary shift seed,symbolic simplification,0,PASS,0,check_manuscript.py
-M-023,eq:explicit-box (99),Longitudinal scalar wave operator,symbolic simplification,0,PASS,0,check_manuscript.py
-M-024,eq:exact-shrinking (101),Ricci flow of the affine seed,symbolic simplification,0,PASS,0,check_manuscript.py
-M-025,eq:exact-shrinking-R (103),Scalar curvature for the affine seed,symbolic simplification,0,PASS,0,check_manuscript.py
-W-001,eq:Rslab (110),Stationary seed scalar curvature R = 2Q,symbolic simplification,0,PASS,0,check_new.py
-W-002,eq:tortoise (109),Vanishing Ricci tensor of the rescaled seed,symbolic simplification,0,PASS,0,check_new.py
-W-003,eq:Rslab (110),Initial curvature in the tortoise coordinate,symbolic simplification,0,PASS,0,check_new.py
-W-004,eq:norm-curvature (115),Evolving scalar curvature of Theorem 6.1,symbolic simplification,0,PASS,0,check_new.py
-W-005,eq:conformal-product-flow (96),Conformal closure of the longitudinal flow,symbolic simplification,0,PASS,0,check_new.py
-W-006,eq:surface-gravity (141),Killing derivative contraction,symbolic simplification,0,PASS,0,check_new.py
-W-007,eq:kappa (142),Squared gravity at a simple zero of the norm,symbolic simplification,0,PASS,0,check_new.py
-W-008,eq:chiXc (114),Comoving divergence form from the conformal wave operator,symbolic simplification,0,PASS,0,check_new.py
-W-009,eq:flat-endpoint (122),Flat constant-norm endpoint,symbolic simplification,0,PASS,0,check_new.py
-W-010,eq:flat-flux (145),Flat endpoint solves the stationary multiplier equation,symbolic simplification,0,PASS,0,check_new.py
-W-011,eq:scalar-other-rates (79),Initial planar lapse rate equals minus Q,symbolic simplification,0,PASS,0,check_new.py
-W-012,eq:horizon-curvature-density (146),Scalar curvature density as a flux derivative,symbolic simplification,0,PASS,0,check_new.py
-W-013,eq:parabolic-rescaling (133),Scale factor for the flow derivative,symbolic simplification,0,PASS,0,check_new.py
-W-014,eq:parabolic-rescaling (133),Scale factor for the logarithmic second derivative,symbolic simplification,0,PASS,0,check_new.py
-W-015,eq:rescaled-log (134),Equation for the logarithmic deviation,symbolic simplification,0,PASS,0,check_new.py
-W-016,eq:rescaled-derivatives (135),First derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
-W-017,eq:rescaled-derivatives (135),Second derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
-W-018,eq:expanded-curvature (137),Expanded curvature in the timelike sector,symbolic simplification,0,PASS,0,check_new.py
-W-019,eq:stationary-chain (116),Logarithmic flux in comoving coordinates,symbolic simplification,0,PASS,0,check_new.py
-W-020,eq:horizon-invariance (148),Signed radial derivative in the rescaled static chart,symbolic simplification,0,PASS,0,check_new.py
-W-021,eq:horizon-measure (150),Interior mass measure under the tortoise map,symbolic simplification,0,PASS,0,check_new.py
-W-022,eq:horizon-traces (149),Signed logarithmic flux at the left horizon,symbolic simplification,0,PASS,0,check_new.py
-W-023,eq:horizon-traces (149),Signed logarithmic flux at the right horizon,symbolic simplification,0,PASS,0,check_new.py
-W-024,eq:horizon-balance (143),Interior mass derivative from the signed traces,symbolic simplification,0,PASS,0,check_new.py
-W-025,eq:horizon-curvature (147),Integrated Gaussian curvature of Proposition 6.3,symbolic simplification,0,PASS,0,check_new.py
-W-026,eq:euclidean-integral (153),Scalar curvature integral for equal gravities,symbolic simplification,0,PASS,0,check_new.py
+S-001,eq:vector-ricci (232),"Two-jet seed 7, adapted-frame Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-002,eq:vector-initial-flow (240),"Two-jet seed 7, spatial metric rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-003,eq:vector-initial-flow (240),"Two-jet seed 7, shift rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-004,eq:vector-initial-flow (240),"Two-jet seed 7, lapse rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-005,eq:vector-acceleration-ricci (245),"Two-jet seed 7, acceleration form of spatial Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-006,eq:vector-acceleration-ricci (245),"Two-jet seed 7, acceleration form of normal Ricci component",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-007,eq:vector-ricci (232),"Two-jet seed 29, adapted-frame Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-008,eq:vector-initial-flow (240),"Two-jet seed 29, spatial metric rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-009,eq:vector-initial-flow (240),"Two-jet seed 29, shift rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-010,eq:vector-initial-flow (240),"Two-jet seed 29, lapse rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-011,eq:vector-acceleration-ricci (245),"Two-jet seed 29, acceleration form of spatial Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-012,eq:vector-acceleration-ricci (245),"Two-jet seed 29, acceleration form of normal Ricci component",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-013,eq:vector-ricci (232),"Two-jet seed 113, adapted-frame Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-014,eq:vector-initial-flow (240),"Two-jet seed 113, spatial metric rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-015,eq:vector-initial-flow (240),"Two-jet seed 113, shift rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-016,eq:vector-initial-flow (240),"Two-jet seed 113, lapse rate",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-017,eq:vector-acceleration-ricci (245),"Two-jet seed 113, acceleration form of spatial Ricci tensor",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-018,eq:vector-acceleration-ricci (245),"Two-jet seed 113, acceleration form of normal Ricci component",exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-019,eq:scalar-Ricci (103),Reduction of the vector formula to a longitudinal shift,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-020,eq:radial-rates (110),"Radial wall, spatial metric rate h_yy",symbolic simplification,0,PASS,0,symbolic_verification.py
+S-021,eq:radial-rates (110),"Radial wall, spatial metric rate h_zz",symbolic simplification,0,PASS,0,symbolic_verification.py
+S-022,eq:exact-shrinking (140),Affine multiplier rate,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-023,eq:exact-shrinking-R (143),Scalar curvature times affine multiplier,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-024,eq:vector-counterexample-strain (253),Isotropic Burgers acceleration coefficient,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-025,eq:vector-counterexample-curvature (256),Isotropic spatial Ricci eigenvalue,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-026,eq:vector-kasner-shift (258),Kasner exponent sum,exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-027,eq:vector-kasner-shift (258),Kasner sum of squares,exact rational evaluation,0,PASS,0,symbolic_verification.py
+S-028,eq:vector-kasner (261),Kasner spatial Ricci component R_xx,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-029,eq:vector-kasner (261),Kasner spatial Ricci component R_yy,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-030,eq:vector-kasner (261),Kasner spatial Ricci component R_zz,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-031,eq:vector-kasner-invariant (263),Kasner Kretschmann scalar,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-032,eq:vector-schwarzschild-pg (265),Schwarzschild normal Ricci component,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-033,eq:vector-schwarzschild-pg (265),Schwarzschild radial Ricci eigenvalue,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-034,eq:vector-schwarzschild-pg (265),Schwarzschild tangential Ricci eigenvalue,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-035,eq:vector-schwarzschild-acceleration (267),Radial coordinate acceleration,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-036,eq:conformal-Ricci (122),Conformal Ricci law from direct connection derivatives,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-037,eq:conformal-Ricci (122),Scalar contraction of the conformal Ricci law,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-038,eq:synchronous-main (88),Minkowski pullback to characteristic coordinates,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-039,eq:characteristic-Jacobian (83c),"Jacobian of inertial coordinates in (t,xi)",symbolic simplification,0,PASS,0,symbolic_verification.py
+S-040,eq:characteristic-Jacobian (83c),Spatial derivative of the characteristic map,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-041,eq:characteristic-odes (82),Characteristic velocity,symbolic simplification,0,PASS,0,symbolic_verification.py
+S-042,eq:chart-unit-det (75),"Jacobian of the inertial chart in (t,x)",symbolic simplification,0,PASS,0,symbolic_verification.py
+M-001,eq:vector-ricci (232),"General shift, normal Ricci component R_nn",symbolic simplification,0,PASS,0,check_manuscript.py
+M-002,eq:vector-ricci (232),"General shift, mixed Ricci component R_nx",symbolic simplification,0,PASS,0,check_manuscript.py
+M-003,eq:vector-ricci (232),"General shift, mixed Ricci component R_ny",symbolic simplification,0,PASS,0,check_manuscript.py
+M-004,eq:vector-ricci (232),"General shift, mixed Ricci component R_nz",symbolic simplification,0,PASS,0,check_manuscript.py
+M-005,eq:vector-ricci (232),"General shift, spatial Ricci component R_xx",symbolic simplification,0,PASS,0,check_manuscript.py
+M-006,eq:vector-ricci (232),"General shift, spatial Ricci component R_xy",symbolic simplification,0,PASS,0,check_manuscript.py
+M-007,eq:vector-ricci (232),"General shift, spatial Ricci component R_xz",symbolic simplification,0,PASS,0,check_manuscript.py
+M-008,eq:vector-ricci (232),"General shift, spatial Ricci component R_yy",symbolic simplification,0,PASS,0,check_manuscript.py
+M-009,eq:vector-ricci (232),"General shift, spatial Ricci component R_yz",symbolic simplification,0,PASS,0,check_manuscript.py
+M-010,eq:vector-ricci (232),"General shift, spatial Ricci component R_zz",symbolic simplification,0,PASS,0,check_manuscript.py
+M-011,eq:vector-ricci-traces (235),Scalar curvature for the general shift,symbolic simplification,0,PASS,0,check_manuscript.py
+M-012,eq:scalar-Ricci (103),Full adapted-frame Ricci matrix for one shift,symbolic simplification,0,PASS,0,check_manuscript.py
+M-013,eq:scalar-R (104),Scalar curvature for a single shift,symbolic simplification,0,PASS,0,check_manuscript.py
+M-014,eq:full-Einstein-app (276),Normal Einstein component G_nn,symbolic simplification,0,PASS,0,check_manuscript.py
+M-015,eq:full-Einstein-app (276),Spatial Einstein component G_xx,symbolic simplification,0,PASS,0,check_manuscript.py
+M-016,eq:full-Einstein-app (276),Spatial Einstein component G_yy,symbolic simplification,0,PASS,0,check_manuscript.py
+M-017,eq:full-Einstein-app (276),Spatial Einstein component G_zz,symbolic simplification,0,PASS,0,check_manuscript.py
+M-018,eq:full-Einstein-app (276),Spatial Einstein component G_yz,symbolic simplification,0,PASS,0,check_manuscript.py
+M-019,eq:planar-invariants-app (282),Planar scalar curvature,symbolic simplification,0,PASS,0,check_manuscript.py
+M-020,eq:planar-invariants-app (282),Planar squared Ricci norm,symbolic simplification,0,PASS,0,check_manuscript.py
+M-021,eq:planar-invariants-app (282),Planar Kretschmann scalar,symbolic simplification,0,PASS,0,check_manuscript.py
+M-022,eq:conformal-Ricci (122),Conformal Ricci tensor from an arbitrary shift seed,symbolic simplification,0,PASS,0,check_manuscript.py
+M-023,eq:explicit-box (136),Longitudinal scalar wave operator,symbolic simplification,0,PASS,0,check_manuscript.py
+M-024,eq:exact-shrinking (140),Ricci flow of the affine seed,symbolic simplification,0,PASS,0,check_manuscript.py
+M-025,eq:exact-shrinking-R (143),Scalar curvature for the affine seed,symbolic simplification,0,PASS,0,check_manuscript.py
+W-001,eq:Rslab (156),Stationary seed scalar curvature R = 2Q,symbolic simplification,0,PASS,0,check_new.py
+W-002,eq:tortoise (153),Vanishing Ricci tensor of the rescaled seed,symbolic simplification,0,PASS,0,check_new.py
+W-003,eq:Rslab (156),Initial curvature in the tortoise coordinate,symbolic simplification,0,PASS,0,check_new.py
+W-004,eq:norm-curvature (164),Evolving scalar curvature of Theorem 6.1,symbolic simplification,0,PASS,0,check_new.py
+W-005,eq:conformal-product-flow (130),Conformal closure of the longitudinal flow,symbolic simplification,0,PASS,0,check_new.py
+W-006,eq:surface-gravity (206),Killing derivative contraction,symbolic simplification,0,PASS,0,check_new.py
+W-007,eq:kappa (207),Squared gravity at a simple zero of the norm,symbolic simplification,0,PASS,0,check_new.py
+W-008,eq:chiXc (163),Comoving divergence form from the conformal wave operator,symbolic simplification,0,PASS,0,check_new.py
+W-009,eq:flat-endpoint (176),Flat constant-norm endpoint,symbolic simplification,0,PASS,0,check_new.py
+W-010,eq:flat-flux (210),Flat endpoint solves the stationary multiplier equation,symbolic simplification,0,PASS,0,check_new.py
+W-011,eq:scalar-other-rates (109),Initial planar lapse rate equals minus Q,symbolic simplification,0,PASS,0,check_new.py
+W-012,eq:horizon-curvature-density (211),Scalar curvature density as a flux derivative,symbolic simplification,0,PASS,0,check_new.py
+W-013,eq:parabolic-rescaling (192),Scale factor for the flow derivative,symbolic simplification,0,PASS,0,check_new.py
+W-014,eq:parabolic-rescaling (192),Scale factor for the logarithmic second derivative,symbolic simplification,0,PASS,0,check_new.py
+W-015,eq:rescaled-log (195),Equation for the logarithmic deviation,symbolic simplification,0,PASS,0,check_new.py
+W-016,eq:rescaled-derivatives (198),First derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
+W-017,eq:rescaled-derivatives (198),Second derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
+W-018,eq:expanded-curvature (200),Expanded curvature in the timelike sector,symbolic simplification,0,PASS,0,check_new.py
+W-019,eq:stationary-chain (166),Logarithmic flux in comoving coordinates,symbolic simplification,0,PASS,0,check_new.py
+W-020,eq:horizon-invariance (213),Signed radial derivative in the rescaled static chart,symbolic simplification,0,PASS,0,check_new.py
+W-021,eq:horizon-measure (216),Interior mass measure under the tortoise map,symbolic simplification,0,PASS,0,check_new.py
+W-022,eq:horizon-traces (215),Signed logarithmic flux at the left horizon,symbolic simplification,0,PASS,0,check_new.py
+W-023,eq:horizon-traces (215),Signed logarithmic flux at the right horizon,symbolic simplification,0,PASS,0,check_new.py
+W-024,eq:horizon-balance (208),Interior mass derivative from the signed traces,symbolic simplification,0,PASS,0,check_new.py
+W-025,eq:horizon-curvature (212),Integrated Gaussian curvature of Proposition 6.3,symbolic simplification,0,PASS,0,check_new.py
+W-026,eq:euclidean-integral (222),Scalar curvature integral for equal gravities,symbolic simplification,0,PASS,0,check_new.py
