@@ -1,110 +1,110 @@
-Start 2027-01-01T22:13:34+00:00 | commit 4f21770cb8077cfc41e3056e33d7b8b5fbb9c26f
+Start 2027-01-02T14:15:19+00:00 | commit 40eef9215a84bc7f7a5f1b8d703cb0f7210b3b07
 Environment python=3.12.16, numpy=2.3.5, scipy=1.17.0, sympy=1.14.0, matplotlib=3.10.8
 
 Running src/symbolic_verification.py
-PASS S-001 eq:vector-ricci (232) Two-jet seed 7, adapted-frame Ricci tensor residual 0
-PASS S-002 eq:vector-initial-flow (240) Two-jet seed 7, spatial metric rate residual 0
-PASS S-003 eq:vector-initial-flow (240) Two-jet seed 7, shift rate residual 0
-PASS S-004 eq:vector-initial-flow (240) Two-jet seed 7, lapse rate residual 0
-PASS S-005 eq:vector-acceleration-ricci (245) Two-jet seed 7, acceleration form of spatial Ricci tensor residual 0
-PASS S-006 eq:vector-acceleration-ricci (245) Two-jet seed 7, acceleration form of normal Ricci component residual 0
-PASS S-007 eq:vector-ricci (232) Two-jet seed 29, adapted-frame Ricci tensor residual 0
-PASS S-008 eq:vector-initial-flow (240) Two-jet seed 29, spatial metric rate residual 0
-PASS S-009 eq:vector-initial-flow (240) Two-jet seed 29, shift rate residual 0
-PASS S-010 eq:vector-initial-flow (240) Two-jet seed 29, lapse rate residual 0
-PASS S-011 eq:vector-acceleration-ricci (245) Two-jet seed 29, acceleration form of spatial Ricci tensor residual 0
-PASS S-012 eq:vector-acceleration-ricci (245) Two-jet seed 29, acceleration form of normal Ricci component residual 0
-PASS S-013 eq:vector-ricci (232) Two-jet seed 113, adapted-frame Ricci tensor residual 0
-PASS S-014 eq:vector-initial-flow (240) Two-jet seed 113, spatial metric rate residual 0
-PASS S-015 eq:vector-initial-flow (240) Two-jet seed 113, shift rate residual 0
-PASS S-016 eq:vector-initial-flow (240) Two-jet seed 113, lapse rate residual 0
-PASS S-017 eq:vector-acceleration-ricci (245) Two-jet seed 113, acceleration form of spatial Ricci tensor residual 0
-PASS S-018 eq:vector-acceleration-ricci (245) Two-jet seed 113, acceleration form of normal Ricci component residual 0
-PASS S-019 eq:scalar-Ricci (103) Reduction of the vector formula to a longitudinal shift residual 0
-PASS S-020 eq:radial-rates (110) Radial wall, spatial metric rate h_yy residual 0
-PASS S-021 eq:radial-rates (110) Radial wall, spatial metric rate h_zz residual 0
-PASS S-022 eq:exact-shrinking (140) Affine multiplier rate residual 0
-PASS S-023 eq:exact-shrinking-R (143) Scalar curvature times affine multiplier residual 0
-PASS S-024 eq:vector-counterexample-strain (253) Isotropic Burgers acceleration coefficient residual 0
-PASS S-025 eq:vector-counterexample-curvature (256) Isotropic spatial Ricci eigenvalue residual 0
-PASS S-026 eq:vector-kasner-shift (258) Kasner exponent sum residual 0
-PASS S-027 eq:vector-kasner-shift (258) Kasner sum of squares residual 0
-PASS S-028 eq:vector-kasner (261) Kasner spatial Ricci component R_xx residual 0
-PASS S-029 eq:vector-kasner (261) Kasner spatial Ricci component R_yy residual 0
-PASS S-030 eq:vector-kasner (261) Kasner spatial Ricci component R_zz residual 0
-PASS S-031 eq:vector-kasner-invariant (263) Kasner Kretschmann scalar residual 0
-PASS S-032 eq:vector-schwarzschild-pg (265) Schwarzschild normal Ricci component residual 0
-PASS S-033 eq:vector-schwarzschild-pg (265) Schwarzschild radial Ricci eigenvalue residual 0
-PASS S-034 eq:vector-schwarzschild-pg (265) Schwarzschild tangential Ricci eigenvalue residual 0
-PASS S-035 eq:vector-schwarzschild-acceleration (267) Radial coordinate acceleration residual 0
-PASS S-036 eq:conformal-Ricci (122) Conformal Ricci law from direct connection derivatives residual 0
-PASS S-037 eq:conformal-Ricci (122) Scalar contraction of the conformal Ricci law residual 0
-PASS S-038 eq:synchronous-main (88) Minkowski pullback to characteristic coordinates residual 0
-PASS S-039 eq:characteristic-Jacobian (83c) Jacobian of inertial coordinates in (t,xi) residual 0
-PASS S-040 eq:characteristic-Jacobian (83c) Spatial derivative of the characteristic map residual 0
-PASS S-041 eq:characteristic-odes (82) Characteristic velocity residual 0
-PASS S-042 eq:chart-unit-det (75) Jacobian of the inertial chart in (t,x) residual 0
+PASS S-001 eq:vector-ricci (154) Two-jet seed 7, adapted-frame Ricci tensor residual 0
+PASS S-002 eq:vector-initial-flow (161) Two-jet seed 7, spatial metric rate residual 0
+PASS S-003 eq:vector-initial-flow (161) Two-jet seed 7, shift rate residual 0
+PASS S-004 eq:vector-initial-flow (161) Two-jet seed 7, lapse rate residual 0
+PASS S-005 eq:vector-acceleration-ricci (165) Two-jet seed 7, acceleration form of spatial Ricci tensor residual 0
+PASS S-006 eq:vector-acceleration-ricci (165) Two-jet seed 7, acceleration form of normal Ricci component residual 0
+PASS S-007 eq:vector-ricci (154) Two-jet seed 29, adapted-frame Ricci tensor residual 0
+PASS S-008 eq:vector-initial-flow (161) Two-jet seed 29, spatial metric rate residual 0
+PASS S-009 eq:vector-initial-flow (161) Two-jet seed 29, shift rate residual 0
+PASS S-010 eq:vector-initial-flow (161) Two-jet seed 29, lapse rate residual 0
+PASS S-011 eq:vector-acceleration-ricci (165) Two-jet seed 29, acceleration form of spatial Ricci tensor residual 0
+PASS S-012 eq:vector-acceleration-ricci (165) Two-jet seed 29, acceleration form of normal Ricci component residual 0
+PASS S-013 eq:vector-ricci (154) Two-jet seed 113, adapted-frame Ricci tensor residual 0
+PASS S-014 eq:vector-initial-flow (161) Two-jet seed 113, spatial metric rate residual 0
+PASS S-015 eq:vector-initial-flow (161) Two-jet seed 113, shift rate residual 0
+PASS S-016 eq:vector-initial-flow (161) Two-jet seed 113, lapse rate residual 0
+PASS S-017 eq:vector-acceleration-ricci (165) Two-jet seed 113, acceleration form of spatial Ricci tensor residual 0
+PASS S-018 eq:vector-acceleration-ricci (165) Two-jet seed 113, acceleration form of normal Ricci component residual 0
+PASS S-019 eq:scalar-Ricci (70) Reduction of the vector formula to a longitudinal shift residual 0
+PASS S-020 eq:radial-rates (75) Radial wall, spatial metric rate h_yy residual 0
+PASS S-021 eq:radial-rates (75) Radial wall, spatial metric rate h_zz residual 0
+PASS S-022 eq:exact-shrinking (94a) Affine multiplier rate residual 0
+PASS S-023 eq:exact-shrinking-R (96) Scalar curvature times affine multiplier residual 0
+PASS S-024 eq:vector-counterexample-strain (173a) Isotropic Burgers acceleration coefficient residual 0
+PASS S-025 eq:vector-counterexample-curvature (174) Isotropic spatial Ricci eigenvalue residual 0
+PASS S-026 eq:vector-kasner-shift (176a) Kasner exponent sum residual 0
+PASS S-027 eq:vector-kasner-shift (176a) Kasner sum of squares residual 0
+PASS S-028 eq:vector-kasner (178) Kasner spatial Ricci component R_xx residual 0
+PASS S-029 eq:vector-kasner (178) Kasner spatial Ricci component R_yy residual 0
+PASS S-030 eq:vector-kasner (178) Kasner spatial Ricci component R_zz residual 0
+PASS S-031 eq:vector-kasner-invariant (180a) Kasner Kretschmann scalar residual 0
+PASS S-032 eq:vector-schwarzschild-pg (181a) Schwarzschild normal Ricci component residual 0
+PASS S-033 eq:vector-schwarzschild-pg (181a) Schwarzschild radial Ricci eigenvalue residual 0
+PASS S-034 eq:vector-schwarzschild-pg (181a) Schwarzschild tangential Ricci eigenvalue residual 0
+PASS S-035 eq:vector-schwarzschild-acceleration (182) Radial coordinate acceleration residual 0
+PASS S-036 eq:conformal-Ricci (83) Conformal Ricci law from direct connection derivatives residual 0
+PASS S-037 eq:conformal-Ricci (83) Scalar contraction of the conformal Ricci law residual 0
+PASS S-038 eq:synchronous-main (60) Minkowski pullback to characteristic coordinates residual 0
+PASS S-039 eq:characteristic-Jacobian (57c) Jacobian of inertial coordinates in (t,xi) residual 0
+PASS S-040 eq:characteristic-Jacobian (57c) Spatial derivative of the characteristic map residual 0
+PASS S-041 eq:characteristic-odes (56) Characteristic velocity residual 0
+PASS S-042 eq:chart-unit-det (53) Jacobian of the inertial chart in (t,x) residual 0
 symbolic_verification.py checked 42 identities, 0 failed.
-src/symbolic_verification.py | exit 0 | 2.55 s
+src/symbolic_verification.py | exit 0 | 1.59 s
 
 Running src/check_manuscript.py
-PASS M-001 eq:vector-ricci (232) General shift, normal Ricci component R_nn residual 0
-PASS M-002 eq:vector-ricci (232) General shift, mixed Ricci component R_nx residual 0
-PASS M-003 eq:vector-ricci (232) General shift, mixed Ricci component R_ny residual 0
-PASS M-004 eq:vector-ricci (232) General shift, mixed Ricci component R_nz residual 0
-PASS M-005 eq:vector-ricci (232) General shift, spatial Ricci component R_xx residual 0
-PASS M-006 eq:vector-ricci (232) General shift, spatial Ricci component R_xy residual 0
-PASS M-007 eq:vector-ricci (232) General shift, spatial Ricci component R_xz residual 0
-PASS M-008 eq:vector-ricci (232) General shift, spatial Ricci component R_yy residual 0
-PASS M-009 eq:vector-ricci (232) General shift, spatial Ricci component R_yz residual 0
-PASS M-010 eq:vector-ricci (232) General shift, spatial Ricci component R_zz residual 0
-PASS M-011 eq:vector-ricci-traces (235) Scalar curvature for the general shift residual 0
-PASS M-012 eq:scalar-Ricci (103) Full adapted-frame Ricci matrix for one shift residual 0
-PASS M-013 eq:scalar-R (104) Scalar curvature for a single shift residual 0
-PASS M-014 eq:full-Einstein-app (276) Normal Einstein component G_nn residual 0
-PASS M-015 eq:full-Einstein-app (276) Spatial Einstein component G_xx residual 0
-PASS M-016 eq:full-Einstein-app (276) Spatial Einstein component G_yy residual 0
-PASS M-017 eq:full-Einstein-app (276) Spatial Einstein component G_zz residual 0
-PASS M-018 eq:full-Einstein-app (276) Spatial Einstein component G_yz residual 0
-PASS M-019 eq:planar-invariants-app (282) Planar scalar curvature residual 0
-PASS M-020 eq:planar-invariants-app (282) Planar squared Ricci norm residual 0
-PASS M-021 eq:planar-invariants-app (282) Planar Kretschmann scalar residual 0
-PASS M-022 eq:conformal-Ricci (122) Conformal Ricci tensor from an arbitrary shift seed residual 0
-PASS M-023 eq:explicit-box (136) Longitudinal scalar wave operator residual 0
-PASS M-024 eq:exact-shrinking (140) Ricci flow of the affine seed residual 0
-PASS M-025 eq:exact-shrinking-R (143) Scalar curvature for the affine seed residual 0
+PASS M-001 eq:vector-ricci (154) General shift, normal Ricci component R_nn residual 0
+PASS M-002 eq:vector-ricci (154) General shift, mixed Ricci component R_nx residual 0
+PASS M-003 eq:vector-ricci (154) General shift, mixed Ricci component R_ny residual 0
+PASS M-004 eq:vector-ricci (154) General shift, mixed Ricci component R_nz residual 0
+PASS M-005 eq:vector-ricci (154) General shift, spatial Ricci component R_xx residual 0
+PASS M-006 eq:vector-ricci (154) General shift, spatial Ricci component R_xy residual 0
+PASS M-007 eq:vector-ricci (154) General shift, spatial Ricci component R_xz residual 0
+PASS M-008 eq:vector-ricci (154) General shift, spatial Ricci component R_yy residual 0
+PASS M-009 eq:vector-ricci (154) General shift, spatial Ricci component R_yz residual 0
+PASS M-010 eq:vector-ricci (154) General shift, spatial Ricci component R_zz residual 0
+PASS M-011 eq:vector-ricci-traces (157a) Scalar curvature for the general shift residual 0
+PASS M-012 eq:scalar-Ricci (70) Full adapted-frame Ricci matrix for one shift residual 0
+PASS M-013 eq:scalar-R (71) Scalar curvature for a single shift residual 0
+PASS M-014 eq:full-Einstein-app (187) Normal Einstein component G_nn residual 0
+PASS M-015 eq:full-Einstein-app (187) Spatial Einstein component G_xx residual 0
+PASS M-016 eq:full-Einstein-app (187) Spatial Einstein component G_yy residual 0
+PASS M-017 eq:full-Einstein-app (187) Spatial Einstein component G_zz residual 0
+PASS M-018 eq:full-Einstein-app (187) Spatial Einstein component G_yz residual 0
+PASS M-019 eq:planar-invariants-app (193) Planar scalar curvature residual 0
+PASS M-020 eq:planar-invariants-app (193) Planar squared Ricci norm residual 0
+PASS M-021 eq:planar-invariants-app (193) Planar Kretschmann scalar residual 0
+PASS M-022 eq:conformal-Ricci (83) Conformal Ricci tensor from an arbitrary shift seed residual 0
+PASS M-023 eq:explicit-box (92) Longitudinal scalar wave operator residual 0
+PASS M-024 eq:exact-shrinking (94a) Ricci flow of the affine seed residual 0
+PASS M-025 eq:exact-shrinking-R (96) Scalar curvature for the affine seed residual 0
 check_manuscript.py checked 25 identities, 0 failed.
-src/check_manuscript.py | exit 0 | 29.25 s
+src/check_manuscript.py | exit 0 | 19.10 s
 
 Running src/check_new.py
-PASS W-001 eq:Rslab (156) Stationary seed scalar curvature R = 2Q residual 0
-PASS W-002 eq:tortoise (153) Vanishing Ricci tensor of the rescaled seed residual 0
-PASS W-003 eq:Rslab (156) Initial curvature in the tortoise coordinate residual 0
-PASS W-004 eq:norm-curvature (164) Evolving scalar curvature of Theorem 6.1 residual 0
-PASS W-005 eq:conformal-product-flow (130) Conformal closure of the longitudinal flow residual 0
-PASS W-006 eq:surface-gravity (206) Killing derivative contraction residual 0
-PASS W-007 eq:kappa (207) Squared gravity at a simple zero of the norm residual 0
-PASS W-008 eq:chiXc (163) Comoving divergence form from the conformal wave operator residual 0
-PASS W-009 eq:flat-endpoint (176) Flat constant-norm endpoint residual 0
-PASS W-010 eq:flat-flux (210) Flat endpoint solves the stationary multiplier equation residual 0
-PASS W-011 eq:scalar-other-rates (109) Initial planar lapse rate equals minus Q residual 0
-PASS W-012 eq:horizon-curvature-density (211) Scalar curvature density as a flux derivative residual 0
-PASS W-013 eq:parabolic-rescaling (192) Scale factor for the flow derivative residual 0
-PASS W-014 eq:parabolic-rescaling (192) Scale factor for the logarithmic second derivative residual 0
-PASS W-015 eq:rescaled-log (195) Equation for the logarithmic deviation residual 0
-PASS W-016 eq:rescaled-derivatives (198) First derivative of the rescaled norm residual 0
-PASS W-017 eq:rescaled-derivatives (198) Second derivative of the rescaled norm residual 0
-PASS W-018 eq:expanded-curvature (200) Expanded curvature in the timelike sector residual 0
-PASS W-019 eq:stationary-chain (166) Logarithmic flux in comoving coordinates residual 0
-PASS W-020 eq:horizon-invariance (213) Signed radial derivative in the rescaled static chart residual 0
-PASS W-021 eq:horizon-measure (216) Interior mass measure under the tortoise map residual 0
-PASS W-022 eq:horizon-traces (215) Signed logarithmic flux at the left horizon residual 0
-PASS W-023 eq:horizon-traces (215) Signed logarithmic flux at the right horizon residual 0
-PASS W-024 eq:horizon-balance (208) Interior mass derivative from the signed traces residual 0
-PASS W-025 eq:horizon-curvature (212) Integrated Gaussian curvature of Proposition 6.3 residual 0
-PASS W-026 eq:euclidean-integral (222) Scalar curvature integral for equal gravities residual 0
+PASS W-001 eq:Rslab (103a) Stationary seed scalar curvature R = 2Q residual 0
+PASS W-002 eq:tortoise (102a) Vanishing Ricci tensor of the rescaled seed residual 0
+PASS W-003 eq:Rslab (103a) Initial curvature in the tortoise coordinate residual 0
+PASS W-004 eq:norm-curvature (108a) Evolving scalar curvature of Theorem 6.1 residual 0
+PASS W-005 eq:conformal-product-flow (89b) Conformal closure of the longitudinal flow residual 0
+PASS W-006 eq:surface-gravity (136) Killing derivative contraction residual 0
+PASS W-007 eq:kappa (137) Squared gravity at a simple zero of the norm residual 0
+PASS W-008 eq:chiXc (107) Comoving divergence form from the conformal wave operator residual 0
+PASS W-009 eq:flat-endpoint (116a) Flat constant-norm endpoint residual 0
+PASS W-010 eq:flat-flux (140) Flat endpoint solves the stationary multiplier equation residual 0
+PASS W-011 eq:scalar-other-rates (74) Initial planar lapse rate equals minus Q residual 0
+PASS W-012 eq:horizon-curvature-density (141) Scalar curvature density as a flux derivative residual 0
+PASS W-013 eq:parabolic-rescaling (128a) Scale factor for the flow derivative residual 0
+PASS W-014 eq:parabolic-rescaling (128a) Scale factor for the logarithmic second derivative residual 0
+PASS W-015 eq:rescaled-log (129a) Equation for the logarithmic deviation residual 0
+PASS W-016 eq:rescaled-derivatives (130) First derivative of the rescaled norm residual 0
+PASS W-017 eq:rescaled-derivatives (130) Second derivative of the rescaled norm residual 0
+PASS W-018 eq:expanded-curvature (132) Expanded curvature in the timelike sector residual 0
+PASS W-019 eq:stationary-chain (109a) Logarithmic flux in comoving coordinates residual 0
+PASS W-020 eq:horizon-invariance (143a) Signed radial derivative in the rescaled static chart residual 0
+PASS W-021 eq:horizon-measure (145a) Interior mass measure under the tortoise map residual 0
+PASS W-022 eq:horizon-traces (144) Signed logarithmic flux at the left horizon residual 0
+PASS W-023 eq:horizon-traces (144) Signed logarithmic flux at the right horizon residual 0
+PASS W-024 eq:horizon-balance (138) Interior mass derivative from the signed traces residual 0
+PASS W-025 eq:horizon-curvature (142) Integrated Gaussian curvature of Proposition 6.3 residual 0
+PASS W-026 eq:euclidean-integral (148a) Scalar curvature integral for equal gravities residual 0
 check_new.py checked 26 identities, 0 failed.
-src/check_new.py | exit 0 | 2.65 s
+src/check_new.py | exit 0 | 1.51 s
 
 Running src/slab_flow.py
 cells=9001, spacing=0.01, fluxes=(0, 0), samples=121, function evaluations=1475, relative tolerance=1e-09, absolute tolerance=1e-10
@@ -116,7 +116,7 @@ superluminal_summary.csv: 1 rows
 {"M": 0.5388266800204837, "largest_drift": 1.204687027911433e-08, "initial_curvature_error": 0.0034245852147879842, "initial_curvature_error_percent": 0.3424585214787984, "tolerance": 1e-07, "initial_curvature_tolerance": 0.005, "bound_tolerance": 1e-10, "R_b": 1.0, "sigma_Rb": 8.0, "v_s": 0.5, "norm_infinity": 0.75, "linear_prediction": 0.24430125595145996, "half_width_Rb": 45.0, "cells": 9001, "samples": 121, "mass_unit": "R_b", "curvature_error_unit": "relative", "solver_rtol": 1e-09, "solver_atol": 1e-10, "status": "PASS"}
 {"L_h": 2.000000056267572, "kappa_minus": 8.000001800562188, "kappa_plus": 8.000001800562188, "lambda_star": 0.062499987691472296, "initial_numerical_integral": 2.000040410109625, "largest_residual": 2.066105331266499e-08, "discrepancy_against_analytic_intercept": 4.035387647227662e-05, "tolerance": 1e-07, "continuum_tolerance": 0.0001, "initial_intercept_offset": 4.035384205325343e-05, "root_error": 2.220446049250313e-14, "root_tolerance": 1e-10, "X_minus": -1.000000028133786, "X_plus": 1.000000028133786, "R_b": 1.0, "sigma_Rb": 8.0, "v_s": 2.0, "half_width_Rb": 3.0, "cells": 2401, "samples": 60, "final_fraction": 0.97, "integral_unit": "R_b", "kappa_unit": "R_b^-1", "lambda_unit": "R_b^2", "solver_rtol": 1e-09, "solver_atol": 1e-10, "status": "PASS"}
 slab_flow.json.xz SHA-256: cd8afd3ce05b04863092e22a4c5a9d1e2e6a0d354051b33d367f4f2ed466e264
-src/slab_flow.py | exit 0 | 34.28 s
+src/slab_flow.py | exit 0 | 20.65 s
 
 Running src/asym.py
 cells=38001, spacing=0.02, fluxes=(0, 0), samples=5, function evaluations=1369, relative tolerance=1e-09, absolute tolerance=1e-10
@@ -124,7 +124,7 @@ lambda/R_b^2=10  central=0.00269099134152  prediction=0.00277513130768  ratio=0.
 lambda/R_b^2=100  central=8.74829381969e-05  prediction=8.77573573831e-05  ratio=0.996872978012  |ratio-1|<=0.05: PASS
 lambda/R_b^2=1000  central=2.77424987551e-06  prediction=2.77513130768e-06  ratio=0.999682381815  |ratio-1|<=0.05: PASS
 lambda/R_b^2=3000  central=5.34018283349e-07  prediction=5.34074269175e-07  ratio=0.999895172208  |ratio-1|<=0.05: PASS
-src/asym.py | exit 0 | 4.28 s
+src/asym.py | exit 0 | 2.56 s
 
 Running src/create_figures.py
 Wrote characteristics.pdf (30271 bytes)
@@ -138,7 +138,7 @@ PASS rigid_wall.a.radius value=1 reference=1 residual=0 tolerance=1e-12
 PASS rigid_wall.a.speed value=1 reference=1 residual=0 tolerance=1e-12
 PASS rigid_wall.a.sigma_Rb value=8 reference=8 residual=0 tolerance=1e-12
 PASS rigid_wall.b.reflection_error value=1.84741111297626e-13 reference=0 residual=1.84741e-13 tolerance=1e-12
-src/create_figures.py | exit 0 | 2.44 s
+src/create_figures.py | exit 0 | 1.12 s
 
 Running src/figs_explain.py
 PASS fig_cones_killing_norm.both.radius value=1 reference=1 residual=0 tolerance=1e-12
@@ -158,7 +158,7 @@ PASS fig_flow_maps.superluminal.extinction_parameter value=0.0624999876914723 re
 PASS fig_flow_maps.superluminal.last_lambda_over_lambda_star value=0.97 reference=0.97 residual=0 tolerance=1e-12
 Wrote fig_flow_maps.pdf (47754 bytes)
 Wrote fig_flow_maps.png (167160 bytes)
-src/figs_explain.py | exit 0 | 5.40 s
+src/figs_explain.py | exit 0 | 2.78 s
 
 Running src/fig_flow_profiles.py
 PASS fig_flow_profiles.a.lambda_over_Rb2_0 value=0 reference=0 residual=0 tolerance=1e-12
@@ -175,6 +175,6 @@ PASS fig_flow_profiles.c.initial_linear_law value=2.000000056267572 reference=2.
 PASS fig_flow_profiles.c.exhausted_linear_law value=0 reference=0 residual=0 tolerance=1e-12
 Wrote fig_flow_profiles.pdf (42966 bytes)
 Wrote fig_flow_profiles.png (160024 bytes)
-src/fig_flow_profiles.py | exit 0 | 4.83 s
-End 2027-01-01T22:15:00+00:00 | script time 85.70 s
+src/fig_flow_profiles.py | exit 0 | 1.95 s
+End 2027-01-02T14:16:11+00:00 | script time 51.28 s
 Overall PASS | 312 distinct checks | 312 passed | 0 failed

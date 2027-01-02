@@ -1,27 +1,27 @@
 check_id,manuscript_equation,description,method,residual,status,tolerance,script
-W-001,eq:Rslab (156),Stationary seed scalar curvature R = 2Q,symbolic simplification,0,PASS,0,check_new.py
-W-002,eq:tortoise (153),Vanishing Ricci tensor of the rescaled seed,symbolic simplification,0,PASS,0,check_new.py
-W-003,eq:Rslab (156),Initial curvature in the tortoise coordinate,symbolic simplification,0,PASS,0,check_new.py
-W-004,eq:norm-curvature (164),Evolving scalar curvature of Theorem 6.1,symbolic simplification,0,PASS,0,check_new.py
-W-005,eq:conformal-product-flow (130),Conformal closure of the longitudinal flow,symbolic simplification,0,PASS,0,check_new.py
-W-006,eq:surface-gravity (206),Killing derivative contraction,symbolic simplification,0,PASS,0,check_new.py
-W-007,eq:kappa (207),Squared gravity at a simple zero of the norm,symbolic simplification,0,PASS,0,check_new.py
-W-008,eq:chiXc (163),Comoving divergence form from the conformal wave operator,symbolic simplification,0,PASS,0,check_new.py
-W-009,eq:flat-endpoint (176),Flat constant-norm endpoint,symbolic simplification,0,PASS,0,check_new.py
-W-010,eq:flat-flux (210),Flat endpoint solves the stationary multiplier equation,symbolic simplification,0,PASS,0,check_new.py
-W-011,eq:scalar-other-rates (109),Initial planar lapse rate equals minus Q,symbolic simplification,0,PASS,0,check_new.py
-W-012,eq:horizon-curvature-density (211),Scalar curvature density as a flux derivative,symbolic simplification,0,PASS,0,check_new.py
-W-013,eq:parabolic-rescaling (192),Scale factor for the flow derivative,symbolic simplification,0,PASS,0,check_new.py
-W-014,eq:parabolic-rescaling (192),Scale factor for the logarithmic second derivative,symbolic simplification,0,PASS,0,check_new.py
-W-015,eq:rescaled-log (195),Equation for the logarithmic deviation,symbolic simplification,0,PASS,0,check_new.py
-W-016,eq:rescaled-derivatives (198),First derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
-W-017,eq:rescaled-derivatives (198),Second derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
-W-018,eq:expanded-curvature (200),Expanded curvature in the timelike sector,symbolic simplification,0,PASS,0,check_new.py
-W-019,eq:stationary-chain (166),Logarithmic flux in comoving coordinates,symbolic simplification,0,PASS,0,check_new.py
-W-020,eq:horizon-invariance (213),Signed radial derivative in the rescaled static chart,symbolic simplification,0,PASS,0,check_new.py
-W-021,eq:horizon-measure (216),Interior mass measure under the tortoise map,symbolic simplification,0,PASS,0,check_new.py
-W-022,eq:horizon-traces (215),Signed logarithmic flux at the left horizon,symbolic simplification,0,PASS,0,check_new.py
-W-023,eq:horizon-traces (215),Signed logarithmic flux at the right horizon,symbolic simplification,0,PASS,0,check_new.py
-W-024,eq:horizon-balance (208),Interior mass derivative from the signed traces,symbolic simplification,0,PASS,0,check_new.py
-W-025,eq:horizon-curvature (212),Integrated Gaussian curvature of Proposition 6.3,symbolic simplification,0,PASS,0,check_new.py
-W-026,eq:euclidean-integral (222),Scalar curvature integral for equal gravities,symbolic simplification,0,PASS,0,check_new.py
+W-001,eq:Rslab (103a),Stationary seed scalar curvature R = 2Q,symbolic simplification,0,PASS,0,check_new.py
+W-002,eq:tortoise (102a),Vanishing Ricci tensor of the rescaled seed,symbolic simplification,0,PASS,0,check_new.py
+W-003,eq:Rslab (103a),Initial curvature in the tortoise coordinate,symbolic simplification,0,PASS,0,check_new.py
+W-004,eq:norm-curvature (108a),Evolving scalar curvature of Theorem 6.1,symbolic simplification,0,PASS,0,check_new.py
+W-005,eq:conformal-product-flow (89b),Conformal closure of the longitudinal flow,symbolic simplification,0,PASS,0,check_new.py
+W-006,eq:surface-gravity (136),Killing derivative contraction,symbolic simplification,0,PASS,0,check_new.py
+W-007,eq:kappa (137),Squared gravity at a simple zero of the norm,symbolic simplification,0,PASS,0,check_new.py
+W-008,eq:chiXc (107),Comoving divergence form from the conformal wave operator,symbolic simplification,0,PASS,0,check_new.py
+W-009,eq:flat-endpoint (116a),Flat constant-norm endpoint,symbolic simplification,0,PASS,0,check_new.py
+W-010,eq:flat-flux (140),Flat endpoint solves the stationary multiplier equation,symbolic simplification,0,PASS,0,check_new.py
+W-011,eq:scalar-other-rates (74),Initial planar lapse rate equals minus Q,symbolic simplification,0,PASS,0,check_new.py
+W-012,eq:horizon-curvature-density (141),Scalar curvature density as a flux derivative,symbolic simplification,0,PASS,0,check_new.py
+W-013,eq:parabolic-rescaling (128a),Scale factor for the flow derivative,symbolic simplification,0,PASS,0,check_new.py
+W-014,eq:parabolic-rescaling (128a),Scale factor for the logarithmic second derivative,symbolic simplification,0,PASS,0,check_new.py
+W-015,eq:rescaled-log (129a),Equation for the logarithmic deviation,symbolic simplification,0,PASS,0,check_new.py
+W-016,eq:rescaled-derivatives (130),First derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
+W-017,eq:rescaled-derivatives (130),Second derivative of the rescaled norm,symbolic simplification,0,PASS,0,check_new.py
+W-018,eq:expanded-curvature (132),Expanded curvature in the timelike sector,symbolic simplification,0,PASS,0,check_new.py
+W-019,eq:stationary-chain (109a),Logarithmic flux in comoving coordinates,symbolic simplification,0,PASS,0,check_new.py
+W-020,eq:horizon-invariance (143a),Signed radial derivative in the rescaled static chart,symbolic simplification,0,PASS,0,check_new.py
+W-021,eq:horizon-measure (145a),Interior mass measure under the tortoise map,symbolic simplification,0,PASS,0,check_new.py
+W-022,eq:horizon-traces (144),Signed logarithmic flux at the left horizon,symbolic simplification,0,PASS,0,check_new.py
+W-023,eq:horizon-traces (144),Signed logarithmic flux at the right horizon,symbolic simplification,0,PASS,0,check_new.py
+W-024,eq:horizon-balance (138),Interior mass derivative from the signed traces,symbolic simplification,0,PASS,0,check_new.py
+W-025,eq:horizon-curvature (142),Integrated Gaussian curvature of Proposition 6.3,symbolic simplification,0,PASS,0,check_new.py
+W-026,eq:euclidean-integral (148a),Scalar curvature integral for equal gravities,symbolic simplification,0,PASS,0,check_new.py
