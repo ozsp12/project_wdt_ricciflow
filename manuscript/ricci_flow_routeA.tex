@@ -87,8 +87,6 @@ We use unnormalised Lorentzian Ricci flow to determine which features of an Alcu
 \section{Introduction}
 \label{sec:introduction}
 
-\noindent\textbf{Notation.} $t$ is physical time, $\lambda$ the auxiliary flow parameter, $g$ the spacetime metric and $R$ its scalar curvature. The shift is $\beta$ in the longitudinal direction and $\boldsymbol\beta$ in three spatial dimensions; $v_s$ is the signed wall speed. The negative Killing norm is $\mathcal N$, with far-field value $\mathcal N_\infty$; $\kappa_\pm$ are the horizon surface gravities and $L_h$ their separation. The units are geometrised, with $G$ Newton's constant and $c$ the speed of light.
-
 We use Ricci flow as a geometric diagnostic of warp-drive walls. A smooth deformation removes the curvature of a subluminal wall and leaves a uniformly moving flat region, while Killing horizons obstruct a smooth flat endpoint in the superluminal case. The flow parameter is auxiliary and remains distinct from physical time. Alcubierre's construction prescribes a unit-lapse spacetime with Euclidean spatial slices and a localised longitudinal shift tied to a trajectory \cite{Alcubierre1994}. The central trajectory remains timelike even when its displacement relative to the asymptotic coordinates exceeds the corresponding Minkowski light-travel rate. The curvature and causal structure therefore carry information absent from the intrinsic spatial metric. Nat\'ario's vector-shift construction extends this class and permits warp geometries without local expansion or contraction \cite{Natario2002}. The stress-energy restrictions established for these geometries \cite{LoboVisser2004,Santiago2022} motivate examining their complete curvature. We determine which metric restrictions the flow preserves and how its fixed points relate to Burgers dynamics.
 
 In earlier work with Abreu, we identified a planar vacuum branch governed by an inviscid Burgers relation. We first obtained this branch from the dust equations \cite{Dust2020}, then examined perfect and parametrised fluids, electromagnetic contributions and a cosmological constant \cite{Fluids2021,Charged2021,Lambda2021,Sources2023}. The vanishing density leaves no material dust fluid governed by the surviving equation. We subsequently considered matching to an exterior Minkowski region and the role of shift conventions in Burgers-type reductions \cite{Matching2026,Sign2026}. Those papers associated the Burgers relation with a curvature condition on a joining hypersurface, or with selected Einstein components and that matching argument, and concluded that global flatness did not follow. The smooth planar vacuum relation establishes a locally Minkowskian spacetime throughout any open domain on which it holds. A relation imposed on a joining hypersurface is weaker than a curvature identity on an open spacetime domain, and local flatness alone does not determine a global joining or continuation. The complementary local-chart analysis \cite{LocalCharts2026} develops the focusing of the Eulerian geodesic congruence and a separately prescribed thin-shell continuation. These distinctions identify the geometric content of the Burgers branch without assigning it a physical viscosity.
@@ -101,7 +99,7 @@ We use geometrised units $G=c=1$ and signature $(-+++)$, with Greek indices for 
 
 \section{Geometry and flow}\label{sec:geometry}\label{sec:flow}
 
-\noindent\textbf{Notation.} $x^\mu=(t,x,y,z)$ are spacetime coordinates; Greek indices are spacetime indices, Latin indices spatial indices and $a,b$ transverse indices. The metric and inverse are $g_{\mu\nu}$ and $g^{\mu\nu}$, $\Gamma^\rho{}_{\mu\nu}$ denotes the Levi--Civita connection, $R^\rho{}_{\sigma\mu\nu}$ the Riemann tensor, $R_{\mu\nu}$ its Ricci contraction and $R$ its trace. The Einstein and stress-energy tensors are $G_{\mu\nu}$ and $T_{\mu\nu}$, and $\Lambda$ is the cosmological constant. The lapse, spatial metric, sign-reversed shift and conventional shift are $\alpha,h_{ij},\beta^i,\bar\beta^i$; $n,n^\flat$ are the unit normal and its dual, $K_{ij}$ the extrinsic curvature, $\mathcal D$ the spatial covariant derivative, $S_{ij}$ the strain and $\theta$ the expansion. The wall quantities are $x_s,v_s,r_s,f,R_{\rm b},\sigma$ (centre, speed, radial distance, profile, radius and inverse thickness), $\mathcal E$ the normal energy density and $q$ the squared transverse shift gradient. The flow parameter is $\lambda$; $k_{\mu\nu},\varpi,\mathbf p$ are the linear metric perturbation, frequency and spatial wave vector. The comoving coordinate is $X_c$, its Killing field $\mathcal T$, and $\tau$ the continued time coordinate.
+\noindent\textbf{Notation.} $g_{\mu\nu}$, $g^{\mu\nu}$, $\Gamma^\rho{}_{\mu\nu}$, $R^\rho{}_{\sigma\mu\nu}$ and $R_{\mu\nu}$ denote the metric, inverse, connection and curvature tensors. $G_{\mu\nu},T_{\mu\nu},\Lambda$ denote the Einstein tensor, stress-energy tensor and cosmological constant. The lapse, induced metric and sign-reversed and conventional shifts are $\alpha,h_{ij},\beta^i,\bar\beta^i$; $n,n^\flat,K_{ij},\mathcal D,S_{ij},\theta$ are the normal, its dual, extrinsic curvature, spatial derivative, strain and expansion. Wall parameters $x_s,v_s,r_s,f,R_{\rm b},\sigma$ describe the centre, speed, radius argument, profile, radius and inverse thickness. $\mathcal E$ denotes Eulerian energy density; $q$ denotes the squared transverse shift gradient. The auxiliary flow parameter is $\lambda$; $k_{\mu\nu},\varpi,\mathbf p$ denote a linear perturbation, physical-time frequency and spatial wave vector; $X_c,\mathcal T$ are the comoving coordinate and Killing field.
 
 The shift determines how the Euclidean spatial slices are embedded in spacetime, so the distinction between spatial and spacetime curvature matters for Ricci flow. The flow parameter is independent of physical time, and the unrestricted spacetime equation has an indefinite principal symbol.
 
@@ -113,7 +111,6 @@ In coordinates $x^\mu=(t,x,y,z)$ the Levi--Civita connection has coefficients \c
 -\partial_\sigma g_{\mu\nu}\right).
 \label{eq:christoffel}
 \ee
-This standard expression builds the torsion-free, metric-compatible connection from the first derivatives of the metric.
 Our Riemann sign convention is
 \be
 R^\rho{}_{\sigma\mu\nu}
@@ -123,30 +120,23 @@ R^\rho{}_{\sigma\mu\nu}
 -\Gamma^\rho{}_{\nu\eta}\Gamma^\eta{}_{\mu\sigma}.
 \label{eq:curvature-convention}
 \ee
-The sign fixes the curvature convention used in every subsequent contraction and tidal equation.
 The Ricci tensor and scalar curvature are its contractions
-\be
+\begin{subequations}\label{eq:group-curvature-contractions}
+\begin{gather}
 R_{\mu\nu}=R^\rho{}_{\mu\rho\nu}.
-\label{eq:curvature-contractions}
-\ee
-The first contraction traces the Riemann tensor to obtain the Ricci tensor, which drives the flow.
-\be
+\label{eq:curvature-contractions} \\
 R=g^{\mu\nu}R_{\mu\nu}.
 \label{eq:curvature-contractions-scalar}
-\ee
-Contracting once more with the inverse metric produces the scalar curvature used below.
+\end{gather}
+\end{subequations}
 We denote the stress-energy tensor by $T_{\mu\nu}$ and the cosmological constant by $\Lambda$. The Einstein tensor and field equation are
 \begin{subequations}\label{eq:einstein-convention}
-\be
+\begin{gather}
 G_{\mu\nu}:=R_{\mu\nu}-\frac12Rg_{\mu\nu}.
-\label{eq:einstein-tensor-definition}
-\ee
-Subtracting half the scalar trace defines the divergence-free Einstein tensor.
-\be
+\label{eq:einstein-tensor-definition} \\
 G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi T_{\mu\nu}.
 \label{eq:einstein-field-equation}
-\ee
-The field equation relates this geometric tensor to the stress-energy source.
+\end{gather}
 \end{subequations}
 We set $\Lambda=0$ outside the source discussion. In the $3+1$ decomposition, $\alpha>0$ is the lapse and $h_{ij}$ is the positive-definite induced spatial metric \cite{Gourgoulhon2012}. The sign-reversed shift is $\beta^i=-\bar\beta^i$, where $\bar\beta^i$ is the conventional shift. The spacetime metric is then
 \be
@@ -157,41 +147,27 @@ We set $\Lambda=0$ outside the source discussion. In the $3+1$ decomposition, $\
 The lapse measures normal proper time while the shift describes the displacement of the spatial coordinates relative to the normal.
 The scalar $\beta$ denotes its longitudinal component, and $\boldsymbol\beta$ the spatial vector. The initial class and its future unit normal $n$, with metric dual $n^\flat$, are
 \begin{subequations}\label{eq:initial-class}
-\be
+\begin{gather}
 \alpha=1.
-\label{eq:initial-lapse}
-\ee
-Unit lapse makes the coordinate time proper time along the normal.
-\be
+\label{eq:initial-lapse} \\
 h_{ij}=\delta_{ij}.
-\label{eq:initial-spatial-metric}
-\ee
-The initial intrinsic geometry is Euclidean.
-\be
+\label{eq:initial-spatial-metric} \\
 n=\partial_t+\beta^i\partial_i.
-\label{eq:initial-normal-vector}
-\ee
-The normal follows the coordinate shift.
-\be
+\label{eq:initial-normal-vector} \\
 n^\flat=-\dd t.
 \label{eq:initial-normal-covector}
-\ee
-Its metric dual annihilates vectors tangent to the time slices.
+\end{gather}
 \end{subequations}
 Here $\delta_{ij}$ is the Euclidean Cartesian metric. The Eulerian observers are integral curves of $n$. Their proper acceleration vanishes for unit lapse, although their coordinate acceleration can be nonzero.
 
 Alcubierre's profile is centred on a twice differentiable trajectory $x_s(t)$. Its signed speed and radial argument are
 \begin{subequations}\label{eq:alcubierre-profile}
-\be
+\begin{gather}
 v_s(t):=\frac{\dd x_s(t)}{\dd t}.
-\label{eq:bubble-speed}
-\ee
-The signed speed is the derivative of the prescribed centre.
-\be
+\label{eq:bubble-speed} \\
 r_s(t,x,y,z):=\sqrt{[x-x_s(t)]^2+y^2+z^2}.
 \label{eq:bubble-radius}
-\ee
-The Euclidean distance from that centre supplies the profile argument.
+\end{gather}
 \end{subequations}
 The regulating function, with characteristic radius $R_{\rm b}>0$ and inverse wall thickness $\sigma>0$, is \cite{Alcubierre1994}
 \be
@@ -201,28 +177,24 @@ f(r)=\frac{\tanh[\sigma(r+R_{\rm b})]-\tanh[\sigma(r-R_{\rm b})]}
 \ee
 The regulating profile is normalised at the centre and determines the transition to the exterior.
 The metric in the original shift convention is
-\be
+\begin{subequations}\label{eq:group-alcubierre-original-metric}
+\begin{gather}
 \dd s^2_{\rm Alc}=-\dd t^2+(\dd x+\bar\beta\,\dd t)^2
 +\dd y^2+\dd z^2.
-\label{eq:alcubierre-original-metric}
-\ee
-The line element fixes the original sign of the mixed time and space term.
-\be
+\label{eq:alcubierre-original-metric} \\
 \bar\beta=-v_s(t)f(r_s).
 \label{eq:alcubierre-original-metric-shift}
-\ee
-The prescribed shift places the regulating profile on the chosen trajectory.
+\end{gather}
+\end{subequations}
 We use the negative-cross-term representation of the doctoral thesis \cite{Thesis2025} and source studies \cite{Dust2020,Fluids2021,Sign2026}, fixing
-\be
+\begin{subequations}\label{eq:group-thesis-shift-convention}
+\begin{gather}
 \beta:=-\bar\beta=v_s(t)f(r_s).
-\label{eq:thesis-shift-convention}
-\ee
-The sign reversal converts the original shift without changing the metric.
-\be
+\label{eq:thesis-shift-convention} \\
 \boldsymbol\beta=(\beta,0,0).
 \label{eq:thesis-shift-convention-vector}
-\ee
-Only the longitudinal component is retained in this ansatz.
+\end{gather}
+\end{subequations}
 The same line-element family is therefore
 \be
 \dd s^2=-\dd t^2+(\dd x-\beta\,\dd t)^2+\dd y^2+\dd z^2.
@@ -231,16 +203,14 @@ The same line-element family is therefore
 The substitution $\beta=-\bar\beta$ changes the variable together with the cross-term convention. Reversing a prescribed numerical shift while retaining its definition would change the mixed metric component.
 
 Extrinsic curvature measures how a spatial slice is embedded in spacetime. We use the spacetime projector and extrinsic-curvature convention
-\be
+\begin{subequations}\label{eq:group-extrinsic-geometric-definition}
+\begin{gather}
 h^\mu{}_{\nu}=\delta^\mu{}_{\nu}+n^\mu n_\nu.
-\label{eq:extrinsic-geometric-definition}
-\ee
-The projector removes the component normal to the spatial slice.
-\be
+\label{eq:extrinsic-geometric-definition} \\
 K_{\mu\nu}=-h_\mu{}^\rho h_\nu{}^\sigma\nabla_\rho n_\sigma.
 \label{eq:extrinsic-geometric-definition-curvature}
-\ee
-The projected covariant derivative defines the extrinsic curvature with the sign used here.
+\end{gather}
+\end{subequations}
 We write $\mathcal D$ for the spatial Levi--Civita derivative. The spatial components satisfy \cite{Gourgoulhon2012,Poisson2004}
 \be
 K_{ij}=-\frac12(\Lie_nh)_{ij}
@@ -254,56 +224,47 @@ K_{ij}=-\frac12(\partial_i\beta_j+\partial_j\beta_i).
 \label{eq:extrinsic-flat-slices}
 \ee
 Its intrinsic spatial curvature vanishes, while the spacetime curvature can remain nonzero. The symmetric spatial shift gradient $S_{ij}$ used in Section~\ref{sec:vector} and the Eulerian expansion $\theta$ satisfy
-\be
+\begin{subequations}\label{eq:group-extrinsic-strain-expansion}
+\begin{gather}
 S_{ij}=-K_{ij}.
-\label{eq:extrinsic-strain-expansion}
-\ee
-The strain is the negative extrinsic curvature in the initial Euclidean class.
-\be
+\label{eq:extrinsic-strain-expansion} \\
 \theta=-h^{ij}K_{ij}.
 \label{eq:extrinsic-strain-expansion-expansion}
-\ee
-The trace gives the volume expansion of the normal congruence.
+\end{gather}
+\end{subequations}
 
 The Eulerian energy density contracts the stress-energy tensor with the unit normal. We denote this contraction by $\mathcal E$ and the squared transverse shift gradient by $q$, so that
-\be
+\begin{subequations}\label{eq:group-energy-auxiliary-definitions}
+\begin{gather}
 \mathcal E=T_{\mu\nu}n^\mu n^\nu.
-\label{eq:energy-auxiliary-definitions}
-\ee
-The contraction is the energy density measured by the normal observer.
-\be
+\label{eq:energy-auxiliary-definitions} \\
 q=\beta_y^2+\beta_z^2.
 \label{eq:energy-auxiliary-definitions-gradient}
-\ee
-The transverse gradient combination isolates the contribution relevant to this density.
+\end{gather}
+\end{subequations}
 Here subscripts denote coordinate derivatives. For $\Lambda=0$ this gives
 \begin{subequations}\label{eq:energy-original}
-\be
+\begin{gather}
 8\pi\mathcal E=G_{\mu\nu}n^\mu n^\nu=-\frac q4.
-\label{eq:energy-contraction}
-\ee
-The Einstein equation gives the normal projection in terms of the transverse gradient.
-\be
+\label{eq:energy-contraction} \\
 \mathcal E=-\frac{v_s^2}{32\pi}[f'(r_s)]^2
 \frac{y^2+z^2}{r_s^2}.
 \label{eq:energy-radial}
-\ee
-Differentiating the radial profile expresses this projection in terms of the regulating function.
+\end{gather}
 \end{subequations}
+Differentiating the radial profile expresses this projection in terms of the regulating function.
 Here $f'$ differentiates the radial argument. This contraction equals $T^{00}$ for unit lapse and generally differs from the covariant component $T_{00}$. The determinant of Eq.~\eqref{eq:one-shift} is $-1$, so the metric remains Lorentzian for every real shift. Local flatness requires the full Riemann tensor to vanish on an open set. Global injectivity and topology require separate analysis \cite{Wald1984}. The hyperbolic-tangent profile has exponentially small tails and no exact interior plateau. Vanishing transverse gradients on the axis alone do not establish flatness on a neighbourhood.
 
 The unnormalised Ricci flow, introduced by Hamilton for Riemannian metrics \cite{Hamilton1982}, evolves a family $g(\lambda)$ on a fixed manifold from the initial metric $g_0$ according to
-\be
+\begin{subequations}\label{eq:group-ricci-flow}
+\begin{gather}
 \frac{\partial g_{\mu\nu}}{\partial \lambda}
  =-2R_{\mu\nu}[g(\lambda)].
-\label{eq:ricci-flow}
-\ee
-The Ricci tensor specifies the instantaneous metric deformation.
-\be
+\label{eq:ricci-flow} \\
 g(0)=g_0.
 \label{eq:ricci-flow-initial}
-\ee
-The initial condition fixes the geometry from which that deformation begins.
+\end{gather}
+\end{subequations}
 The coordinates, including physical time $t$, label the same points for every $\lambda$, so $\partial_\lambda$ differentiates the metric family at a fixed point. For dimensionless metric components and length coordinates, $\lambda$ has dimensions of length squared. The fixed points of this unnormalised flow are Ricci-flat metrics, which in four dimensions can have nonzero Weyl curvature. Volume normalisation and soliton evolution under rescaling and diffeomorphism impose different stationarity conditions, and we assume no finite-volume normalisation. DeTurck's modification removes the Riemannian gauge degeneracy by adding the Lie derivative along a vector formed from the difference of the evolving and reference connections \cite{DeTurck1983}. Its principal part is the operator
 \be
 g^{\alpha\beta}\partial_\alpha\partial_\beta g_{\mu\nu},
@@ -332,7 +293,6 @@ The comoving Killing field need not remain timelike throughout the geometry. At 
 X_c=x-v_st.
 \label{eq:comoving-coordinate}
 \ee
-The translation makes a constant-speed profile independent of physical time.
 The stationary field $\mathcal T=\partial_t$ at fixed $X_c$ has norm
 \be
  g(\mathcal T,\mathcal T)=-1+v_s^2[1-f(r_s)]^2
@@ -348,22 +308,20 @@ A naive Euclidean continuation supplies no unique remedy. Substituting $t=-i\tau
 \label{eq:naive-euclidean-continuation}
 \ee
 which generally produces a complex cross term. A merely smooth time-dependent profile need not possess an analytic continuation. Replacing the sign of the temporal term while keeping a real shift chooses an additional Riemannian geometry. Intrinsic flow of $h_{ij}$ is a separate construction. The initial Euclidean slices satisfy
-\be
+\begin{subequations}\label{eq:group-spatial-flow-zero}
+\begin{gather}
 \partial_{\lambda} h_{ij}=-2\,{}^{(3)}R_{ij}[h]=0.
-\label{eq:spatial-flow-zero}
-\ee
-The intrinsic Ricci tensor is zero on the Euclidean slices.
-\be
+\label{eq:spatial-flow-zero} \\
 h_{ij}(\lambda)=\delta_{ij}.
 \label{eq:spatial-flow-zero-metric}
-\ee
-Consequently the stationary intrinsic flow retains the Cartesian metric.
+\end{gather}
+\end{subequations}
 This stationary spatial flow supplies no equation for the lapse, extrinsic curvature or shift. The remainder uses the four-dimensional equation unless intrinsic flow is explicitly named.
 
 \section{The planar sector}
 \label{sec:planar}
 
-\noindent\textbf{Notation.} $g_2$ denotes the planar longitudinal metric, $Q$ its half scalar curvature, $P_\perp$ the transverse pressure, $A,B$ longitudinal coordinate indices and hatted indices orthonormal-frame indices. The coframe, connection and curvature forms are $\vartheta,\omega,\Omega$, $\theta=\beta_x$ the expansion and $D=\partial_t+\beta\partial_x$ the normal derivative. The rapidity is $\phi$; $\eta$ is the Jacobi connecting field (not the frame metric $\eta_{\hat A\hat B}$), $e$ the longitudinal frame vector and $L$ the separation. The physical-time interval is $I$, the domain $U$, $F$ the Burgers forcing, $b$ the translation and $H$ the rapidity offset. Tildes indicate translated coordinates; $T,X$ are inertial coordinates. $\xi$ and $\zeta$ label initial positions, $I_0$ is their interval, $\beta_0$ the initial characteristic profile, $J$ the characteristic Jacobian, $\Phi_{t_{\rm f}}$ the pre-caustic map, $m$ the minimum initial derivative, $t_c$ the caustic time and $t_{\rm f}$ a pre-caustic time bound. $X_c$ is the comoving coordinate, $f_{\rm ev}$ the even profile and $\beta_{\rm rigid}$ the rigid shift.
+\noindent\textbf{Notation.} $g_2,Q,P_\perp$ denote the longitudinal metric, half its scalar curvature and transverse pressure. Longitudinal coordinate indices are $A,B$ and hatted indices are frame indices. The coframe, connection and curvature forms are $\vartheta,\omega,\Omega$; $D$ is the derivative along $n$, here with one longitudinal shift. $\phi$ is rapidity, $\eta$ the Jacobi connecting field (unlike the frame metric $\eta_{\hat A\hat B}$), $e$ a spatial frame vector and $L$ the Jacobi separation. The time interval $I$ and domain $U$ delimit the planar solution; $F,b,H$ denote the Burgers forcing, translation and rapidity offset. The characteristic label and initial profile are $\xi,\beta_0$; $J$ denotes the characteristic Jacobian. $T,X$ are inertial coordinates; tildes denote translated coordinates.
 
 The dust, perfect-fluid, anisotropic and cosmological-constant reductions share a vacuum branch on which the longitudinal curvature function $Q$ vanishes under the stated source restrictions \cite{Dust2020,Fluids2021,Lambda2021,Sources2023}. A vanishing-density dust ansatz leaves no material dust fluid, while electromagnetic extensions introduce additional stress and momentum couplings \cite{Charged2021}. For equal transverse pressure $P_\perp$ and $\Lambda=0$, the nonzero-stress branch satisfies the source relation
 \be
@@ -374,16 +332,12 @@ which contains no viscous term. Matching conditions on a hypersurface and formal
 
 The planar reduction separates a longitudinal domain from the transverse plane. We take an open interval $I\subset\mathbb R$ of physical time and an open domain $U\subset I\times\mathbb R$ whose constant-$t$ sections are nonempty and connected. We assume that $\beta:U\to\mathbb R$ is twice continuously differentiable and independent of $y$ and $z$. The four-dimensional domain is $U\times\mathbb R^2$. Its metric is a direct product whose longitudinal factor depends on $(t,x)$ and whose transverse factor is the Euclidean plane. We write
 \begin{subequations}\label{eq:product}
-\be
+\begin{gather}
 g=g_2+\dd y\otimes\dd y+\dd z\otimes\dd z.
-\label{eq:product-tensor}
-\ee
-The metric is a direct sum with a fixed flat transverse plane.
-\be
+\label{eq:product-tensor} \\
 \dd s_2^2=-\dd t^2+(\dd x-\beta\dd t)^2.
 \label{eq:product-longitudinal}
-\ee
-The two-dimensional factor retains unit lapse and the longitudinal shift.
+\end{gather}
 \end{subequations}
 Here $\dd s_2^2$ is the line element of $g_2$. Transverse translation symmetry describes an infinite planar slab.
 
@@ -395,51 +349,36 @@ Q(t,x)=\partial_x\!\left(\beta_t+\beta\beta_x\right)
 \ee
 Unit lapse makes the Eulerian proper four-acceleration vanish, even when the coordinate acceleration is nonzero. The curvature function $Q$ has dimensions of inverse length squared. With $A,B\in\{t,x\}$, the Ricci tensor and scalar are
 \begin{subequations}\label{eq:planar-ricci}
-\be
+\begin{gather}
 R_{AB}=Q g_{2,AB}.
-\label{eq:planar-ricci-components}
-\ee
-The two-dimensional curvature determines the longitudinal Ricci block.
-\be
+\label{eq:planar-ricci-components} \\
 R_{yy}=R_{zz}=0.
-\label{eq:planar-ricci-transverse}
-\ee
-The transverse plane is independently flat.
-\be
+\label{eq:planar-ricci-transverse} \\
 R=2Q.
 \label{eq:planar-ricci-scalar}
-\ee
-Tracing the longitudinal block yields the scalar curvature.
+\end{gather}
 \end{subequations}
 The geometric reason for this reduction is the two-dimensional curvature identity
 \begin{subequations}\label{eq:two-dimensional-riemann}
-\be
+\begin{gather}
 {}^{(2)}R_{ABCD}
 =\frac{{}^{(2)}R}{2}
 \left(g_{2,AC}g_{2,BD}-g_{2,AD}g_{2,BC}\right).
-\label{eq:two-dimensional-riemann-tensor}
-\ee
-In two dimensions the Riemann tensor is determined by its scalar trace.
-\be
+\label{eq:two-dimensional-riemann-tensor} \\
 {}^{(2)}R=2Q.
 \label{eq:two-dimensional-riemann-scalar}
-\ee
-For this shift the scalar is twice the coordinate-acceleration gradient.
+\end{gather}
 \end{subequations}
 The product has no mixed longitudinal--transverse curvature. Thus $Q=0$ is equivalent to vanishing of the full Riemann tensor, a consequence of this product structure rather than a general property of vacuum gravity. Its curvature is a total derivative of the Eulerian coordinate acceleration, as in analogue-gravity river metrics \cite{BarceloLiberatiVisser2011,HamiltonLisle2008}.
 
 The Einstein tensor of a two-dimensional metric vanishes identically. Its four-dimensional product with a flat transverse plane nevertheless has the transverse components
 \begin{subequations}\label{eq:planar-einstein}
-\be
+\begin{gather}
 G_{AB}=0.
-\label{eq:planar-einstein-longitudinal}
-\ee
-The longitudinal block cancels by the two-dimensional Ricci identity.
-\be
+\label{eq:planar-einstein-longitudinal} \\
 G_{yy}=G_{zz}=-Q.
 \label{eq:planar-einstein-transverse}
-\ee
-The scalar-curvature term survives in the transverse block and determines the pressure.
+\end{gather}
 \end{subequations}
 The transverse pressure equations therefore determine the longitudinal shift in the source reductions.
 
@@ -455,165 +394,123 @@ g=\eta_{\hat A\hat B}\vartheta^{\hat A}\otimes\vartheta^{\hat B}.
 \ee
 The coframe expresses the metric as the fixed Minkowski inner product of one-forms; curvature is then computed from their derivatives.
 The torsion-free connection one-forms $\omega^{\hat A}{}_{\hat B}$ and curvature two-forms $\Omega^{\hat A}{}_{\hat B}$ then obey \cite{Poisson2004,Wald1984}
-\be
+\begin{subequations}\label{eq:group-cartan1}
+\begin{gather}
 d\vartheta^{\hat A} = -\,\omega^{\hat A}{}_{\hat B}\wedge\vartheta^{\hat B}.
-\label{eq:cartan1}
-\ee
-The first Cartan equation implements vanishing torsion.
-\be
+\label{eq:cartan1} \\
 \omega_{\hat A\hat B}=-\,\omega_{\hat B\hat A}.
-\label{eq:cartan-metric-compatibility}
-\ee
-Metric compatibility makes the lowered connection antisymmetric.
-\be
+\label{eq:cartan-metric-compatibility} \\
 \Omega^{\hat A}{}_{\hat B} = d\omega^{\hat A}{}_{\hat B}+\omega^{\hat A}{}_{\hat C}\wedge\omega^{\hat C}{}_{\hat B}
  = \tfrac12\,R^{\hat A}{}_{\hat B\hat C\hat D}\,\vartheta^{\hat C}\wedge\vartheta^{\hat D}.
 \label{eq:cartan2}
-\ee
-The second Cartan equation constructs the curvature two-form from the connection.
+\end{gather}
+\end{subequations}
 Here $d$ and $\wedge$ denote exterior differentiation and exterior product. For longitudinal indices $0,1$, we use the coframe and its exterior derivatives
-\be
+\begin{subequations}\label{eq:group-planar-coframe-derivatives}
+\begin{gather}
 \vartheta^0=\dd t.
-\label{eq:planar-coframe-derivatives}
-\ee
-The exact time form measures normal proper time.
-\be
+\label{eq:planar-coframe-derivatives} \\
 \vartheta^1=\dd x-\beta\,\dd t.
-\label{eq:planar-coframe-derivatives-space}
-\ee
-The spatial form subtracts the shift from the coordinate displacement.
-\be
+\label{eq:planar-coframe-derivatives-space} \\
 d\vartheta^0=0.
-\label{eq:planar-coframe-derivatives-time-derivative}
-\ee
-Exterior differentiation of the time form gives zero.
-\be
+\label{eq:planar-coframe-derivatives-time-derivative} \\
 d\vartheta^1=\beta_x\vartheta^0\wedge\vartheta^1.
 \label{eq:planar-coframe-derivatives-space-derivative}
-\ee
-The exterior derivative of the spatial form is proportional to the shift gradient.
+\end{gather}
+\end{subequations}
 Antisymmetry leaves the single connection form $\omega:=\omega^0{}_1=\omega^1{}_0$, and the quadratic curvature term vanishes. The torsion equations therefore give
-\be
+\begin{subequations}\label{eq:group-omega}
+\begin{gather}
 \omega=\beta_{x}\,\vartheta^{1}=\theta\,(\dd x-\beta\,\dd t).
-\label{eq:omega}
-\ee
-The torsion-free connection is obtained by substituting the coframe derivatives into Cartan's first equation.
-\be
+\label{eq:omega} \\
 \theta=\beta_{x}.
 \label{eq:omega-expansion}
-\ee
-The expansion equals the longitudinal shift gradient in this planar geometry.
+\end{gather}
+\end{subequations}
  We denote differentiation along the normal geodesics by
 \be
 D=\partial_t+\beta\,\partial_x .
 \label{eq:planar-derivative}
 \ee
-Acting on a scalar with this operator differentiates it along the unit normal rather than at fixed spatial position.
 The curvature two-form is
 \be
 \Omega^{0}{}_{1}=d\omega=\big(\theta_{t}+\beta\,\theta_{x}+\theta^{2}\big)\,\vartheta^{0}\wedge\vartheta^{1}
 =\big(D\theta+\theta^{2}\big)\,\vartheta^{0}\wedge\vartheta^{1}=Q\,\vartheta^{0}\wedge\vartheta^{1}. \label{eq:Omega}
 \ee
 Equation~\eqref{eq:Q-definition} identifies the coefficient in Eq.~\eqref{eq:Omega} with $Q$. The curvature form gives the Riemann component and the planar Raychaudhuri identity
-\be
+\begin{subequations}\label{eq:group-planar-raychaudhuri}
+\begin{gather}
 R^0{}_{101}=Q.
-\label{eq:planar-raychaudhuri}
-\ee
-The coefficient of the curvature form is the indicated frame component.
-\be
+\label{eq:planar-raychaudhuri} \\
 D\theta=Q-\theta^2.
 \label{eq:planar-raychaudhuri-expansion}
-\ee
+\end{gather}
+\end{subequations}
 Rearranging the curvature identity gives the geodesic Raychaudhuri equation \cite{Raychaudhuri1955,Wald1984}.
 Expansion can therefore diverge while curvature remains zero. Flatness makes the connection closed, and on a simply connected domain the Poincar\'e lemma supplies a rapidity potential $\phi$ satisfying
-\be
+\begin{subequations}\label{eq:group-planar-rapidity-potential}
+\begin{gather}
 \omega=d\phi.
-\label{eq:planar-rapidity-potential}
-\ee
-The closed connection is locally exact by the Poincar\'e lemma.
-\be
+\label{eq:planar-rapidity-potential} \\
 \phi_x=\beta_x.
-\label{eq:planar-rapidity-potential-space}
-\ee
-Comparing the spatial coefficients determines the spatial rapidity gradient.
-\be
+\label{eq:planar-rapidity-potential-space} \\
 \phi_t=-\beta\beta_x.
 \label{eq:planar-rapidity-potential-time}
-\ee
-Comparing the time coefficients determines the time derivative needed for integrability.
+\end{gather}
+\end{subequations}
 These are the inertial-chart conditions derived below. The Lorentz transformation of the coframe removes the connection, and the Burgers relation supplies its integrability condition. As the congruence approaches a caustic, the spatial derivative of the rapidity diverges while the curvature two-form vanishes throughout the smooth region.
 
 \subsection{Geodesic separation}\label{sec:geodesic-separation}
 
 Geodesic deviation gives the tidal meaning of $Q$ \cite{Wald1984,Poisson2004}. We consider a smooth family of Eulerian geodesics $z^\mu(t,\varepsilon)$, parametrised by proper time $t$ and a dimensionless family parameter $\varepsilon$. The connecting field $\eta$ and the tangent $n$ satisfy
-\be
+\begin{subequations}\label{eq:group-jacobi-connecting-field}
+\begin{gather}
 \eta^\mu=\left.\partial_\varepsilon z^\mu\right|_{\varepsilon=0}.
-\label{eq:jacobi-connecting-field}
-\ee
-The family derivative defines the connecting vector between nearby geodesics.
-\be
+\label{eq:jacobi-connecting-field} \\
 [n,\eta]=0.
 \label{eq:jacobi-connecting-field-commutator}
-\ee
-Commuting the two family derivatives expresses transport along the congruence.
+\end{gather}
+\end{subequations}
 We choose $\eta$ initially longitudinal and orthogonal to $n$. The longitudinal unit vector $e=\partial_x$ satisfies
 \begin{subequations}\label{eq:jacobi-frame}
-\be
+\begin{gather}
 g(n,n)=-1.
-\label{eq:jacobi-frame-normal}
-\ee
-The normal is unit timelike.
-\be
+\label{eq:jacobi-frame-normal} \\
 g(e,e)=1.
-\label{eq:jacobi-frame-space}
-\ee
-The longitudinal coordinate vector has unit spatial length.
-\be
+\label{eq:jacobi-frame-space} \\
 g(n,e)=0.
-\label{eq:jacobi-frame-orthogonal}
-\ee
-The two vectors are orthogonal in the shifted metric.
-\be
+\label{eq:jacobi-frame-orthogonal} \\
 \nabla_n e=0.
 \label{eq:jacobi-frame-transport}
-\ee
-The planar connection makes the longitudinal frame vector parallel along the geodesic.
+\end{gather}
 \end{subequations}
 The planar connection gives the last identity and preserves orthogonality. Before a focal point we write the connecting field and the infinitesimal proper length per unit family parameter as
-\be
+\begin{subequations}\label{eq:group-jacobi-length}
+\begin{gather}
 \eta=L(t)e.
-\label{eq:jacobi-length}
-\ee
-The connecting vector has only a longitudinal component before focusing.
-\be
+\label{eq:jacobi-length} \\
 L=\sqrt{g(\eta,\eta)}>0.
 \label{eq:jacobi-length-length}
-\ee
-Its positive norm defines the separation function.
-The curvature convention of Eq.\,\eqref{eq:curvature-convention} gives the Jacobi equation
-\be
+\end{gather}
+\end{subequations}
+With the curvature convention of Eq.\,\eqref{eq:curvature-convention}, the standard Jacobi equation and its covariant derivative are \cite{Wald1984,Poisson2004}
+\begin{subequations}\label{eq:group-jacobi-equation}
+\begin{gather}
 \frac{\mathrm D^2\eta^\mu}{\dd t^2}
 =-R^\mu{}_{\nu\rho\sigma}n^\nu\eta^\rho n^\sigma.
-\label{eq:jacobi-equation}
-\ee
-The standard geodesic-deviation equation relates relative acceleration to curvature \cite{Wald1984,Poisson2004}.
-\be
+\label{eq:jacobi-equation} \\
 \frac{\mathrm D}{\dd t}=\nabla_n.
 \label{eq:jacobi-equation-covariant-derivative}
-\ee
-The derivative along the normal is covariant, so it acts on tangent vectors rather than just their coordinate components.
+\end{gather}
+\end{subequations}
 Projecting this equation onto the parallel transported vector $e$ gives
 \begin{subequations}\label{eq:tidal}
-\be
+\begin{gather}
 R_{\mu\nu\rho\sigma}e^\mu n^\nu e^\rho n^\sigma=-Q.
-\label{eq:tidal-curvature}
-\ee
-This contraction is the longitudinal tidal curvature in the adapted frame.
-\be
+\label{eq:tidal-curvature} \\
 \frac{\dd^2L}{\dd t^2}=QL.
 \label{eq:tidal-separation}
-\ee
-The Jacobi equation then determines the relative proper acceleration of nearby geodesics.
+\end{gather}
 \end{subequations}
 Thus $Q$ is the longitudinal tidal coefficient measured by the Eulerian congruence. For $Q=0$, a nonconstant shift produces no tidal curvature.
 
@@ -628,205 +525,145 @@ The vacuum condition integrates on each connected constant-$t$ section to a func
 \ee
 The integration function is fixed by the coordinate frame or by boundary data. To define a frame which removes it, assume that $0\in I$ and choose a twice continuously differentiable translation $b:I\to\mathbb R$ satisfying
 \begin{subequations}\label{eq:translation-definition}
-\be
+\begin{gather}
 b''(t)=F(t).
-\label{eq:translation-ode}
-\ee
-The translation acceleration is chosen to cancel the Burgers forcing.
-\be
+\label{eq:translation-ode} \\
 b(0)=0.
-\label{eq:translation-origin}
-\ee
-The initial translation fixes the origin.
-\be
+\label{eq:translation-origin} \\
 b'(0)=0.
-\label{eq:translation-velocity}
-\ee
-The initial translation velocity fixes the original inertial-frame velocity.
-\be
+\label{eq:translation-velocity} \\
 b(t)=\int_0^t(t-s')F(s')\,\dd s'.
 \label{eq:translation-integral}
-\ee
-Integrating the forcing twice with these initial data yields the translation.
+\end{gather}
 \end{subequations}
 The primes on $b$ denote physical-time derivatives, and $s'$ is the integration variable. The initial conditions preserve the initial origin and coordinate velocity, while changing these conditions adds a translation and a constant relative velocity.
 
 The translated coordinates and the shift in that chart are defined by
 \begin{subequations}\label{eq:translated-chart}
-\be
+\begin{gather}
 \widetilde t=t.
-\label{eq:translated-time}
-\ee
-Physical time is not changed by the coordinate transformation.
-\be
+\label{eq:translated-time} \\
 \widetilde x=x-b(t).
-\label{eq:translated-coordinates}
-\ee
-The spatial coordinate follows the translating origin.
-\be
+\label{eq:translated-coordinates} \\
 \widetilde\beta(\widetilde t,\widetilde x)
 =\beta\!\left(\widetilde t,\widetilde x+b(\widetilde t)\right)-b'(\widetilde t).
 \label{eq:translated-shift}
-\ee
-The shift transforms by subtraction of the origin velocity.
+\end{gather}
 \end{subequations}
 The transformed domain is the image of $U$ under Eq.~\eqref{eq:translated-coordinates}. The translation has unit Jacobian, and adding $b(\widetilde t)$ gives its spatial inverse.
 
 The chain rule at fixed $\widetilde x$ gives
 \begin{subequations}\label{eq:translation-chain-rule}
-\be
+\begin{gather}
 \partial_{\widetilde t}\widetilde\beta
 =\beta_t+b'\beta_x-b''.
-\label{eq:translation-chain-rule-time}
-\ee
-The time derivative includes both the translation velocity and its acceleration.
-\be
+\label{eq:translation-chain-rule-time} \\
 \partial_{\widetilde x}\widetilde\beta=\beta_x.
 \label{eq:translation-chain-rule-space}
-\ee
-At fixed time the translation has unit spatial derivative.
+\end{gather}
 \end{subequations}
 The unmarked fields on the right are evaluated at $(t,x)=(\widetilde t,\widetilde x+b(\widetilde t))$. Combining Eqs.\,\eqref{eq:forced-burgers} and \eqref{eq:translation-ode} yields the two distinct statements
 \begin{subequations}\label{eq:remove-forcing}
-\be
+\begin{gather}
 \dd x-\beta\dd t
 =\dd\widetilde x-\widetilde\beta\dd\widetilde t.
-\label{eq:remove-forcing-metric}
-\ee
-The differential form is unchanged under the translation.
-\be
+\label{eq:remove-forcing-metric} \\
 \partial_{\widetilde t}\widetilde\beta
 +\widetilde\beta\,\partial_{\widetilde x}\widetilde\beta=0.
 \label{eq:remove-forcing-equation}
-\ee
-The transformed shift satisfies homogeneous Burgers.
+\end{gather}
 \end{subequations}
 Alternatively, vanishing of the shift and its relevant derivatives at longitudinal infinity fixes $F=0$ in the original asymptotic frame.
 
 An inertial chart makes the longitudinal line element $-\dd T^2+\dd X^2$. Using a local Lorentz rapidity $\phi:U\to\mathbb R$, the candidate inertial one-forms are \cite{LocalCharts2026}
-\be
+\begin{subequations}\label{eq:group-chart-T}
+\begin{gather}
 \dd T=\cosh\phi\,\dd t+\sinh\phi(\dd x-\beta\dd t).
-\label{eq:chart-T}
-\ee
-The Lorentz boost combines the original time and space forms into the inertial time form.
-\be
+\label{eq:chart-T} \\
 \dd X=\sinh\phi\,\dd t+\cosh\phi(\dd x-\beta\dd t).
 \label{eq:chart-X}
-\ee
-The companion boosted form defines the inertial longitudinal displacement when closed.
+\end{gather}
+\end{subequations}
 They preserve the quadratic form and define coordinates when their exterior derivatives vanish. Direct differentiation gives
 \begin{subequations}\label{eq:chart-integrability-new}
-\be
+\begin{gather}
 \phi_x=\beta_x.
-\label{eq:chart-integrability-space}
-\ee
-The closure conditions identify the spatial rapidity gradient with the shift gradient.
-\be
+\label{eq:chart-integrability-space} \\
 \phi_t+\beta\phi_x=0.
 \label{eq:chart-integrability-time}
-\ee
-The same conditions enforce transport of rapidity along the normal.
+\end{gather}
 \end{subequations}
 The integrability conditions determine a function $H$ of physical time. On connected spatial sections they give
-\be
+\begin{subequations}\label{eq:group-rapidity-offset}
+\begin{gather}
 \phi=\beta+H(t).
-\label{eq:rapidity-offset}
-\ee
-Integrating the spatial integrability condition fixes the rapidity up to a time function.
-\be
+\label{eq:rapidity-offset} \\
 H'(t)=-F(t).
 \label{eq:rapidity-offset-offset}
-\ee
-The remaining integrability condition fixes the derivative of that function.
+\end{gather}
+\end{subequations}
 Here the prime denotes an ordinary time derivative. Conversely, Eq.\,\eqref{eq:forced-burgers} permits this choice of $H$ and makes the one-forms closed. The local Poincar\'e lemma supplies $T$ and $X$, with path-independent integrals on a simply connected domain. Their differential Jacobian is
 \be
 \det\frac{\partial(T,X)}{\partial(t,x)}=1.
 \label{eq:chart-unit-det}
 \ee
 The unit Jacobian makes the map locally invertible wherever the fields remain smooth. With $Y=y$ and $Z=z$ the map extends to spacetime. Its action on the Eulerian normal gives
-\be
+\begin{subequations}\label{eq:group-eulerian-inertial-components}
+\begin{gather}
 n(T)=\cosh\phi.
-\label{eq:eulerian-inertial-components}
-\ee
-Evaluating the inertial time form on the normal gives its time component.
-\be
+\label{eq:eulerian-inertial-components} \\
 n(X)=\sinh\phi.
-\label{eq:eulerian-inertial-components-space}
-\ee
-The spatial form gives the longitudinal component of the same normal.
-\be
+\label{eq:eulerian-inertial-components-space} \\
 \frac{n(X)}{n(T)}=\tanh\phi.
 \label{eq:eulerian-inertial-components-velocity}
-\ee
-Their ratio is the inertial coordinate velocity.
-
+\end{gather}
+\end{subequations}
 
 The characteristic construction determines the homogeneous Burgers solution before its first caustic. We now work in a homogeneous frame and drop the tildes. Let $I_0\subset\mathbb R$ be an open interval of initial positions at $t=0$. The initial shift profile is the prescribed function
-\be
+\begin{subequations}\label{eq:group-initial-profile-definition}
+\begin{gather}
 \beta_0:I_0\to\mathbb R.
-\label{eq:initial-profile-definition}
-\ee
-The initial profile is a real function on the interval of labels.
-\be
+\label{eq:initial-profile-definition} \\
 \beta_0(\xi)=\beta(0,\xi).
-\label{eq:initial-profile-definition-value}
-\ee
-Each label records the shift on the initial slice.
-\be
+\label{eq:initial-profile-definition-value} \\
 \beta_0\in C^2(I_0).
 \label{eq:initial-profile-definition-regularity}
-\ee
-The stated regularity permits differentiation of the characteristic map.
+\end{gather}
+\end{subequations}
 The spatial label $\xi$ is constant along the geodesic starting at $x=\xi$. Homogeneous Burgers gives the characteristic equations
 \begin{subequations}\label{eq:characteristic-odes}
-\be
+\begin{gather}
 \frac{\dd x}{\dd t}=\beta.
-\label{eq:characteristic-odes-position}
-\ee
-The normal coordinate velocity is the shift itself.
-\be
+\label{eq:characteristic-odes-position} \\
 \frac{\dd\beta}{\dd t}=0.
 \label{eq:characteristic-odes-shift}
-\ee
-Homogeneous Burgers makes this velocity constant along each characteristic.
+\end{gather}
 \end{subequations}
 Their integrals are \cite{Evans2010,Whitham1974}
 \begin{subequations}\label{eq:characteristics-main}
-\be
+\begin{gather}
 x(t,\xi)=\xi+t\beta_0(\xi).
-\label{eq:characteristic-position}
-\ee
-Integrating the constant characteristic velocity gives its position.
-\be
+\label{eq:characteristic-position} \\
 \beta\!\left(t,x(t,\xi)\right)=\beta_0(\xi).
-\label{eq:characteristic-shift}
-\ee
-The shift remains equal to its prescribed initial value there.
-\be
+\label{eq:characteristic-shift} \\
 J(t,\xi):=\frac{\partial x}{\partial\xi}(t,\xi)
 =1+t\beta_0'(\xi).
 \label{eq:characteristic-Jacobian}
-\ee
-Differentiating the position with respect to its label yields the separation factor.
+\end{gather}
 \end{subequations}
 Here $\beta_0'$ differentiates the spatial argument. Choose $t_{\rm f}>0$ with $J>0$ on $[0,t_{\rm f})\times I_0$.
 
 The characteristic coordinate transformation on the open pre-caustic domain is
-\be
+\begin{subequations}\label{eq:group-characteristic-chart-domain}
+\begin{gather}
 \Phi_{t_{\rm f}}:(0,t_{\rm f})\times I_0\longrightarrow U_{t_{\rm f}}.
-\label{eq:characteristic-chart-domain}
-\ee
-The map is defined on the chosen pre-caustic product domain.
-\be
+\label{eq:characteristic-chart-domain} \\
 \Phi_{t_{\rm f}}(t,\xi)=\left(t,x(t,\xi)\right).
-\label{eq:characteristic-chart-domain-map}
-\ee
-Its first component is unchanged physical time and its second follows the characteristic.
-\be
+\label{eq:characteristic-chart-domain-map} \\
 U_{t_{\rm f}}=\Phi_{t_{\rm f}}\!\left((0,t_{\rm f})\times I_0\right).
 \label{eq:characteristic-chart-domain-image}
-\ee
-The image defines precisely the spacetime region covered.
+\end{gather}
+\end{subequations}
 The Jacobian is $J$. Since $I_0$ is an interval and $J>0$, strict monotonicity in $\xi$ makes the map injective onto its image, with a local smooth inverse and continuous extension to the initial slice.
 
 The coordinate time is proper time on each Eulerian geodesic by its unit time component and normalisation. Differentiating the characteristic map gives
@@ -834,7 +671,6 @@ The coordinate time is proper time on each Eulerian geodesic by its unit time co
 \dd x=\beta_0\dd t+J\dd\xi.
 \label{eq:characteristic-differential}
 \ee
-The total differential of the characteristic position separates the motion along the geodesic from the separation of neighbouring labels.
 Equation\,\eqref{eq:characteristic-shift} consequently turns the line element into
 \be
 \dd s^2=-\dd t^2+J(t,\xi)^2\dd\xi^2+\dd y^2+\dd z^2,
@@ -845,36 +681,32 @@ These synchronous coordinates have normal geodesics at fixed $(\xi,y,z)$ and inf
 
 \begin{samepage}
 The inertial coordinates follow by integration of Eqs.\,\eqref{eq:chart-T} and \eqref{eq:chart-X}. We choose the constant rapidity offset $H=0$, a fixed base point $\xi_*\in I_0$ and additive inertial-coordinate origins, giving
-\be
+\begin{subequations}\label{eq:group-inertial-T}
+\begin{gather}
 T(t,\xi)=t\cosh\beta_0(\xi)+\int_{\xi_*}^{\xi}\sinh\beta_0(\zeta)\,\dd\zeta.
-\label{eq:inertial-T}
-\ee
-Integrating the boosted time form yields this inertial time coordinate.
-\be
+\label{eq:inertial-T} \\
 X(t,\xi)=t\sinh\beta_0(\xi)+\int_{\xi_*}^{\xi}\cosh\beta_0(\zeta)\,\dd\zeta.
 \label{eq:inertial-X}
-\ee
-Integrating the boosted spatial form yields the companion spatial coordinate.
+\end{gather}
+\end{subequations}
 \end{samepage}
 Here $\zeta$ labels the geodesics in the integrals. The composed Jacobian is $J$ because the characteristic transformation precedes the inertial transformation of unit Jacobian.
 
 The first characteristic caustic occurs when the separation of neighbouring geodesics vanishes to first order in the label difference. We assume that $\beta_0'$ is bounded below and attains a strictly negative minimum $m$ in $I_0$. The caustic time is then
-\be
+\begin{subequations}\label{eq:group-caustic-time}
+\begin{gather}
 m=\min_{\xi\in I_0}\beta_0'(\xi)<0.
-\label{eq:caustic-time}
-\ee
-The most negative initial derivative selects the earliest loss of monotonicity.
-\be
+\label{eq:caustic-time} \\
 t_c=-\frac1m.
 \label{eq:caustic-time-time}
-\ee
-The zero of the characteristic Jacobian at that minimum gives the first caustic time.
-Attainment locates a focal point inside the domain. Characteristic crossing is the gradient catastrophe of a nonlinear first-order equation \cite{Evans2010,Whitham1974}. The expansion along the characteristics is
+\end{gather}
+\end{subequations}
+The first vanishing of the characteristic Jacobian determines the onset of a focal point; attainment locates that point inside the domain. Characteristic crossing is the gradient catastrophe of a nonlinear first-order equation \cite{Evans2010,Whitham1974}. The expansion along the characteristics is
 \be
 \theta=\beta_x=\frac{\beta_0'}{J}.
 \label{eq:characteristic-expansion}
 \ee
-Equation~\eqref{eq:planar-raychaudhuri-expansion} gives vacuum Raychaudhuri focusing \cite{Raychaudhuri1955,Wald1984}. At $J=0$ the synchronous chart fails, while inertial coordinates remain regular \cite{SmarrYork1978}.
+Equation~\eqref{eq:planar-raychaudhuri-expansion} gives vacuum Raychaudhuri focusing \cite{Raychaudhuri1955,Wald1984}. At $J=0$ the synchronous parametrisation fails; this need not be a singularity of the underlying Minkowski geometry \cite{SmarrYork1978}.
 
 Figure\,\ref{fig:characteristics} gives a smooth pulse obtained parametrically from the characteristics and shows the initial negative slope responsible for loss of invertibility.
 \begin{figure}[!tbp]
@@ -888,28 +720,22 @@ The steepening concerns the coordinate congruence. The dotted crossings leave th
 \subsection{Rigid profiles}\label{sec:rigid-profiles}
 
 A prescribed rigid profile supplies a curved comparison with the vacuum characteristic evolution. We take a constant speed $v_s$ and a decaying smooth function $f:[0,\infty)\to\mathbb R$ with a twice continuously differentiable even extension, as in Eq.~\eqref{eq:shape}. With the comoving coordinate $X_c$ of Eq.~\eqref{eq:comoving-coordinate}, we define
-\be
+\begin{subequations}\label{eq:group-rigid-even-profile}
+\begin{gather}
 f_{\rm ev}(X_c)=f(|X_c|).
-\label{eq:rigid-even-profile}
-\ee
-The even extension describes the two halves of the planar wall.
-\be
+\label{eq:rigid-even-profile} \\
 \beta_{\rm rigid}(t,x)=v_s f_{\rm ev}(X_c).
 \label{eq:rigid-even-profile-rigid}
-\ee
-The rigid shift transports the fixed shape with the prescribed speed.
+\end{gather}
+\end{subequations}
 This prescription fixes the time dependence independently of the Burgers characteristics. Writing $\beta$ for the rigid profile in this calculation, the chain rule gives
 \begin{subequations}\label{eq:rigid-chain-rule}
-\be
+\begin{gather}
 \beta_t=-v_s\beta_{X_c}.
-\label{eq:rigid-chain-rule-time}
-\ee
-Time differentiation at fixed longitudinal position introduces the translation speed.
-\be
+\label{eq:rigid-chain-rule-time} \\
 \beta_x=\beta_{X_c}.
 \label{eq:rigid-chain-rule-space}
-\ee
-Spatial differentiation at fixed time simply differentiates the comoving profile.
+\end{gather}
 \end{subequations}
 Substitution into Eq.\,\eqref{eq:Q-definition} yields
 \be
@@ -931,56 +757,40 @@ The source interpretation follows from Eq.~\eqref{eq:planar-transverse-source} a
 \section{Leaving the Alcubierre ansatz}
 \label{sec:scalar}
 
-\noindent\textbf{Notation.} $\beta$ is the scalar longitudinal shift, $\vartheta^{\hat A}$ its initial orthonormal coframe, $D$ the normal derivative, $Q$ the longitudinal curvature function, $q$ the squared transverse shift gradient, $C_a$ the mixed auxiliary components and $\Delta_\perp$ the transverse Laplacian. The indices $a,b$ run over $y,z$. The lapse $\alpha$, spatial metric $h_{ij}$ and shift $\boldsymbol\beta$ are differentiated in the flow parameter $\lambda$; the vertical bar with subscript zero denotes evaluation on the initial metric.
+\noindent\textbf{Notation.} $C_a$ denotes the mixed auxiliary components and $\Delta_\perp$ the transverse Laplacian. A vertical bar with subscript zero denotes evaluation at the initial metric. Here $Q$ retains the definition in Section~\ref{sec:planar} without imposing planarity.
 
 A scalar shift profile alone cannot generally describe the evolving metric. For a longitudinal shift depending on all three spatial coordinates, including the radial Alcubierre profile, the initial flow changes the lapse, spatial metric and, in general, the shift direction.
 
 We take a smooth longitudinal shift $\beta=\beta(t,x,y,z)$ and use the initial coframe
 \begin{subequations}\label{eq:scalar-coframe}
-\be
+\begin{gather}
 \vartheta^0=\dd t.
-\label{eq:scalar-coframe-time}
-\ee
-The time form fixes unit lapse.
-\be
+\label{eq:scalar-coframe-time} \\
 \vartheta^1=\dd x-\beta\dd t.
-\label{eq:scalar-coframe-longitudinal}
-\ee
-The longitudinal form contains the entire initial shift.
-\be
+\label{eq:scalar-coframe-longitudinal} \\
 \vartheta^2=\dd y.
-\label{eq:scalar-coframe-y}
-\ee
-The first transverse form is Cartesian.
-\be
+\label{eq:scalar-coframe-y} \\
 \vartheta^3=\dd z.
 \label{eq:scalar-coframe-z}
-\ee
-The second transverse form completes the orthonormal coframe.
+\end{gather}
 \end{subequations}
 It is orthonormal for Eq.\,\eqref{eq:one-shift}. We define the derivative along the Eulerian normal, the squared transverse gradient and the mixed auxiliary components by
-\be
+\begin{subequations}\label{eq:group-scalar-aux}
+\begin{gather}
 D=\partial_t+\beta\partial_x.
-\label{eq:scalar-aux}
-\ee
-The normal derivative follows the Eulerian congruence.
-\be
+\label{eq:scalar-aux} \\
 q=\beta_y^2+\beta_z^2.
-\label{eq:scalar-aux-gradient}
-\ee
-The squared transverse gradient collects the transverse contributions to curvature.
-\be
+\label{eq:scalar-aux-gradient} \\
 C_a=\frac12D\beta_a+\beta_x\beta_a,
 \quad a\in\{y,z\}.
 \label{eq:scalar-aux-mixed}
-\ee
-The mixed auxiliary components combine normal derivatives and longitudinal strain.
+\end{gather}
+\end{subequations}
 We denote the transverse Laplacian by
 \be
 \Delta_\perp=\partial_y^2+\partial_z^2.
 \label{eq:scalar-transverse-laplacian}
 \ee
-The operator collects the second derivatives on the flat transverse plane.
 The quantity $Q$ retains its definition in Eq.\,\eqref{eq:Q-definition} without imposing planarity. Direct contraction of the curvature gives
 \be
 \left(R_{\hat A\hat B}\right)=
@@ -1008,67 +818,52 @@ g(\lambda)=\left[\eta_{\hat A\hat B}-2\lambda R_{\hat A\hat B}(g_0)\right]
 \ee
 The first-order expansion is obtained by evaluating the Ricci-flow right-hand side at the initial metric.
 This tangent formula does not establish existence. The spatial components in fixed coordinates satisfy
-\be
+\begin{subequations}\label{eq:group-scalar-hxx}
+\begin{gather}
 \left.\partial_{\lambda}h_{xx}\right|_0=-2Q+q.
-\label{eq:scalar-hxx}
-\ee
-The longitudinal spatial rate is minus twice the corresponding initial Ricci coefficient.
-\be
+\label{eq:scalar-hxx} \\
 \left.\partial_{\lambda}h_{xa}\right|_0=-2C_a.
-\label{eq:scalar-hxa}
-\ee
-The mixed spatial rate is set by the auxiliary component.
-\be
+\label{eq:scalar-hxa} \\
 \left.\partial_{\lambda}h_{ab}\right|_0=-\beta_a\beta_b.
 \label{eq:scalar-hab}
-\ee
-The transverse rate is the negative outer product of transverse shift gradients.
+\end{gather}
+\end{subequations}
 The lapse and the negative conventional shift also change. Their initial rates for the longitudinal shift $\boldsymbol\beta=(\beta,0,0)$ are
 \begin{subequations}\label{eq:scalar-other-rates}
-\be
+\begin{gather}
 \left.\partial_{\lambda}\alpha\right|_0=-Q-\frac q2.
-\label{eq:scalar-other-rates-lapse}
-\ee
-The normal Ricci projection determines the initial lapse rate.
-\be
+\label{eq:scalar-other-rates-lapse} \\
 \left.\partial_{\lambda}\boldsymbol\beta\right|_0
 =\left(\Delta_\perp\beta,-\beta_{xy},-\beta_{xz}\right).
 \label{eq:scalar-other-rates-shift}
-\ee
-The mixed Ricci projections determine the shift rate after the spatial variation is accounted for.
+\end{gather}
 \end{subequations}
 Nonzero transverse rates change the shift direction.
 
 The radial wall deforms the transverse spatial metric. Its transverse rates are
 \begin{subequations}\label{eq:radial-rates}
-\be
+\begin{gather}
 \left.\partial_{\lambda}h_{yy}\right|_0
 =-v_s^2[f'(r_s)]^2\frac{y^2}{r_s^2}.
-\label{eq:radial-rates-y}
-\ee
-The transverse radial derivative along $y$ determines this spatial rate.
-\be
+\label{eq:radial-rates-y} \\
 \left.\partial_{\lambda}h_{zz}\right|_0
 =-v_s^2[f'(r_s)]^2\frac{z^2}{r_s^2}.
 \label{eq:radial-rates-z}
-\ee
-The corresponding $z$ derivative determines the other transverse diagonal rate.
+\end{gather}
 \end{subequations}
 These deformations occur at generic off-axis points through the four-dimensional Ricci tensor, although intrinsic spatial flow remains stationary (Section~\ref{sec:flow}).
 
 \begin{proposition}[Closure of the longitudinal Alcubierre ansatz]
 \label{prop:scalar-closure}
 In fixed coordinates, any smooth unnormalised Ricci-flow trajectory that retains unit lapse, Euclidean spatial metric, and only one longitudinal shift component is stationary and Ricci-flat. Its real shift satisfies
-\be
+\begin{subequations}\label{eq:group-scalar-closure-conditions}
+\begin{gather}
 \beta_y=\beta_z=0.
-\label{eq:scalar-closure-conditions}
-\ee
-The shift must be independent of both transverse coordinates.
-\be
+\label{eq:scalar-closure-conditions} \\
 Q=0.
 \label{eq:scalar-closure-conditions-curvature}
-\ee
-The remaining planar curvature must also vanish.
+\end{gather}
+\end{subequations}
 \end{proposition}
 \begin{proof}
 Retaining $h_{yy}=h_{zz}=1$ forces
@@ -1077,16 +872,14 @@ Retaining $h_{yy}=h_{zz}=1$ forces
 \label{eq:scalar-closure-transverse}
 \ee
 by Eq.\,\eqref{eq:scalar-hab}. Reality gives vanishing transverse derivatives. Retaining $h_{xx}=1$ then forces $Q=0$. Every entry of Eq.\,\eqref{eq:scalar-Ricci} vanishes, so the metric and shift are stationary, with
-\be
+\begin{subequations}\label{eq:group-scalar-closure-stationarity}
+\begin{gather}
 \partial_{\lambda}g=0.
-\label{eq:scalar-closure-stationarity}
-\ee
-The Ricci tensor vanishes, so the metric does not change in the flow parameter.
-\be
+\label{eq:scalar-closure-stationarity} \\
 \partial_{\lambda}\beta=0.
 \label{eq:scalar-closure-stationarity-shift}
-\ee
-Because the shift is an algebraic component of the metric, it is stationary too.
+\end{gather}
+\end{subequations}
 The conclusion holds at every parameter value at which the assumed ansatz is retained.
 \end{proof}
 
@@ -1095,7 +888,7 @@ The stationary condition on connected longitudinal sections is Eq.\,\eqref{eq:fo
 \section{The planar flow is conformal}
 \label{sec:conformal}
 
-\noindent\textbf{Notation.} The flow multiplies the initial longitudinal metric $\mathring{g}_2$ by the positive conformal factor $\chi(\lambda,t,x)$, with $\chi(0)=1$; $g_2(\lambda)$ denotes the evolving metric, $u=\tfrac12\log\chi$, $\mathring{\beta}$ the seed shift, $\mathring{Q}$ half the seed scalar curvature and $\mathring{\Box}$ the seed wave operator. The ring distinguishes a fixed spacetime metric and its associated fields from the characteristic initial profile $\beta_0(\xi)$ of Section~\ref{sec:planar}, which is specified on a single time slice. The scalar test function is $\psi$, the affine gradient $\gamma$, and $\lambda_{\max}$ the upper limit of the flow interval.
+\noindent\textbf{Notation.} The fixed longitudinal seed is $\mathring{g}_2$, with shift $\mathring{\beta}$, half scalar curvature $\mathring{Q}$ and wave operator $\mathring{\Box}$. The evolving factor is $g_2(\lambda)$; $\chi$ is its positive conformal multiplier and $u$ its half logarithm. A ring labels a fixed spacetime seed, unlike $\beta_0(\xi)$, the characteristic initial profile of Section~\ref{sec:planar}. The scalar test function is $\psi$, the affine gradient $\gamma$ and the upper flow-interval limit $\lambda_{\max}$.
 
 The preceding component rates show why the unit-lapse, Euclidean ansatz is generally not closed. We now allow the longitudinal metric to deform while keeping the transverse plane fixed. Every flow that preserves the planar product is conformal to its initial longitudinal metric. The Ricci tensor of a two-dimensional metric is proportional to that metric, so the flow changes a single conformal factor while preserving the longitudinal light cones. This gives a closed scalar equation in a family that allows the lapse and the longitudinal spatial metric to evolve beyond the original single-shift ansatz.
 
@@ -1106,33 +899,29 @@ Two-dimensional geometry supplies the identity
 \ee
 This follows by contracting the two-dimensional Riemann tensor, which has a single independent component. In the orthonormal coframe of Eq.~\eqref{eq:planar-coframe-derivatives}, Eq.~\eqref{eq:planar-ricci-components} gives the component form of Eq.~\eqref{eq:two-dimensional-ricci-identity}. The flow velocity is thus proportional to the longitudinal metric, and integration changes that metric by a positive scalar factor.
 
-We fix a smooth Lorentzian seed metric $\mathring{g}_2$. The unit-lapse shift seed and its curvature quantity are
-\be
+We fix a smooth Lorentzian seed metric $\mathring{g}_2$. In the form of Eq.~\eqref{eq:product-longitudinal}, the unit-lapse shift seed and its curvature quantity are
+\begin{subequations}\label{eq:group-conformal-shift-seed}
+\begin{gather}
 \mathring{g}_2=-\dd t^2+(\dd x-\mathring{\beta}(t,x)\dd t)^2.
-\label{eq:conformal-shift-seed}
-\ee
-This is the two-dimensional longitudinal metric with unit lapse and shift $\mathring{\beta}(t,x)$, in the same form as Eq.~\eqref{eq:product-longitudinal}.
-\be
+\label{eq:conformal-shift-seed} \\
 \mathring{Q}=\partial_x(\partial_t\mathring{\beta}+\mathring{\beta}\partial_x\mathring{\beta}).
 \label{eq:conformal-seed-acceleration}
-\ee
-The seed curvature quantity is the longitudinal derivative of its coordinate acceleration.
+\end{gather}
+\end{subequations}
 The invariant definition for an arbitrary seed is
 \be
 \mathring{Q}=\frac12R[\mathring{g}_2],
 \label{eq:conformal-seed-curvature}
 \ee
 with Eq.~\eqref{eq:conformal-seed-acceleration} its specialisation to the unit-lapse shift seed. We consider the product family
-\be
+\begin{subequations}\label{eq:group-conformal-family}
+\begin{gather}
 g(\lambda)=\chi(\lambda,t,x)\mathring{g}_2+\dd y^2+\dd z^2,\qquad \chi>0.
-\label{eq:conformal-family}
-\ee
-The product metric is rescaled only in the longitudinal directions; positivity preserves its signature.
-\be
+\label{eq:conformal-family} \\
 \chi(0,t,x)=1.
 \label{eq:conformal-family-normalisation}
-\ee
-The initial multiplier is unity so the initial metric is the seed.
+\end{gather}
+\end{subequations}
 The transverse metric is a direct flat factor, and all nontrivial curvature lies in the conformally rescaled two-dimensional metric. We write $\chi=\exp(2u)$ and let $\mathring{\Box}$ be the wave operator of $\mathring{g}_2$. The conformal transformation of the Ricci tensor in two dimensions is \cite{Wald1984,Hamilton1988}
 \be
 \Ric[\exp(2u)\mathring{g}_2]
@@ -1145,7 +934,6 @@ The gradient-squared terms that occur in higher-dimensional conformal formulas c
 \partial_{\lambda}\chi=\mathring{\Box}\log\chi-2\mathring{Q}.
 \label{eq:conformal-flow}
 \ee
-The flow equation is now scalar, with the fixed seed wave operator acting on the logarithm of the multiplier.
 The equivalent equation for $u$ is
 \be
 \partial_{\lambda}u=\exp(-2u)(\mathring{\Box}u-\mathring{Q}).
@@ -1165,70 +953,54 @@ g(\lambda)=g_{2}(\lambda)+\dd y^{2}+\dd z^{2},\qquad 0\le\lambda<\lambda_{\max},
 \label{eq:conformal-product-family}
 \ee
 solves the unnormalised flow~\eqref{eq:ricci-flow} if and only if
-\be
+\begin{subequations}\label{eq:group-chiexp}
+\begin{gather}
 g_{2}(\lambda)=\chi(\lambda,t,x)\,\mathring{g}_2.
-\label{eq:chiexp}
-\ee
-The relation states that the evolving metric remains in the seed conformal class.
-\be
+\label{eq:chiexp} \\
 \chi=\exp\!\Big(-\!\int_{0}^{\lambda}R[g_{2}(\lambda')]\,\dd \lambda'\Big).
 \label{eq:chiexp-multiplier}
-\ee
-Integrating the common scalar rate of all longitudinal components gives the positive multiplier.
+\end{gather}
+\end{subequations}
 The multiplier $\chi$ satisfies Eq.~\eqref{eq:conformal-flow}. Thus the conformal family of Eq.~\eqref{eq:conformal-family} contains every flow from planar initial data that preserves the product with the flat transverse plane.
 \end{proposition}
 
 \begin{proof}
 The Ricci tensor of the product and the longitudinal flow satisfy
-\be
+\begin{subequations}\label{eq:group-conformal-product-ricci}
+\begin{gather}
 \Ric[g]=\Ric[g_{2}]\oplus 0.
-\label{eq:conformal-product-ricci}
-\ee
-The Ricci tensor splits into the longitudinal tensor and a vanishing flat block.
-\be
+\label{eq:conformal-product-ricci} \\
 \partial_{\lambda}g_{2}=-2\,\Ric[g_{2}]=-R[g_{2}]\,g_{2}.
 \label{eq:conformal-product-flow}
-\ee
-The two-dimensional Ricci identity reduces the metric evolution to scalar multiplication.
+\end{gather}
+\end{subequations}
 The transverse factor is therefore stationary. At each point this is a linear ordinary differential equation in $\lambda$ for the components of $g_{2}$ with the common coefficient $-R$. Its solution is given by Eqs.~\eqref{eq:chiexp} and~\eqref{eq:chiexp-multiplier}. Conversely, inserting $g_{2}=\chi \mathring{g}_2$ into the flow and using Eq.~\eqref{eq:conformal-Ricci} gives Eq.~\eqref{eq:conformal-flow}.
 \end{proof}
 
 The proposition characterises product-preserving flows. Existence and uniqueness for general Lorentzian initial data lie outside this characterisation. The conformal class of $\mathring{g}_2$, its light cones and its null coordinates remain fixed while the conformal factor varies. The shift $\beta$ is unchanged in the decomposition~\eqref{eq:adm-metric}, while the unit-lapse, Euclidean-longitudinal seed defined above gives
 \begin{subequations}\label{eq:conformal-lapse-spatial}
-\be
+\begin{gather}
 \alpha=\sqrt\chi.
-\label{eq:conformal-lapse-spatial-lapse}
-\ee
-The time coefficient in the lapse decomposition scales the lapse by the square root of the conformal multiplier.
-\be
+\label{eq:conformal-lapse-spatial-lapse} \\
 h_{xx}=\chi.
 \label{eq:conformal-lapse-spatial-spatial}
-\ee
-The spatial coefficient is multiplied directly by the same conformal factor.
+\end{gather}
 \end{subequations}
  The affine example below illustrates these component formulas. Section~\ref{sec:stationary-walls} applies the proposition to a localised wall.
 
 The wave operator retains the Lorentzian character of the seed. The inverse unit-lapse shift metric has components and determinant
-\be
+\begin{subequations}\label{eq:group-conformal-inverse-seed}
+\begin{gather}
 \mathring{g}_2^{tt}=-1.
-\label{eq:conformal-inverse-seed}
-\ee
-Inverting the longitudinal metric gives the inverse temporal coefficient.
-\be
+\label{eq:conformal-inverse-seed} \\
 \mathring{g}_2^{tx}=-\mathring{\beta}.
-\label{eq:conformal-inverse-seed-tx}
-\ee
-The mixed inverse coefficient retains the sign-reversed shift.
-\be
+\label{eq:conformal-inverse-seed-tx} \\
 \mathring{g}_2^{xx}=1-\mathring{\beta}^2.
-\label{eq:conformal-inverse-seed-xx}
-\ee
-The longitudinal inverse coefficient contains the shift square.
-\be
+\label{eq:conformal-inverse-seed-xx} \\
 \det(\mathring{g}_2)=-1.
 \label{eq:conformal-inverse-seed-determinant}
-\ee
-The determinant is constant, which removes the determinant derivative from the scalar wave operator.
+\end{gather}
+\end{subequations}
 Its action on a scalar $\psi$ is therefore
 \be
 \mathring{\Box}\psi
@@ -1240,39 +1012,31 @@ The inverse seed coefficients and constant determinant give this expression by a
 The principal two-dimensional quadratic form has Lorentzian signature for every real $\mathring{\beta}$. Equation~\eqref{eq:conformal-flow} is therefore not a forward parabolic diffusion equation in all spacetime coordinates. The formula supplies no standard maximum principle or shock-smoothing conclusion.
 
 An affine seed gives an explicit nonstationary solution when the constant $\gamma\ne0$ has dimensions of inverse length and the conformal multiplier depends on $\lambda$ alone. The seed, its constant curvature quantity and the vanishing wave-operator term are
-\be
+\begin{subequations}\label{eq:group-affine-seed-identities}
+\begin{gather}
 \mathring{\beta}=\gamma x.
-\label{eq:affine-seed-identities}
-\ee
-The affine profile fixes the longitudinal gradient to a constant.
-\be
+\label{eq:affine-seed-identities} \\
 \mathring{Q}=\gamma^2.
-\label{eq:affine-seed-identities-curvature}
-\ee
-Substituting it in the curvature definition gives the constant seed curvature.
-\be
+\label{eq:affine-seed-identities-curvature} \\
 \mathring{\Box}\log\chi=0.
 \label{eq:affine-seed-identities-wave}
-\ee
-The multiplier depends only on the flow parameter, so its seed wave operator vanishes.
+\end{gather}
+\end{subequations}
 Equation~\eqref{eq:conformal-flow} integrates to
-\be
+\begin{subequations}\label{eq:group-exact-shrinking}
+\begin{gather}
 \chi(\lambda)=1-2\gamma^2\lambda.
-\label{eq:exact-shrinking}
-\ee
-The conformal equation has a constant right-hand side in this example.
-\be
+\label{eq:exact-shrinking} \\
 g(\lambda)=(1-2\gamma^2\lambda)\left[-\dd t^2+(\dd x-\gamma x\dd t)^2\right]
 +\dd y^2+\dd z^2.
 \label{eq:exact-shrinking-metric}
-\ee
-Inserting the multiplier into the product family gives the full metric.
+\end{gather}
+\end{subequations}
 The forward solution is a smooth Lorentzian metric on the interval
 \be
 0\le\lambda<(2\gamma^2)^{-1}.
 \label{eq:affine-forward-interval}
 \ee
-The range is exactly the positive-multiplier portion of the forward affine solution.
 Its scalar curvature is
 \be
 R(\lambda)=\frac{2\gamma^2}{1-2\gamma^2\lambda}.
@@ -1281,22 +1045,20 @@ R(\lambda)=\frac{2\gamma^2}{1-2\gamma^2\lambda}.
 At this finite endpoint the longitudinal metric degenerates and its curvature diverges, so the flow changes the geometry, whereas the Burgers solutions are Ricci-flat fixed points. The example has a spatially nonlocalised affine shift and does not model a localised warp bubble.
 
 The affine flow leaves the shift unchanged, with the lapse and longitudinal metric coefficient given by Eq.~\eqref{eq:conformal-lapse-spatial} and the remaining components by
-\be
+\begin{subequations}\label{eq:group-affine-remaining-components}
+\begin{gather}
 h_{yy}=h_{zz}=1.
-\label{eq:affine-remaining-components}
-\ee
-The two flat transverse directions are unchanged.
-\be
+\label{eq:affine-remaining-components} \\
 \beta^x=\gamma x.
 \label{eq:affine-remaining-components-shift}
-\ee
-The original affine shift remains as the longitudinal shift.
+\end{gather}
+\end{subequations}
 An evolution equation for the shift alone therefore cannot diagnose a general geometric flow. The zero-curvature case $\mathring{Q}=0$ instead admits the constant multiplier $\chi=1$ and gives the original stationary flat metric. Curvature growth of the deformed metric is distinct from failure of a synchronous chart in an otherwise flat spacetime.
 
 \section{Stationary walls and logarithmic diffusion}
 \label{sec:stationary-walls}
 
-\noindent\textbf{Notation.} $\mathring{g}_2$ is the fixed longitudinal seed and $g_2(\lambda)$ its evolving counterpart; $\chi$ is the multiplier, $\mathring{Q}$ half the seed curvature, $B$ the stationary shift profile and $\beta_c=B-v_s$ the comoving seed shift. The Killing field is $\mathcal T$, the negative norms are $\mathcal N_0$ initially, $\mathcal N$ during the flow, $\mathcal N_\infty$ at infinity and $\mathcal N_{\min}$ the positive lower bound where applicable. $X_c,X_*,\tau_*$ are the comoving coordinate, tortoise coordinate and Killing time; $\tau_{\rm obs}$ is observer proper time and $\tau_E$ the Euclidean time. $\delta$ is the excess over the far-field norm, $\mathcal M$ its conserved integral in the subluminal case and $\mathcal G$ the fundamental solution. $C,c,C_1,C_2$ denote estimate constants (here $c$ is not the speed of light), $K$ the cutoff radius (not extrinsic curvature), $\psi_K$ the cutoff, $\ell$ the rescaling length, $\hat X,\hat\lambda$ the rescaled coordinates and $w$ the rescaled logarithmic deviation. $X_\pm,\kappa_\pm,L_h$ are the horizons, gravities and separation; $\varrho$ is the static radial coordinate, $A_\pm$ asymptotic coefficients, $\lambda_\star$ the extinction parameter, $\Lambda_{\rm reg}$ the regular-flow upper endpoint and $\chi_{\rm E}$ the Euler characteristic.
+\noindent\textbf{Notation.} $B$ denotes the stationary shift profile and $\beta_c=B-v_s$ its comoving shift. $\mathcal N_0,\mathcal N,\mathcal N_\infty,\mathcal N_{\min}$ denote the initial, evolving, far-field and lower-bound values of the negative squared Killing norm. $X_*,\tau_*$ are the tortoise coordinate and Killing time. $\delta,\mathcal M$ denote the subluminal excess and its conserved integral. The horizon locations, surface gravities and separation are $X_\pm,\kappa_\pm,L_h$; $\lambda_\star$ is the interior extinction parameter and $\Lambda_{\rm reg}$ the upper endpoint of regular flow.
 
 A rigid planar wall reduces the conformal flow of Section~\ref{sec:conformal} to one-dimensional logarithmic diffusion, with the comoving Killing field supplying both the unknown and the sign of the diffusion coefficient. Where the field is timelike, the reduced problem belongs to the theory of Ricci flow on surfaces and fast diffusion on the line \cite{Hamilton1988,Wu1993,EstebanRodriguezVazquez1988,RodriguezVazquez1990}. A subluminal wall disperses under this flow, while the two Killing horizons of a superluminal wall fix the rate at which the interior loses its integrated Killing norm.
 
@@ -1304,33 +1066,26 @@ A rigid planar wall reduces the conformal flow of Section~\ref{sec:conformal} to
 
 Comoving coordinates separate the wall geometry from its translation and make the metric stationary. Away from the zeros of the Killing norm, the negative squared norm of the stationary field becomes the conformal factor of the longitudinal metric.
 
-We take a smooth profile $B$ on $\mathbb R$ tending to zero at both ends and translating at constant speed $v_s$, with $B=v_s f_{\rm ev}$ in Eq.~\eqref{eq:rigid-even-profile}. The comoving coordinate gives
-\be
+We take a smooth profile $B$ on $\mathbb R$ tending to zero at both ends and translating at constant speed $v_s$, with $B=v_s f_{\rm ev}$ in Eqs.~\eqref{eq:rigid-even-profile} and~\eqref{eq:rigid-even-profile-rigid}. The comoving coordinate gives
+\begin{subequations}\label{eq:group-betac}
+\begin{gather}
 \beta(t,x)=B(X_c).
-\label{eq:betac}
-\ee
-In the comoving coordinate the profile is stationary.
-\be
+\label{eq:betac} \\
 \beta_c(X_c):=B(X_c)-v_s.
-\label{eq:betac-shift}
-\ee
-The relative shift subtracts the translation speed.
-\be
+\label{eq:betac-shift} \\
 \dd x-\beta\,\dd t=\dd X_c-\beta_c\,\dd t.
 \label{eq:betac-one-form}
-\ee
-The coordinate differential verifies that the shifted one-form is unchanged by the transformation.
+\end{gather}
+\end{subequations}
 The comoving shift $\beta_c$ tends to $-v_s$ at infinity and vanishes wherever the profile equals the bubble speed. With $\mathcal T=\partial_t$ at fixed $X_c$ as in Eq.~\eqref{eq:comoving-killing-norm}, the longitudinal metric and initial Killing norm are
-\be
+\begin{subequations}\label{eq:group-g2comoving}
+\begin{gather}
 \mathring{g}_2=-\,\mathcal{N}_{0}\,\dd t^{2}-2\beta_{c}\,\dd t\,\dd X_{c}+\dd X_{c}^{2}.
-\label{eq:g2comoving}
-\ee
-Expanding the shifted line element gives the stationary seed metric.
-\be
+\label{eq:g2comoving} \\
 \mathcal{N}_{0}(X_{c}):=1-\beta_{c}^{2}=-\,g(\mathcal{T},\mathcal{T}).
 \label{eq:g2comoving-norm}
-\ee
-The negative norm of the Killing field is its negative time-time coefficient.
+\end{gather}
+\end{subequations}
 The Killing norm measures the rate of a comoving clock, since a timelike orbit at fixed $X_c$ has proper-time increment
 \be
 \dd\tau_{\rm obs}=\sqrt{\mathcal N_0}\,\dd t,\qquad \mathcal N_0>0 .
@@ -1342,35 +1097,27 @@ The metric admits a static chart on each interval where $\mathcal N_0\ne0$. Comp
 \be
 \mathring{g}_2=-\,\mathcal{N}_{0}\Big(\dd t+\frac{\beta_{c}}{\mathcal{N}_{0}}\,\dd X_{c}\Big)^{2}+\frac{\dd X_{c}^{2}}{\mathcal{N}_{0}}. \label{eq:square}
 \ee
-The completed square separates the Killing-time direction from the spatial direction wherever the norm is nonzero.
-The coefficients depend only on $X_c$, so the two differentials below are closed. Integrating from a fixed base point on each interval defines the Killing time $\tau_*$ and the tortoise coordinate $X_*$ by
-\be
+The coefficients depend only on $X_c$, so the two differentials below are closed. Integrating from a fixed base point on each interval defines the Killing time $\tau_*$ and the tortoise coordinate $X_*$, with the first differential absorbing the mixed term \cite{Wald1984,Poisson2004}:
+\begin{subequations}\label{eq:group-tortoise}
+\begin{gather}
 \dd \tau_{*}=\dd t+\frac{\beta_{c}}{\mathcal{N}_{0}}\,\dd X_{c}.
-\label{eq:tortoise}
-\ee
-The first differential absorbs the mixed term in the completed square \cite{Wald1984,Poisson2004}.
-\be
+\label{eq:tortoise} \\
 \dd X_{*}=\frac{\dd X_{c}}{\mathcal{N}_{0}}.
-\label{eq:tortoise-space}
-\ee
-The second differential rescales the longitudinal coordinate so the two diagonal coefficients have equal magnitude.
-\be
+\label{eq:tortoise-space} \\
 \mathring{g}_2=\mathcal{N}_{0}\big(-\dd \tau_{*}^{2}+\dd X_{*}^{2}\big).
 \label{eq:tortoise-metric}
-\ee
-Substitution gives the conformally flat longitudinal seed.
+\end{gather}
+\end{subequations}
 In this chart $\mathcal T=\partial_{\tau_*}$. The conformal formula~\eqref{eq:conformal-Ricci} applied to the flat metric in parentheses gives, on the timelike sector,
-\be
+\begin{subequations}\label{eq:group-Rslab}
+\begin{gather}
 R[\mathring{g}_2]=-\,\frac{1}{\mathcal{N}_{0}}\,\partial_{X_{*}}^{2}\log\mathcal{N}_{0}=2\mathring{Q}.
-\label{eq:Rslab}
-\ee
-The two-dimensional conformal curvature formula gives the scalar curvature in the static chart.
-\be
+\label{eq:Rslab} \\
 \mathring{Q}=\partial_{X_{c}}\big(\beta_{c}\,\partial_{X_{c}}\beta_{c}\big).
 \label{eq:Rslab-Q}
-\ee
-The initial curvature quantity agrees with the rigid-profile derivative.
-This recovers the rigid-profile calculation in Eq.~\eqref{eq:rigid-planar} for any smooth $B$. The seed determinant in $(t,X_c)$ is $-1$, so the integrated Gaussian curvature per unit Killing time reduces to the Gauss--Bonnet boundary term
+\end{gather}
+\end{subequations}
+The seed determinant in $(t,X_c)$ is $-1$, so the integrated Gaussian curvature per unit Killing time reduces to the Gauss--Bonnet boundary term
 \be
 \frac12\int_{\mathbb R}R[\mathring{g}_2]\,\dd X_c
 =\big[\beta_c\partial_{X_c}\beta_c\big]_{-\infty}^{+\infty}.
@@ -1388,75 +1135,65 @@ The right side vanishes for a localised wall with decaying profile derivative. T
 \subsection{Reduction to logarithmic diffusion}
 
 The static chart has isolated the two directions with opposite signs in the wave operator. Stationarity removes the physical-time derivative, leaving only a spatial second derivative whose coefficient has the sign of the Killing norm. Thus the reduced problem is forward parabolic only on the timelike side. We restrict the product family of Proposition~\ref{prop:conformal} to multipliers $\chi(\lambda,X_c)$ invariant under $\mathcal T$. This symmetry fixes the static coordinates throughout the flow. The evolving Killing norm and the longitudinal metric are then
-\be
+\begin{subequations}\label{eq:group-Ndef}
+\begin{gather}
 \mathcal{N}(\lambda,X_{*}):=-\,g(\lambda)(\mathcal{T},\mathcal{T})=\chi\,\mathcal{N}_{0}.
-\label{eq:Ndef}
-\ee
-The conformal multiplier scales the Killing norm because the Killing field is fixed.
-\be
+\label{eq:Ndef} \\
 g_{2}(\lambda)=\mathcal{N}\big(-\dd \tau_{*}^{2}+\dd X_{*}^{2}\big).
 \label{eq:Ndef-metric}
-\ee
-Substituting this evolving norm into the static seed expresses the longitudinal metric in the same chart.
+\end{gather}
+\end{subequations}
 
 \begin{theorem}[Stationary planar walls]\label{thm:logdiff}
 On any interval of $X_{c}$ on which $\mathcal{N}_{0}\neq0$, a $\mathcal{T}$-invariant family $g(\lambda)=\chi(\lambda,X_{c})\,\mathring{g}_2+\dd y^{2}+\dd z^{2}$ solves the unnormalised flow~\eqref{eq:ricci-flow} if and only if
-\be
+\begin{subequations}\label{eq:group-logdiff}
+\begin{gather}
 \partial_{\lambda}\mathcal{N}=\partial_{X_{*}}^{2}\log|\mathcal{N}|.
-\label{eq:logdiff}
-\ee
-The logarithmic diffusion equation follows from the conformal Ricci identity.
-\be
+\label{eq:logdiff} \\
 \mathcal{N}(0,X_{*})=\mathcal{N}_{0}.
 \label{eq:logdiff-initial}
-\ee
-The initial value fixes the solution to the prescribed wall.
+\end{gather}
+\end{subequations}
 Equivalently, in the comoving coordinate the equation extends across zeros of $\mathcal N_0$ as
 \be
 \partial_{\lambda}\chi=\partial_{X_{c}}\!\Big[\mathcal{N}_{0}\,\partial_{X_{c}}\log\chi+\partial_{X_{c}}\mathcal{N}_{0}\Big]. \label{eq:chiXc}
 \ee
-The chain rule converts the tortoise equation to a divergence in the comoving coordinate, which is regular at simple zeros of the initial norm.
 Along the flow the scalar curvature and the Killing norm satisfy
-\be
+\begin{subequations}\label{eq:group-norm-curvature}
+\begin{gather}
 R=-\mathcal N^{-1}\partial_{X_*}^2\log|\mathcal N|.
-\label{eq:norm-curvature}
-\ee
-The curvature is obtained by differentiating the logarithmic norm in the flat static coordinates.
-\be
+\label{eq:norm-curvature} \\
 \partial_\lambda\mathcal N=-R\,\mathcal N.
 \label{eq:norm-curvature-rate}
-\ee
-The longitudinal Ricci flow gives the norm rate by multiplication by negative scalar curvature.
+\end{gather}
+\end{subequations}
 \end{theorem}
 
 \begin{proof}
 Equation~\eqref{eq:Ndef-metric} expresses the metric as a multiple of a flat metric. For positive $\mathcal N$ the conformal formula~\eqref{eq:conformal-Ricci} gives the curvature identity in Eq.~\eqref{eq:norm-curvature} directly. For negative $\mathcal N$ we factor out $|\mathcal N|$ and reverse the sign of the flat metric. Its wave operator changes sign, which yields the same identity. The longitudinal flow multiplies the metric by $-R$ at each instant. This gives Eq.~\eqref{eq:norm-curvature-rate} and hence Eq.~\eqref{eq:logdiff}, with each step reversible.
 
 The comoving form follows from the coordinate and product rules
-\be
+\begin{subequations}\label{eq:group-stationary-chain}
+\begin{gather}
 \partial_{X_*}=\mathcal N_0\,\partial_{X_c}.
-\label{eq:stationary-chain}
-\ee
-The tortoise differential gives the derivative conversion.
-\be
+\label{eq:stationary-chain} \\
 \partial_{X_*}\log|\mathcal N|
 =\mathcal N_0\,\partial_{X_c}\log\chi+\partial_{X_c}\mathcal N_0.
 \label{eq:stationary-chain-log}
-\ee
-The product rule applied to the norm then gives its logarithmic derivative in the original coordinate.
+\end{gather}
+\end{subequations}
 Substituting these identities in Eq.~\eqref{eq:logdiff} and cancelling $\mathcal N_0$ gives Eq.~\eqref{eq:chiXc}. Its right side is regular at the zeros of $\mathcal N_0$ and agrees there with the stationary form of Eq.~\eqref{eq:conformal-flow}.
 \end{proof}
 
 The positive sector reproduces the Ricci flow of a Riemannian surface in conformal gauge \cite{Hamilton1988,Wu1993,DaskalopoulosDelPino1995}. In coordinates $(\tau_E,X_*)$ the metric and flow take the form
-\be
+\begin{subequations}\label{eq:group-riemannian-log}
+\begin{gather}
 g_E=\mathcal N(\dd\tau_E^2+\dd X_*^2).
-\label{eq:riemannian-log}
-\ee
-The positive norm defines a Riemannian conformal metric in the analytically continued coordinates.
-\be
+\label{eq:riemannian-log} \\
 \partial_\lambda\mathcal N=(\partial_{\tau_E}^2+\partial_{X_*}^2)\log\mathcal N,\qquad\mathcal N>0.
 \label{eq:riemannian-log-flow}
-\ee
+\end{gather}
+\end{subequations}
 The Riemannian Ricci identity gives its logarithmic diffusion equation \cite{Hamilton1988,Wu1993}.
 For $\mathcal N>0$, substituting $\tau_*=-i\tau_E$ into Eq.~\eqref{eq:Ndef-metric} gives this metric with $\mathcal N$ independent of $\tau_E$, reducing Eq.~\eqref{eq:riemannian-log-flow} to Eq.~\eqref{eq:logdiff}. Passing first to Killing time removes the cross term responsible for the complex metric in Section~\ref{sec:flow}.
 
@@ -1472,16 +1209,14 @@ The timelike interior and the spacelike exterior therefore pose different evolut
 The subluminal flow disperses a finite excess of the Killing norm while preserving its integral. A positive lower bound on the norm makes the equation uniformly parabolic and allows us to estimate both the deviation from the flat metric and its curvature.
 
 We take $0\le v_s<1$ and $0\le B\le v_s$, using the reflection $x\to-x$ for negative speeds. The lower bound is
-\be
+\begin{subequations}\label{eq:group-norm-minimum}
+\begin{gather}
 \mathcal N_{\min}:=1-\sup_{X_c}\beta_c^2>0.
-\label{eq:norm-minimum}
-\ee
-The strict lower bound follows from the subluminal shift restriction.
-\be
+\label{eq:norm-minimum} \\
 \mathcal N_{\min}\le\mathcal N_0\le1.
 \label{eq:norm-minimum-bounds}
-\ee
-The initial norm lies between that bound and unity.
+\end{gather}
+\end{subequations}
 The tortoise coordinate in Eq.~\eqref{eq:tortoise-space} covers the whole line. For integrable $B$ the difference between $X_*$ and $X_c/(1-v_s^2)$ stays bounded at both ends.
 
 \begin{proposition}[Subluminal walls]\label{prop:sub}
@@ -1491,28 +1226,24 @@ Let $0\le v_s<1$ (the case $v_s<0$ follows by the reflection $x\to-x$), $0\le B\
 \mathcal N_\infty\le\mathcal N(\lambda,X_*)\le1.
 \label{eq:subluminal-range}
 \ee
-The constant solutions act as lower and upper barriers for the initial-value problem.
 \emph{(b)} Define the excess Killing norm by
 \be
 \mathcal{M}:=\int_{\mathbb{R}}\big(\mathcal{N}-\mathcal{N}_{\infty}\big)\,\dd X_{*}. \label{eq:mass}
 \ee
-This integral is independent of $\lambda$. Evaluating it on the initial slice and using the tortoise differential gives
+This integral is independent of $\lambda$ and is given by
 \be
 \mathcal M=\int_{\mathbb{R}}\frac{v_{s}^{2}-\beta_{c}^{2}}{1-\beta_{c}^{2}}\,\dd X_{c}.
 \label{eq:mass-initial-integral}
 \ee
-The expression is entirely in terms of the prescribed initial wall.
 \emph{(c)} The only bounded $\lambda$-independent solution with far-field value $\mathcal{N}_{\infty}$ is $\mathcal{N}\equiv\mathcal{N}_{\infty}$. It corresponds to
-\be
+\begin{subequations}\label{eq:group-flat-endpoint}
+\begin{gather}
 \chi_\infty=\frac{1-v_s^2}{1-\beta_c^2}.
-\label{eq:flat-endpoint}
-\ee
-Dividing the far-field norm by the initial norm gives the endpoint multiplier.
-\be
+\label{eq:flat-endpoint} \\
 g_2=\mathcal N_\infty(-\dd\tau_*^2+\dd X_*^2).
 \label{eq:flat-endpoint-metric}
-\ee
-The static-chart metric then has constant coefficients and is flat.
+\end{gather}
+\end{subequations}
 \emph{(d)} Linearised about this endpoint, $\delta=\mathcal N-\mathcal N_\infty$ obeys the heat equation
 \be
 \partial_\lambda\delta=\mathcal N_\infty^{-1}\partial_{X_*}^2\delta,
@@ -1522,91 +1253,79 @@ and the curvature at the centre of a symmetric wall decays as
 \be
 R(\lambda,0)\simeq\frac{\mathcal{M}}{4\sqrt{\pi\,\mathcal{N}_{\infty}}}\;\lambda^{-3/2}, \qquad \lambda\to\infty. \label{eq:decay}
 \ee
-This leading linearised coefficient follows from the second derivative at the centre of the heat kernel, not from an assumed nonlinear expansion.
 \emph{(e)} The nonlinear flow converges uniformly to the flat endpoint. There are constants $C_{1}$ and $C_{2}$, depending only on $\mathcal{N}_{\infty}$, such that for every $\lambda>0$
 \begin{subequations}\label{eq:convergence}
-\be
+\begin{gather}
 0\le\mathcal{N}(\lambda,X_{*})-\mathcal{N}_{\infty}\le C_{1}\,\mathcal{M}\,\lambda^{-1/2}.
-\label{eq:convergence-deviation}
-\ee
-The first bound controls the nonlinear deviation uniformly in space.
-\be
+\label{eq:convergence-deviation} \\
 \sup_{X_{*}}|R(\lambda,X_{*})|\le C_{2}\big(\mathcal{M}\,\lambda^{-3/2}+\mathcal{M}^{2}\lambda^{-2}\big).
 \label{eq:convergence-curvature}
-\ee
-The second controls the scalar curvature, including the quadratic gradient contribution.
+\end{gather}
 \end{subequations}
 \end{proposition}
 
 \begin{proof}
 (a) The comparison principle gives Eq.~\eqref{eq:subluminal-range} because the two constants bound the initial data and are themselves solutions. The divergence form of the equation and the resulting bounds on its diffusivity are
-\be
+\begin{subequations}\label{eq:group-norm-diffusivity}
+\begin{gather}
 \partial_\lambda\mathcal N=\partial_{X_*}(\mathcal N^{-1}\partial_{X_*}\mathcal N).
-\label{eq:norm-diffusivity}
-\ee
-Writing the logarithmic derivative in divergence form identifies the variable coefficient.
-\be
+\label{eq:norm-diffusivity} \\
 1\le\mathcal N^{-1}\le\mathcal N_\infty^{-1}.
 \label{eq:norm-diffusivity-bounds}
-\ee
-The comparison bounds make this coefficient uniformly positive and bounded.
+\end{gather}
+\end{subequations}
 Classical uniformly parabolic theory gives global existence, smoothness for $\lambda>0$ and uniqueness in the bounded positive class \cite{LadyzhenskayaSolonnikovUraltseva1968}. The class matters here. Rodr\'iguez and V\'azquez constructed infinitely many solutions on the line even for constant initial data, distinguished by their behaviour at infinity \cite{RodriguezVazquez1995}.
 
 (b) Conservation follows by integrating Eq.~\eqref{eq:logdiff} on the line. The boundary flux vanishes by the estimates in part (e), where we also justify the integration directly by a cutoff. Changing variables in the initial integral using Eq.~\eqref{eq:tortoise-space} gives the equivalent integral in Eq.~\eqref{eq:mass-initial-integral}.
 
 (c) A stationary solution in $\lambda$ has affine logarithm by Eq.~\eqref{eq:logdiff}. Boundedness and the far-field value force the constant solution. Equation~\eqref{eq:norm-curvature} then gives zero curvature.
 
-(d) The first variation of the logarithm gives Eq.~\eqref{eq:norm-heat}. The heat kernel with total mass $\mathcal M$ gives the leading profile, and linearising Eq.~\eqref{eq:norm-curvature} gives its curvature,
-\be
+(d) The first variation of the logarithm gives Eq.~\eqref{eq:norm-heat}. The heat kernel with total mass $\mathcal M$ gives the leading profile from the heat kernel \cite{Evans2010}; linearising Eq.~\eqref{eq:norm-curvature} gives its curvature:
+\begin{subequations}\label{eq:group-linear-profile}
+\begin{gather}
 \delta\simeq\mathcal M\left(\frac{\mathcal N_\infty}{4\pi\lambda}\right)^{1/2}
 \exp\!\left(-\frac{\mathcal N_\infty X_*^2}{4\lambda}\right).
-\label{eq:linear-profile}
-\ee
-The heat kernel of the linearised equation determines the leading Gaussian profile \cite{Evans2010}.
-\be
+\label{eq:linear-profile} \\
 R\simeq-\mathcal N_\infty^{-2}\partial_{X_*}^2\delta.
 \label{eq:linear-profile-curvature}
-\ee
-Linearising the curvature formula relates curvature to the second spatial derivative of that profile.
+\end{gather}
+\end{subequations}
 Evaluating the second derivative at the centre yields Eq.~\eqref{eq:decay}.
 
 (e) The strategy is to bound the amplitude using a Gaussian estimate for a uniformly parabolic equation, then rescale to a fixed cylinder to apply interior derivative estimates. Those estimates control the curvature after returning to the original coordinates. The nonlinear deviation satisfies the divergence-form equation
 \be
 \partial_\lambda\delta=\partial_{X_*}\!\big(\mathcal N^{-1}\partial_{X_*}\delta\big), \label{eq:linearised-form}
 \ee
-with the coefficient $\mathcal N^{-1}$ in the interval given by Eq.~\eqref{eq:norm-diffusivity-bounds}. We regard this coefficient as prescribed. Aronson's estimate for the fundamental solution $\mathcal G$ of the resulting linear equation, building on Nash's regularity theory \cite{Nash1958,Aronson1967,Aronson1968}, gives
+with the coefficient $\mathcal N^{-1}$ in the interval given by Eq.~\eqref{eq:norm-diffusivity-bounds}. We regard this coefficient as prescribed. Let $\mathcal G$ be the fundamental solution of this linear equation and let $C,c>0$ denote estimate constants depending only on $\mathcal N_\infty$ (here $c$ is not the speed of light). Aronson's estimate, building on Nash's regularity theory \cite{Nash1958,Aronson1967,Aronson1968}, gives
 \be
 0\le\mathcal G(\lambda,X_*;\lambda',X_*')
 \le\frac{C}{\sqrt{\lambda-\lambda'}}\exp\!\left[-\frac{c(X_*-X_*')^2}{\lambda-\lambda'}\right],
 \qquad 0\le\lambda'<\lambda.
 \label{eq:kernel-bound}
 \ee
-The upper bound controls the spreading of initially localised deviation by Gaussian decay in the spatial coordinate.
-Bounded measurable coefficients suffice. Here and below $C,c>0$ depend only on $\mathcal N_\infty$. Representing the solution by this kernel gives
+Bounded measurable coefficients suffice. Representing the solution by this kernel gives
 \be
 \delta(\lambda,X_{*})=\int_{\mathbb{R}}\mathcal G(\lambda,X_{*};0,X_{*}')\,\delta(0,X_{*}')\,\dd X_{*}'.
 \label{eq:aronson}
 \ee
-The fundamental solution represents the deviation as a convolution with its initial data. The Gaussian bound then gives
+The Gaussian bound for this integral representation then gives
 \be
 \delta(\lambda,X_{*})\le C\lambda^{-1/2}\int_{\mathbb{R}}\delta(0,X_{*}')\,\dd X_{*}'=C\,\mathcal{M}\,\lambda^{-1/2}.
 \label{eq:aronson-bound}
 \ee
 
 This proves the first inequality in Eq.~\eqref{eq:convergence-deviation} using only the initial value of $\mathcal M$. Integrating Eq.~\eqref{eq:kernel-bound} in space also gives the estimates
-\be
+\begin{subequations}\label{eq:group-log-control}
+\begin{gather}
 \|\delta(\lambda,\cdot)\|_{L^1(\mathbb R)}\le C\mathcal M.
-\label{eq:log-control}
-\ee
-The spatial integral of the Gaussian estimate bounds the total deviation.
-\be
+\label{eq:log-control} \\
 0\le\log(\mathcal N/\mathcal N_\infty)\le\delta/\mathcal N_\infty.
 \label{eq:log-control-log}
-\ee
+\end{gather}
+\end{subequations}
 Concavity of the logarithm bounds its excess by the deviation.
 
-
-A cutoff proves conservation without assuming decay of the derivative at infinity. For $K>0$ choose a smooth function $0\le\psi_K\le1$ with $\psi_K=1$ on $|X_*|\le K$, $\psi_K=0$ on $|X_*|\ge2K$ and $|\psi_K''|\le CK^{-2}$. Testing Eq.~\eqref{eq:logdiff} against $\psi_K$, integrating twice by parts in space and using Eq.~\eqref{eq:log-control} gives
+A cutoff proves conservation without assuming decay of the derivative at infinity. For a cutoff radius $K>0$ choose a smooth function $0\le\psi_K\le1$ with $\psi_K=1$ on $|X_*|\le K$, $\psi_K=0$ on $|X_*|\ge2K$ and $|\psi_K''|\le CK^{-2}$. Testing Eq.~\eqref{eq:logdiff} against $\psi_K$, integrating twice by parts in space and using Eqs.~\eqref{eq:log-control} and~\eqref{eq:log-control-log} gives
 \be
 \left|\int_{\mathbb R}\psi_K[\delta(\lambda)-\delta(0)]\,\dd X_*\right|
 \le\frac{C}{K^2}\int_0^\lambda\|\delta(\lambda',\cdot)\|_{L^1(\mathbb R)}\,\dd\lambda'
@@ -1616,66 +1335,49 @@ A cutoff proves conservation without assuming decay of the derivative at infinit
 The right-hand side tends to zero as the cutoff expands, allowing conservation to be justified without a prescribed flux at infinity.
 Dominated convergence as $K\to\infty$ proves part (b).
 
-Parabolic rescaling transfers the interior derivative estimates to any $\lambda>0$. We set $\ell=\sqrt\lambda$ and define
-\be
+Parabolic rescaling transfers the interior derivative estimates to any $\lambda>0$. We set $\ell=\sqrt\lambda$ as the parabolic length scale and define the rescaled coordinates $\hat\lambda,\hat X$ through
+\begin{subequations}\label{eq:group-parabolic-rescaling}
+\begin{gather}
 \mathcal N_\ell(\hat\lambda,\hat X)=\mathcal N(\ell^2\hat\lambda,\ell\hat X).
-\label{eq:parabolic-rescaling}
-\ee
-The rescaling changes the time and spatial coordinates with the parabolic ratio.
-\be
+\label{eq:parabolic-rescaling} \\
 \delta_\ell=\mathcal N_\ell-\mathcal N_\infty.
-\label{eq:parabolic-rescaling-deviation}
-\ee
-The rescaled deviation subtracts the same far-field constant.
-\be
+\label{eq:parabolic-rescaling-deviation} \\
 \partial_{\hat\lambda}\mathcal N_\ell=\partial_{\hat X}^2\log\mathcal N_\ell.
 \label{eq:parabolic-rescaling-equation}
-\ee
-The rescaled evolution retains the original logarithmic diffusion form.
+\end{gather}
+\end{subequations}
 Both sides of the rescaled equation acquire the factor $\ell^2$. Take nested cylinders inside $1/4\le\hat\lambda\le1$ and $|\hat X-\hat X_0|\le2$. Equation~\eqref{eq:aronson-bound} bounds $\sup\delta_\ell$ on the outer cylinder by $C\mathcal M\lambda^{-1/2}$. The interior H\"older estimate for the divergence-form equation bounds the H\"older norms of $\mathcal N_\ell$ and its reciprocal on a smaller cylinder by constants depending only on $\mathcal N_\infty$.
 
-The logarithm puts the equation in a form suitable for the linear Schauder estimate. We have
-\be
+The rescaled logarithmic deviation $w$ puts the equation in a form suitable for the linear Schauder estimate:
+\begin{subequations}\label{eq:group-rescaled-log}
+\begin{gather}
 w=\log(\mathcal N_\ell/\mathcal N_\infty).
-\label{eq:rescaled-log}
-\ee
-The logarithmic variable is defined relative to the constant far-field norm.
-\be
+\label{eq:rescaled-log} \\
 \partial_{\hat\lambda}w=\mathcal N_\ell^{-1}\partial_{\hat X}^2w.
-\label{eq:rescaled-log-equation}
-\ee
-The chain rule yields a linear equation with the rescaled reciprocal norm as coefficient.
-\be
+\label{eq:rescaled-log-equation} \\
 0\le w\le\delta_\ell/\mathcal N_\infty.
 \label{eq:rescaled-log-bound}
-\ee
-Concavity of the logarithm again controls its size.
+\end{gather}
+\end{subequations}
+The last bound follows from concavity of the logarithm.
 The interior estimate bounds the first two spatial derivatives of $w$ at $(1,\hat X_0)$ by $C\sup\delta_\ell$ on the outer cylinder \cite{LadyzhenskayaSolonnikovUraltseva1968}. Differentiating the exponential gives
 \begin{subequations}\label{eq:rescaled-derivatives}
-\be
+\begin{gather}
 \partial_{\hat X}\mathcal N_\ell=\mathcal N_\ell\partial_{\hat X}w.
-\label{eq:rescaled-derivatives-first}
-\ee
-Differentiating the exponential once gives the first derivative.
-\be
+\label{eq:rescaled-derivatives-first} \\
 \partial_{\hat X}^2\mathcal N_\ell
 =\mathcal N_\ell\big[\partial_{\hat X}^2w+(\partial_{\hat X}w)^2\big].
 \label{eq:rescaled-derivatives-second}
-\ee
-A second differentiation separates the second logarithmic derivative from the squared first derivative.
+\end{gather}
 \end{subequations}
 Since $\sup\delta_\ell\le1-\mathcal N_\infty$, the squared derivative contributes at most another constant times $\sup\delta_\ell$. Returning to the original coordinates costs factors $\ell^{-1}$ and $\ell^{-2}$. The centre $\hat X_0$ was arbitrary, so the uniform estimates are
 \begin{subequations}\label{eq:norm-derivatives}
-\be
+\begin{gather}
 |\partial_{X_*}\mathcal N|\le C\mathcal M\lambda^{-1}.
-\label{eq:norm-derivatives-first}
-\ee
-Undoing the spatial rescaling gives the first uniform derivative bound.
-\be
+\label{eq:norm-derivatives-first} \\
 |\partial_{X_*}^2\mathcal N|\le C\mathcal M\lambda^{-3/2}.
 \label{eq:norm-derivatives-second}
-\ee
-The second derivative acquires an additional inverse length factor.
+\end{gather}
 \end{subequations}
 The curvature formula expands to
 \be
@@ -1683,7 +1385,7 @@ R=-\mathcal N^{-1}\partial_{X_*}^2\log\mathcal N
 =-\mathcal N^{-2}\partial_{X_*}^2\mathcal N+\mathcal N^{-3}(\partial_{X_*}\mathcal N)^2 .
 \label{eq:expanded-curvature}
 \ee
-Equations~\eqref{eq:subluminal-range} and~\eqref{eq:norm-derivatives} now give the second bound in Eq.~\eqref{eq:convergence-curvature}. The Gaussian convolution tends to zero at spatial infinity uniformly on compact intervals of positive $\lambda$. Applying the same interior estimates on translated cylinders gives decay of the spatial derivative there, proving the pointwise flux assertion in part (b).
+Equations~\eqref{eq:subluminal-range} and~\eqref{eq:norm-derivatives} now give the second bound in Eq.~\eqref{eq:convergence-curvature}. The integral against the Gaussian-bounded kernel tends to zero at spatial infinity uniformly on compact intervals of positive $\lambda$. Applying the same interior estimates on translated cylinders gives decay of the spatial derivative there, proving the pointwise flux assertion in part (b).
 \end{proof}
 
 Proposition~\ref{prop:sub}(e) bounds the deviation and curvature for the nonlinear flow, while the linearisation in part (d) supplies the coefficient in Eq.~\eqref{eq:decay}. Figure~\ref{fig:diagnostics}(b) compares this prediction with the computed maximum of $|R|$ for $v_s=1/2$ and $\sigma R_b=8$. The plateau disperses towards $\mathcal N_\infty=3/4$ while preserving an excess $\mathcal M\simeq0.539\,R_b$, as illustrated in Figs.~\ref{fig:maps} and~\ref{fig:diagnostics}(a). The scaled maximum deviation has values $0.206$, $0.249$ and $0.247$ at $\lambda/R_b^2=0.30$, $4.4$ and $67$, respectively, against the prediction from Eq.~\eqref{eq:linear-profile},
@@ -1695,22 +1397,17 @@ Proposition~\ref{prop:sub}(e) bounds the deviation and curvature for the nonline
 The wider-domain calculation in Appendix~\ref{app:verification} tests the central curvature independently.
 
 The endpoint describes flat spacetime in a chart whose shift retains the original profile. Proposition~\ref{prop:conformal} and Eq.~\eqref{eq:flat-endpoint} give the limiting longitudinal metric coefficient and lapse,
-\be
+\begin{subequations}\label{eq:group-endpoint-lapse}
+\begin{gather}
 h_{xx,\infty}=\chi_\infty.
-\label{eq:endpoint-lapse}
-\ee
-The limiting spatial coefficient equals the endpoint conformal multiplier.
-\be
+\label{eq:endpoint-lapse} \\
 \alpha_\infty=\sqrt{\chi_\infty}
 =\sqrt{\frac{1-v_s^2}{1-\beta_c^2}}.
-\label{eq:endpoint-lapse-lapse}
-\ee
-The limiting lapse is its square root by the metric decomposition.
-\be
+\label{eq:endpoint-lapse-lapse} \\
 \left.\alpha_\infty\right|_{B=v_s}=\sqrt{1-v_s^2}.
 \label{eq:endpoint-lapse-centre}
-\ee
-At a point where the profile equals the bubble speed, the relative shift vanishes and the stated interior value follows.
+\end{gather}
+\end{subequations}
 This includes the centre of the smooth profile in Eq.~\eqref{eq:shape}. The lapse tends to one far from the wall. Every comoving clock, however, measures the same proper-time increment at the endpoint,
 \be
 \dd\tau_{\rm obs}=\sqrt{\mathcal N_\infty}\,\dd t=\sqrt{1-v_s^2}\,\dd t.
@@ -1730,22 +1427,16 @@ The Alcubierre profile with $|v_s|>1$ has two Killing horizons \cite{Hiscock1997
 \ee
 Since $|\beta_c|=1$ there, the gravities and signed derivatives are
 \begin{subequations}\label{eq:kappa}
-\be
+\begin{gather}
 \kappa_{\pm}=\big|\partial_{X_{c}}\beta_{c}(X_{\pm})\big|.
-\label{eq:kappa-gravity}
-\ee
-At a simple Killing horizon the usual surface-gravity formula reduces to the magnitude of the shift derivative \cite{Wald1984,Poisson2004}.
-\be
+\label{eq:kappa-gravity} \\
 \partial_{X_{c}}\mathcal{N}_{0}(X_{-})=2\kappa_{-}>0.
-\label{eq:kappa-left}
-\ee
-At the left horizon the norm increases into the timelike region.
-\be
+\label{eq:kappa-left} \\
 \partial_{X_{c}}\mathcal{N}_{0}(X_{+})=-2\kappa_{+}<0.
 \label{eq:kappa-right}
-\ee
-At the right horizon it decreases into the exterior.
+\end{gather}
 \end{subequations}
+At a simple Killing horizon the usual surface-gravity formula reduces to the magnitude of the shift derivative \cite{Wald1984,Poisson2004}.
 The surface gravity also has the interpretation associated with a flowing medium with unit signal speed \cite{BarceloLiberatiVisser2011}. The signs follow because $\mathcal N_0$ increases through $X_-$ and decreases through $X_+$.
 
 A horizon flux is the limiting spatial derivative of the logarithm of the evolving norm at an end of the interior tortoise line. Its boundary difference determines the rate of change of the integrated norm, so regularity in the original coordinate becomes a boundary condition for the diffusion problem.
@@ -1761,13 +1452,11 @@ Let $|v_s|>1$ and let $X_-<X_+$ be simple zeros of $\mathcal N_0$ bounding the i
 =\frac{\dd}{\dd\lambda}\int_{\mathbb R}\mathcal N\,\dd X_*
 =-2(\kappa_-+\kappa_+). \label{eq:horizon-balance}
 \ee
-The two integrals are the same quantity in different coordinates, and their common rate is the difference of the limiting logarithmic fluxes.
 Consequently the regular flow satisfies
 \be
 \Lambda_{\rm reg}\le\lambda_\star=\frac{L_h}{2(\kappa_-+\kappa_+)} .
 \label{eq:regular-lifetime}
 \ee
-Positivity of the common integral requires that a regular interior cannot outlast the zero of its linear balance.
 On $[0,\Lambda_{\rm reg})$ the interior norm $\mathcal N$ agrees with the unique solution of logarithmic diffusion with flux constants $2\kappa_-$ and $2\kappa_+$ in the sense of Rodr\'iguez and V\'azquez \cite{RodriguezVazquez1990,RodriguezVazquez1995}. The integral of that interior solution vanishes at $\lambda_\star$.
 \end{proposition}
 
@@ -1794,18 +1483,16 @@ The seed determinant in $(t,X_c)$ is $-1$, so integrating Eq.~\eqref{eq:horizon-
 The boundary expression also defines the integral in the weak sense for a continuously differentiable multiplier. Its positive value excludes flatness.
 
 (b) Positivity of $\chi$ preserves the zeros of $\mathcal N=\chi\mathcal N_0$. At fixed $\lambda$ we define $\varrho$ by $\dd\varrho=\chi\,\dd X_c$. The static metric and the surface gravity of the same Killing field $\mathcal T$ satisfy
-\be
+\begin{subequations}\label{eq:group-horizon-invariance}
+\begin{gather}
 g_2(\lambda)=-\mathcal N\,\dd\tau_*^2+\frac{\dd\varrho^2}{\mathcal N}.
-\label{eq:horizon-invariance}
-\ee
-The new spatial differential brings the longitudinal metric into static radial form.
-\be
+\label{eq:horizon-invariance} \\
 \frac12\left|\frac{\dd\mathcal N}{\dd\varrho}\right|
 =\frac{|\partial_{X_c}(\chi\mathcal N_0)|}{2\chi}
 \xrightarrow[X_c\to X_\pm]{}\tfrac12|\partial_{X_c}\mathcal N_0(X_\pm)|=\kappa_\pm.
 \label{eq:horizon-invariance-gravity}
-\ee
-The horizon limit of the radial norm derivative gives the unchanged surface gravity.
+\end{gather}
+\end{subequations}
 The term containing $\partial_{X_c}\chi$ vanishes at the zeros of $\mathcal N_0$. This is the conformal invariance of surface gravity under regular Killing-invariant rescalings \cite{JacobsonKang1993}.
 
 The flux at each end of the interior follows from the same cancellation. In tortoise coordinates we have
@@ -1818,41 +1505,33 @@ The flux at each end of the interior follows from the same cancellation. In tort
 \end{cases}\label{eq:horizon-traces}
 \ee
 The initial norm is integrable since $\mathcal N_0\,\dd X_*=\dd X_c$. Equation~\eqref{eq:horizon-traces} gives the two flux conditions for every fixed $\lambda$. The uniqueness and mass law of Rodr\'iguez and V\'azquez \cite{RodriguezVazquez1990,RodriguezVazquez1995} identify the solution and yield Eq.~\eqref{eq:horizon-balance}. The same balance follows by integrating Eq.~\eqref{eq:chiXc} on the interior. The term containing $\partial_{X_c}\log\chi$ vanishes at both ends, leaving the boundary difference
-\be
+\begin{subequations}\label{eq:group-horizon-measure}
+\begin{gather}
 \big[\partial_{X_c}\mathcal N_0\big]_{X_-}^{X_+}=-2(\kappa_-+\kappa_+).
-\label{eq:horizon-measure}
-\ee
-The difference of the signed initial derivatives is the net boundary contribution.
-\be
+\label{eq:horizon-measure} \\
 \mathcal N\,\dd X_*=\chi\,\dd X_c.
 \label{eq:horizon-measure-measure}
-\ee
-The tortoise differential converts the evolving norm integral to the conformal-multiplier integral.
+\end{gather}
+\end{subequations}
 The common integral starts at $L_h$ and stays positive throughout the regular flow. This proves Eq.~\eqref{eq:regular-lifetime}.
 \end{proof}
 
 The simple zeros determine the decay at each end of the tortoise line. Integrating Eq.~\eqref{eq:tortoise-space} near $X_\pm$ and inverting the result gives, for positive constants $A_\pm$,
-\be
+\begin{subequations}\label{eq:group-horizon-asymptotics}
+\begin{gather}
 X_*=\mp\frac{1}{2\kappa_\pm}\log\frac{|X_c-X_\pm|}{L_h}+O(1)\qquad (X_c\to X_\pm).
-\label{eq:horizon-asymptotics}
-\ee
-Integrating the reciprocal of the simple-zero expansion gives logarithmic divergence of the tortoise coordinate.
-\be
+\label{eq:horizon-asymptotics} \\
 \mathcal N_0\sim A_-e^{2\kappa_-X_*}\quad(X_*\to-\infty).
-\label{eq:horizon-asymptotics-left}
-\ee
-Inverting the left asymptotic formula produces exponential decay of the norm there.
-\be
+\label{eq:horizon-asymptotics-left} \\
 \mathcal N_0\sim A_+e^{-2\kappa_+X_*}\quad(X_*\to+\infty).
 \label{eq:horizon-asymptotics-right}
-\ee
-The right simple zero gives the corresponding decay at positive infinity.
+\end{gather}
+\end{subequations}
 The tortoise coordinate thus maps $(X_-,X_+)$ onto $\mathbb R$, where the initial norm has integral
 \be
 \int_{\mathbb R}\mathcal N_0\,\dd X_*=\int_{X_-}^{X_+}\dd X_c=L_h.
 \label{eq:fluxes}
 \ee
-The initial norm times the tortoise differential equals the original spatial differential, so the integral equals the horizon separation.
 Its logarithmic slopes are those of Eq.~\eqref{eq:horizon-traces} at $\lambda=0$. The interior solution in Fig.~\ref{fig:maps} therefore obeys the mass law~\eqref{eq:horizon-balance} and vanishes at $\lambda_\star$ of Eq.~\eqref{eq:regular-lifetime}.
 
 The numerical example with $v_s=2$ and $\sigma R_b=8$ has horizons near $\pm R_b$, surface gravities of approximately $8/R_b$ and an extinction parameter of approximately $R_b^2/16$. Figure~\ref{fig:maps} shows the plateau receding from both horizons, and Fig.~\ref{fig:diagnostics}(c) compares the loss of integrated norm with Eq.~\eqref{eq:horizon-balance}.
@@ -1864,17 +1543,15 @@ The numerical example with $v_s=2$ and $\sigma R_b=8$ has horizons near $\pm R_b
 \label{fig:maps}
 \end{figure}
 
-The loss rate in Eq.~\eqref{eq:horizon-balance} is the integrated scalar curvature per unit Killing time, twice the Gaussian curvature integral in Eq.~\eqref{eq:horizon-curvature}. The horizons fix this Gauss--Bonnet boundary term, and when both surface gravities equal $\kappa$, regularity at both ends of the Euclidean section requires a single period $2\pi/\kappa$. The scalar curvature integral over the resulting closed surface is
-\be
+The loss rate in Eq.~\eqref{eq:horizon-balance} is the integrated scalar curvature per unit Killing time, twice the Gaussian curvature integral in Eq.~\eqref{eq:horizon-curvature}. The horizons fix this Gauss--Bonnet boundary term, and when both surface gravities equal $\kappa$, regularity at both ends of the Euclidean section requires a single period $2\pi/\kappa$. Gauss--Bonnet for the resulting closed surface gives the scalar curvature integral and Euler characteristic \cite{Wald1984}:
+\begin{subequations}\label{eq:group-euclidean-integral}
+\begin{gather}
 \int R\,\dd A=\frac{2\pi}{\kappa}\,2(\kappa_-+\kappa_+)=8\pi=4\pi\chi_{\rm E}.
-\label{eq:euclidean-integral}
-\ee
-Integrating the scalar curvature over the regular Euclidean period gives the Gauss--Bonnet value \cite{Wald1984}.
-\be
+\label{eq:euclidean-integral} \\
 \chi_{\rm E}=2.
 \label{eq:euclidean-integral-characteristic}
-\ee
-The corresponding Euler characteristic is that of a two-sphere.
+\end{gather}
+\end{subequations}
 The linear loss of the integrated interior norm is the Lorentzian counterpart of the linear decrease in area of a round two-sphere under Ricci flow.
 
 \begin{figure}[!htb]
@@ -1889,7 +1566,7 @@ The stationary flow preserves the shift in both regimes. The subluminal flow cha
 \section{The general shift}
 \label{sec:vector}
 
-\noindent\textbf{Notation.} $\boldsymbol\beta$ is the sign-reversed vector shift; $\mathsf L$ is its Cartesian gradient, $S,W$ the symmetric and antisymmetric parts, $\Sigma$ the trace-free strain and $\theta=\tr S$ the expansion. $D$ is the material derivative, $n$ the normal and $\mathbf a$ the coordinate acceleration. The brackets $[S,W]$ denote a matrix commutator, $I$ is the identity matrix (not a time interval), $e_i$ an adapted spatial frame vector and $s_i$ strain eigenvalues. $p_i$ are Kasner exponents, $q_i$ transformed spatial coordinates (not the squared transverse gradient), $t_0$ a constant time scale, $M$ Schwarzschild mass (not $\mathcal M$), $r$ the radial coordinate and $\dd\Omega^2$ the unit-sphere line element. The flow parameter is $\lambda$ and $\alpha,h_{ij}$ the lapse and spatial metric.
+\noindent\textbf{Notation.} $\mathsf L$ denotes the Cartesian shift-gradient matrix, $W$ its antisymmetric part and $\Sigma$ the trace-free strain. Here $D$ acts on Cartesian components of the general vector shift, extending its longitudinal use in Section~\ref{sec:planar}. $\mathbf a$ is coordinate acceleration, $[S,W]$ a matrix commutator, $I$ the identity matrix (unlike the time interval in Section~\ref{sec:planar}), $e_i$ an adapted spatial vector and $s_i$ strain eigenvalues. $p_i,q_i$ denote Kasner exponents and transformed coordinates; the latter are distinct from $q$, the squared transverse gradient. $M$ denotes Schwarzschild mass, distinct from $\mathcal M$ in Section~\ref{sec:stationary-walls}.
 
 The Ricci tensor for a general shift couples expansion, strain and spatial curl. The initial flow deforms the lapse and spatial metric as well as the shift, so vector Burgers alone cannot characterise its fixed points. We derive the coupled conditions, classify the Ricci-flat Burgers subclass and contrast it with curved vacuum examples.
 
@@ -1902,37 +1579,30 @@ g_0=-\dd t^2+
 \label{eq:vector-metric}
 \ee
 The vector field $\boldsymbol\beta$ is the negative of the conventional shift. All spatial indices in this section are raised and lowered with $\delta_{ij}$. Equation\,\eqref{eq:vector-metric} is the general class introduced by Nat\'ario. Vanishing expansion is an additional restriction on this class \cite{Natario2002,Santiago2022}. Define the velocity-gradient matrix and its symmetric and antisymmetric parts by
-\be
+\begin{subequations}\label{eq:group-vector-gradient}
+\begin{gather}
 \mathsf{L}_{ij}=\partial_j\beta_i.
-\label{eq:vector-gradient}
-\ee
-The Cartesian velocity-gradient matrix records the first spatial derivatives of the shift.
-\be
+\label{eq:vector-gradient} \\
 S=\frac12(\mathsf{L}+\mathsf{L}^{\mathsf T}).
-\label{eq:vector-gradient-strain}
-\ee
-Its symmetric part is the strain controlling extrinsic curvature.
-\be
+\label{eq:vector-gradient-strain} \\
 W=\frac12(\mathsf{L}-\mathsf{L}^{\mathsf T}).
 \label{eq:vector-gradient-curl}
-\ee
-Its antisymmetric part describes spatial curl and is distinct from congruence vorticity.
-The trace of $S$ is the Eulerian expansion. The derivative along the future-pointing normal field is
+\end{gather}
+\end{subequations}
+The trace of $S$ is the Eulerian expansion,
 \be
 \theta=\operatorname{tr}S=\nabla\cdot\boldsymbol\beta.
 \label{eq:vector-material}
 \ee
-The trace of the strain is the divergence of the shift.
-\be
+The future-pointing normal field and the material derivative along it are
+\begin{subequations}\label{eq:group-vector-material-normal}
+\begin{gather}
 n=\partial_t+\beta^i\partial_i.
-\label{eq:vector-material-normal}
-\ee
-The normal follows the shifted coordinate velocities.
-\be
+\label{eq:vector-material-normal} \\
 D=\partial_t+\boldsymbol\beta\cdot\nabla.
 \label{eq:vector-material-derivative}
-\ee
-Acting on Cartesian components along this normal defines the material derivative.
+\end{gather}
+\end{subequations}
 The derivative $D$ acts componentwise on the displayed Cartesian components. Rotation of the adapted orthonormal frame contributes separately through the commutator below.
 
 The spatial curl matrix $W$ is distinct from the vanishing spacetime vorticity of the hypersurface-orthogonal normal congruence. Likewise, define the coordinate acceleration by
@@ -1944,54 +1614,38 @@ The Eulerian observers remain geodesic for every smooth shift because the lapse 
 
 The adapted orthonormal frame has vectors $e_{\hat 0}=n$ and $e_{\hat i}=\partial_i$, although the spatial vectors need not be parallel transported along $n$. The curvature convention fixed earlier gives the projections
 \begin{subequations}\label{eq:vector-ricci}
-\be
+\begin{gather}
 R_{nn}=-D\theta-\operatorname{tr}(S^2).
-\label{eq:vector-ricci-normal}
-\ee
-The normal projection measures expansion focusing and strain.
-\be
+\label{eq:vector-ricci-normal} \\
 R_{ni}=\frac12\left(\Delta \beta_i-\partial_i\theta\right).
-\label{eq:vector-ricci-mixed}
-\ee
-The mixed projection depends on the spatial curl through the curl-curl identity.
-\be
+\label{eq:vector-ricci-mixed} \\
 R_{ij}=DS_{ij}+\theta S_{ij}+[S,W]_{ij}.
 \label{eq:vector-ricci-spatial}
-\ee
-The spatial projection couples strain evolution, expansion and adapted-frame rotation.
+\end{gather}
 \end{subequations}
 Here the matrix commutator is defined by
 \be [S,W]=SW-WS.\label{eq:vector-ricci-commutator}\ee
 It records the order dependence of the two matrix products.
 The adapted connection reproduces these projections and agrees with Ref.\,\cite{Santiago2022} after matching the sign of $W$. Its coefficients obey
 \begin{subequations}\label{eq:vector-adapted-connection}
-\be
+\begin{gather}
 \nabla_{e_i}n=S_{ij}e_j.
-\label{eq:vector-adapted-connection-normal}
-\ee
-The spatial derivative of the normal is determined by strain.
-\be
+\label{eq:vector-adapted-connection-normal} \\
 \nabla_{e_i}e_j=S_{ij}n.
-\label{eq:vector-adapted-connection-spatial}
-\ee
-Metric compatibility fixes the normal component of the spatial frame derivative.
-\be
+\label{eq:vector-adapted-connection-spatial} \\
 \nabla_n e_i=W_{ij}e_j.
 \label{eq:vector-adapted-connection-transport}
-\ee
-Transport along the normal rotates the spatial frame according to the antisymmetric gradient.
+\end{gather}
 \end{subequations}
 The commutator $[S,W]$ is symmetric, and tracing gives
-\be
+\begin{subequations}\label{eq:group-vector-ricci-traces}
+\begin{gather}
 \delta^{ij}R_{ij}=D\theta+\theta^2.
-\label{eq:vector-ricci-traces}
-\ee
-Tracing the spatial projection eliminates the commutator.
-\be
+\label{eq:vector-ricci-traces} \\
 R=2D\theta+\theta^2+\operatorname{tr}(S^2).
 \label{eq:vector-ricci-traces-scalar}
-\ee
-Combining the spatial trace with the negative normal projection gives the spacetime scalar curvature.
+\end{gather}
+\end{subequations}
 The four-dimensional curvature therefore remains nontrivial even though the intrinsic three-dimensional Ricci tensor vanishes.
 
 The trace-free strain isolates the shear contribution to the normal projection. Writing $I$ for the identity, we define
@@ -1999,7 +1653,6 @@ The trace-free strain isolates the shear contribution to the normal projection. 
 \Sigma=S-\frac{\theta}{3}I.
 \label{eq:vector-tracefree-strain}
 \ee
-Subtracting one third of the trace from the diagonal isolates the shear contribution.
 The normal projection becomes
 \be
 R_{nn}=-D\theta-\frac13\theta^2-\operatorname{tr}(\Sigma^2).
@@ -2016,41 +1669,27 @@ h_{ij}(\lambda)\bigl(\dd x^i-\beta^i(\lambda)\dd t\bigr)
 \ee
 The initial values are $\alpha=1$ and $h_{ij}=\delta_{ij}$. We differentiate the algebraic component relations and impose the flow equation~\eqref{eq:ricci-flow}, obtaining
 \begin{subequations}\label{eq:vector-initial-flow}
-\be
+\begin{gather}
 \left.\partial_{\lambda}\alpha\right|_0=-D\theta-\operatorname{tr}(S^2).
-\label{eq:vector-initial-flow-lapse}
-\ee
-The initial lapse rate equals the normal Ricci projection.
-\be
+\label{eq:vector-initial-flow-lapse} \\
 \left.\partial_{\lambda}h_{ij}\right|_0=-2\left(DS+\theta S+[S,W]\right)_{ij}.
-\label{eq:vector-initial-flow-spatial}
-\ee
-The spatial metric changes according to minus twice the spatial Ricci projection.
-\be
+\label{eq:vector-initial-flow-spatial} \\
 \left.\partial_{\lambda}\beta^i\right|_0=\Delta \beta^i-\partial^i\theta=-\bigl[\nabla\times(\nabla\times\boldsymbol\beta)\bigr]^i.
 \label{eq:vector-initial-flow-shift}
-\ee
-The shift rate is twice the mixed projection, equivalently minus the spatial curl-curl operator.
+\end{gather}
 \end{subequations}
 Differentiation of the mixed metric components gives the shift rate after the simultaneous spatial-metric variation is included, as shown in Eq.~\eqref{eq:shift-rate-proof}. Its spatial operator annihilates pure gradients. The lapse and spatial metric change along with the shift, so the special initial curvature formulas must be replaced at later $\lambda$. A flow-dependent diffeomorphism also adds a Lie derivative to these coordinate rates.
 
 A fixed point of the unnormalised flow is Ricci flat. In the present initial class, this is the coupled system
 \begin{subequations}\label{eq:vector-fixed-system}
-\be
+\begin{gather}
 D\theta=-\operatorname{tr}(S^2).
-\label{eq:vector-fixed-system-normal}
-\ee
-Vanishing normal Ricci curvature gives the expansion equation.
-\be
+\label{eq:vector-fixed-system-normal} \\
 \nabla\times(\nabla\times\boldsymbol\beta)=0.
-\label{eq:vector-fixed-system-mixed}
-\ee
-Vanishing mixed curvature imposes a curl-curl condition.
-\be
+\label{eq:vector-fixed-system-mixed} \\
 DS+\theta S+[S,W]=0.
 \label{eq:vector-fixed-system-spatial}
-\ee
-Vanishing spatial curvature gives the tensor equation for strain.
+\end{gather}
 \end{subequations}
 The trace of the spatial equation and the normal equation give the vacuum Hamiltonian constraint for flat slices,
 \be
@@ -2062,30 +1701,26 @@ Vector Burgers alone does not impose this constraint.
 
 A zero-expansion vacuum fixed point is flat. Vanishing expansion on a smooth open region forces $S=0$ through Eq.~\eqref{eq:vector-ricci}. The shift is therefore a local Euclidean Killing field, comprising a possibly time-dependent translation and rigid rotation \cite{Natario2002}. Nontrivial zero-expansion warp geometries require nonzero stress-energy and cannot be vacuum fixed points of this flow.
 
-The relation with vector Burgers follows by differentiating Eq.\,\eqref{eq:vector-coordinate-acceleration}. With $(\nabla\mathbf a)_{ij}=\partial_ja_i$, the velocity gradient satisfies
-\be
+The relation with vector Burgers follows by differentiating Eq.\,\eqref{eq:vector-coordinate-acceleration}. With $(\nabla\mathbf a)_{ij}=\partial_ja_i$, the velocity gradient and its symmetric part satisfy
+\begin{subequations}\label{eq:group-vector-gradient-acceleration}
+\begin{gather}
 D\mathsf{L}=\nabla\mathbf a-\mathsf{L}^2.
-\label{eq:vector-gradient-acceleration}
-\ee
-Differentiating coordinate acceleration requires commuting the material and spatial derivatives.
-\be
+\label{eq:vector-gradient-acceleration} \\
 DS=\frac12\left(\nabla\mathbf a+(\nabla\mathbf a)^{\mathsf T}\right)-S^2-W^2.
 \label{eq:vector-gradient-acceleration-strain}
-\ee
-Taking the symmetric part gives the strain rate; the mixed symmetric and antisymmetric products cancel.
+\end{gather}
+\end{subequations}
+Commuting the material and spatial derivatives gives the first identity; the mixed symmetric and antisymmetric products cancel in the second.
 The Ricci components can consequently be written as
 \begin{subequations}\label{eq:vector-acceleration-ricci}
-\be
+\begin{gather}
 R_{nn}=-\nabla\cdot\mathbf a+\operatorname{tr}(W^2).
-\label{eq:vector-acceleration-ricci-normal}
-\ee
-The trace of the gradient evolution gives the normal Ricci projection in terms of coordinate acceleration and curl.
-\be
+\label{eq:vector-acceleration-ricci-normal} \\
 R_{ij}=\partial_{(j}a_{i)}+\theta S_{ij}-(S^2)_{ij}-(W^2)_{ij}+[S,W]_{ij}.
 \label{eq:vector-acceleration-ricci-spatial}
-\ee
-Substitution of the strain rate gives the spatial projection.
+\end{gather}
 \end{subequations}
+The trace of the gradient evolution gives the normal Ricci projection in terms of coordinate acceleration and curl. Substitution of the strain rate gives the spatial projection.
 The real antisymmetric matrix $W$ has the sign identity
 \be
 \operatorname{tr}(W^2)=-\sum_{ij}W_{ij}^2.
@@ -2122,23 +1757,16 @@ All eigenvalues vanish when $\theta=0$. When $\theta\ne0$, every nonzero eigenva
 
 We establish local flatness using the spatial and mixed Riemann projections obtained by Santiago, Schuster and Visser \cite[Eqs.~(3.2)--(3.3)]{Santiago2022}. Their Eq.~(3.10) also supplies the normal projection. In our conventions the independent components are
 \begin{subequations}\label{eq:vector-riemann-projections}
-\be
+\begin{gather}
 R_{ijkl}=S_{ik}S_{jl}-S_{il}S_{jk}.
-\label{eq:vector-riemann-projections-spatial}
-\ee
-The spatial projection is quadratic in strain, as in the Gauss relation.
-\be
+\label{eq:vector-riemann-projections-spatial} \\
 R_{nijk}=\partial_iW_{jk}.
-\label{eq:vector-riemann-projections-mixed}
-\ee
-The mixed projection differentiates the antisymmetric gradient.
-\be
+\label{eq:vector-riemann-projections-mixed} \\
 R_{ninj}=-DS_{ij}-[S,W]_{ij}-(S^2)_{ij}.
 \label{eq:vector-riemann-projections-normal}
-\ee
-The normal projection contains both the strain rate and its quadratic contribution.
+\end{gather}
 \end{subequations}
-The projection in Eq.~\eqref{eq:vector-riemann-projections-spatial} vanishes at rank at most one, Eq.~\eqref{eq:vector-riemann-projections-mixed} vanishes when $W=0$, and Eq.~\eqref{eq:vector-riemann-projections-normal} vanishes by Eq.\,\eqref{eq:vector-gradient-acceleration} with zero acceleration and zero antisymmetric gradient. The full Riemann tensor therefore vanishes, which is the local condition for a Minkowski chart \cite{Wald1984}.
+The projection in Eq.~\eqref{eq:vector-riemann-projections-spatial} vanishes at rank at most one, Eq.~\eqref{eq:vector-riemann-projections-mixed} vanishes when $W=0$, and Eq.~\eqref{eq:vector-riemann-projections-normal} vanishes by Eq.\,\eqref{eq:vector-gradient-acceleration-strain} with zero acceleration and zero antisymmetric gradient. The full Riemann tensor therefore vanishes, which is the local condition for a Minkowski chart \cite{Wald1984}.
 \end{proof}
 
 The planar strain has rank at most one and vanishing antisymmetric gradient, so it meets the proposition. The rank condition is pointwise and the flatness conclusion is local. A counterexample to the unrestricted vector Burgers implication is
@@ -2147,38 +1775,26 @@ The planar strain has rank at most one and vanishing antisymmetric gradient, so 
 \label{eq:vector-burgers-counterexample}
 \ee
 The shift satisfies vector Burgers with
-\be
+\begin{subequations}\label{eq:group-vector-counterexample-strain}
+\begin{gather}
 D\boldsymbol\beta=0.
-\label{eq:vector-counterexample-strain}
-\ee
-Direct evaluation shows that the coordinate acceleration vanishes.
-\be
+\label{eq:vector-counterexample-strain} \\
 S=t^{-1}I.
-\label{eq:vector-counterexample-strain-strain}
-\ee
-The spatial gradient is isotropic with the indicated strain eigenvalue.
-\be
+\label{eq:vector-counterexample-strain-strain} \\
 W=0.
 \label{eq:vector-counterexample-strain-curl}
-\ee
-The antisymmetric gradient is zero.
+\end{gather}
+\end{subequations}
 Its curvature is
 \begin{subequations}\label{eq:vector-counterexample-curvature}
-\be
+\begin{gather}
 R_{nn}=R_{ni}=0.
-\label{eq:vector-counterexample-curvature-normal-mixed}
-\ee
-Substitution into the Ricci projections gives zero normal and mixed components.
-\be
+\label{eq:vector-counterexample-curvature-normal-mixed} \\
 R_{ij}=\frac{2}{t^2}\delta_{ij}.
-\label{eq:vector-counterexample-curvature-spatial}
-\ee
-The spatial Ricci projection remains nonzero.
-\be
+\label{eq:vector-counterexample-curvature-spatial} \\
 R=\frac{6}{t^2}.
 \label{eq:vector-counterexample-curvature-scalar}
-\ee
-Tracing the Ricci tensor gives the nonzero scalar curvature.
+\end{gather}
 \end{subequations}
 The substitution with constant $t_0>0$,
 \be
@@ -2188,16 +1804,14 @@ The substitution with constant $t_0>0$,
 identifies this geometry as a spatially flat expanding Friedmann metric with scale factor proportional to $t$.
 
 Curved Ricci-flat fixed points also occur outside the vector Burgers sector. The Kasner family has shift components and constant exponents satisfying
-\be
+\begin{subequations}\label{eq:group-vector-kasner-shift}
+\begin{gather}
 \beta_i=\frac{p_ix_i}{t}\quad\text{(no sum on $i$)}.
-\label{eq:vector-kasner-shift}
-\ee
-The shift is diagonal in the Cartesian coordinates.
-\be
+\label{eq:vector-kasner-shift} \\
 \sum_i p_i=\sum_i p_i^2=1.
 \label{eq:vector-kasner-shift-constraints}
-\ee
-The two Kasner constraints fix the vacuum exponents.
+\end{gather}
+\end{subequations}
 The coordinate transformation
 \be
 x_i=(t/t_0)^{p_i}q_i
@@ -2215,28 +1829,25 @@ a_i=\frac{p_i(p_i-1)x_i}{t^2}.
 \label{eq:vector-kasner-acceleration}
 \ee
 This acceleration generally does not vanish. A curved example is given by the exponents and curvature invariant
-\be
+\begin{subequations}\label{eq:group-vector-kasner-invariant}
+\begin{gather}
 (p_1,p_2,p_3)=(-1/3,2/3,2/3).
-\label{eq:vector-kasner-invariant}
-\ee
-These exponents supply a nonflat member of the Kasner family.
-\be
+\label{eq:vector-kasner-invariant} \\
 R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=\frac{64}{27t^4}.
 \label{eq:vector-kasner-invariant-invariant}
-\ee
-The quadratic Riemann invariant computed for this choice demonstrates nonzero curvature.
+\end{gather}
+\end{subequations}
 Ricci flatness therefore permits a curved fixed point and does not imply a Minkowski chart.
 
 A second example is Schwarzschild spacetime in Painlev\'e--Gullstrand form, for which
-\be
+\begin{subequations}\label{eq:group-vector-schwarzschild-pg}
+\begin{gather}
 \boldsymbol\beta=-\sqrt{\frac{2M}{r}}\,\widehat{\mathbf r}.
-\label{eq:vector-schwarzschild-pg}
-\ee
-The radial shift is directed inward in the sign convention of this article.
-\be
+\label{eq:vector-schwarzschild-pg} \\
 g=-\dd t^2+\left(\dd r+\sqrt{\frac{2M}{r}}\dd t\right)^2+r^2\dd\Omega^2.
 \label{eq:vector-schwarzschild-pg-metric}
-\ee
+\end{gather}
+\end{subequations}
 Substituting the shift into the unit-lapse line element gives the Painlev\'e--Gullstrand metric \cite{HamiltonLisle2008}.
 The metric has unit lapse and flat spatial slices, is Ricci flat for $r>0$, and has nonzero Weyl curvature \cite{HamiltonLisle2008}. Its coordinate acceleration is
 \be
@@ -2246,21 +1857,16 @@ D\boldsymbol\beta=-\frac{M}{r^2}\widehat{\mathbf r}.
 The Eulerian observers remain geodesic. Schwarzschild has an excluded singular origin, while generic Kasner data are spatially nonlocalised.
 
 Preserving unit lapse and a flat spatial metric constrains the normal and spatial Ricci projections through
-\be
+\begin{subequations}\label{eq:group-vector-preserved-ansatz}
+\begin{gather}
 \partial_\lambda\alpha=0.
-\label{eq:vector-preserved-ansatz}
-\ee
-Preservation of unit lapse requires its rate to vanish.
-\be
+\label{eq:vector-preserved-ansatz} \\
 \partial_\lambda h=0.
-\label{eq:vector-preserved-ansatz-spatial}
-\ee
-Preservation of the flat spatial metric requires its rate to vanish as well.
-\be
+\label{eq:vector-preserved-ansatz-spatial} \\
 R_{nn}=R_{ij}=0.
 \label{eq:vector-preserved-ansatz-ricci}
-\ee
-The initial-rate relations imply the corresponding normal and spatial Ricci projections vanish.
+\end{gather}
+\end{subequations}
 These conditions do not algebraically force the mixed projections to vanish. We assume additionally, at every physical time and flow parameter, that the shift is smooth on $\mathbb R^3$, its curl is square integrable, and the surface integral of $\boldsymbol\beta\theta-(\boldsymbol\beta\cdot\nabla)\boldsymbol\beta$ vanishes at infinity. Compact spatial support suffices. Integration by parts in the Eulerian energy decomposition of Santiago, Schuster and Visser \cite[Eqs.~(4.4)--(4.6)]{Santiago2022} gives
 \be
 \int_{\mathbb R^3}\left[\theta^2-\operatorname{tr}(S^2)\right]\dd^3x
@@ -2271,14 +1877,10 @@ The Ricci conditions make the left integrand zero. Hence the curl and mixed Ricc
 
 \section{Data availability}\label{sec:data-availability}
 
-\noindent\textbf{Notation.} The names \texttt{src} and \texttt{assets} refer to the calculation scripts and generated evidence, respectively; the verification record uses the equation labels of this manuscript.
-
 The scripts, stored numerical solutions, result tables and figures that support this article are available at \url{https://github.com/ozsp12/project_wdt_ricciflow}. The folder \texttt{src} contains the symbolic and numerical scripts, and \texttt{assets} contains the tables, figures, logs and checksums they generate. The command \texttt{python run\_all.py} reproduces the calculations and figures. Appendix~\ref{app:verification} identifies the scripts and associated tables.
 
 \section{Discussion}
 \label{sec:discussion}\label{sec:weak}
-
-\noindent\textbf{Notation.} $Q$ is the planar curvature quantity, $\lambda$ the flow parameter, $\mathcal N$ the negative Killing norm, $\lambda_\star$ the superluminal interior extinction parameter and $S,W$ the symmetric and antisymmetric spatial shift gradients. The lapse and spatial metric refer to the same decomposition as in Section~\ref{sec:geometry}.
 
 The causal character of the stationary Killing field determines the type of the reduced equation and distinguishes two outcomes for a planar wall. The flow removes the curvature of a subluminal wall, while the horizons of a superluminal wall obstruct a smooth flat endpoint and fix the fluxes of its regular interior solution.
 
@@ -2314,42 +1916,39 @@ The spherical wall and the superluminal exterior pose two open problems. The tra
 \section{Tensor components}
 \label{app:tensors}
 
-\noindent\textbf{Notation.} $g_{\mu\nu},g^{\mu\nu}$ denote the coordinate metric and inverse, $E^\mu{}_{\hat A}$ the adapted-frame transformation, $R,G$ the curvature scalar and Einstein tensor (with indices for tensor components), $Q,q,C_a,\Delta_\perp$ the scalar-shift quantities of Section~\ref{sec:scalar}. The lapse, shift and induced metric are $\alpha,\beta^i,h_{ij}$; a comma followed by $\lambda$ denotes a flow derivative at the initial metric in the rate calculation.
+\noindent\textbf{Notation.} $E^\mu{}_{\hat A}$ denotes the adapted-frame transformation. A comma followed by $\lambda$ denotes a flow derivative evaluated at the initial metric in the rate calculation.
 
 The inverse metric and observer frame determine the source components, while differentiating the metric decomposition gives the lapse and shift rates together with the spatial variation. We record these identities and the planar curvature invariants to make the conventions and algebra explicit.
 
 The coordinate metric in Eq.~\eqref{eq:one-shift} and its inverse are
-\be
+\begin{subequations}\label{eq:group-inverse-metric-app}
+\begin{gather}
 (g_{\mu\nu})=
 \begin{pmatrix}
 \beta^2-1&-\beta&0&0\\-\beta&1&0&0\\0&0&1&0\\0&0&0&1
 \end{pmatrix}.
-\label{eq:inverse-metric-app}
-\ee
-Expanding the shifted line element gives the covariant matrix.
-\be
+\label{eq:inverse-metric-app} \\
 (g^{\mu\nu})=
 \begin{pmatrix}
 -1&-\beta&0&0\\-\beta&1-\beta^2&0&0\\0&0&1&0\\0&0&0&1
 \end{pmatrix}.
 \label{eq:inverse-metric-app-inverse}
-\ee
+\end{gather}
+\end{subequations}
 Matrix inversion produces the contravariant coefficients used in the Christoffel formula.
 Their determinant is $-1$.
 The vector-frame transformation from $(n,\partial_x,\partial_y,\partial_z)$ to coordinate components is
-\be
+\begin{subequations}\label{eq:group-frame-transform-app}
+\begin{gather}
 E^\mu{}_{\hat A}=
 \begin{pmatrix}
 1&0&0&0\\\beta&1&0&0\\0&0&1&0\\0&0&0&1
 \end{pmatrix}.
-\label{eq:frame-transform-app}
-\ee
-The columns of this matrix are the adapted frame vectors in coordinate components.
-\be
+\label{eq:frame-transform-app} \\
 R_{\hat A\hat B}=E^\mu{}_{\hat A}E^\nu{}_{\hat B}R_{\mu\nu}.
 \label{eq:frame-transform-app-projection}
-\ee
-Contracting the coordinate Ricci tensor with two frame vectors gives its adapted-frame components.
+\end{gather}
+\end{subequations}
 We obtain Eq.~\eqref{eq:scalar-Ricci} by inserting Eq.~\eqref{eq:inverse-metric-app} into the Christoffel formula and contracting the curvature. The complete Einstein tensor in the initial orthonormal frame is
 \be
 (G_{\hat A\hat B})=
@@ -2363,43 +1962,31 @@ We obtain Eq.~\eqref{eq:scalar-Ricci} by inserting Eq.~\eqref{eq:inverse-metric-
 \ee
 Its independent components give the complete source conditions for a real shift in this ansatz. The normal and longitudinal equations differ because
 \begin{subequations}\label{eq:source-projections-app}
-\be
+\begin{gather}
 G_{nn}=-\frac q4.
-\label{eq:source-projections-app-normal}
-\ee
-The normal projection is proportional to the squared transverse shift gradient.
-\be
+\label{eq:source-projections-app-normal} \\
 G_{xx}=-\frac{3q}{4}.
 \label{eq:source-projections-app-longitudinal}
-\ee
-The longitudinal projection has a different coefficient, distinguishing the two source equations.
+\end{gather}
 \end{subequations}
 The planar limit recovers Eq.~\eqref{eq:planar-einstein}, with a vanishing normal and longitudinal block and equal transverse diagonal components.
 
 The general vector decomposition in Eq.~\eqref{eq:vector-evolved-adm} gives the component identities
 \begin{subequations}\label{eq:adm-component-identities}
-\be
+\begin{gather}
 g_{ij}=h_{ij}.
-\label{eq:adm-component-identities-space}
-\ee
-The spatial block is the induced spatial metric.
-\be
+\label{eq:adm-component-identities-space} \\
 g_{ti}=-h_{ij}\beta^j.
-\label{eq:adm-component-identities-mixed}
-\ee
-The mixed components contain the shift with the chosen negative sign.
-\be
+\label{eq:adm-component-identities-mixed} \\
 g_{tt}=-\alpha^2+h_{ij}\beta^i\beta^j.
 \label{eq:adm-component-identities-time}
-\ee
-The temporal coefficient contains both the lapse and the squared spatial shift.
+\end{gather}
 \end{subequations}
 We differentiate at $\lambda=0$ using the initial lapse and spatial metric in Eq.~\eqref{eq:initial-class}. The spatial variation is
 \be
 h_{ij,\lambda}=-2R_{ij}.
 \label{eq:spatial-rate-app}
 \ee
-The spatial block of the Ricci-flow equation directly gives the rate of the induced metric.
 The mixed identity then yields
 \be
 \beta^i{}_{,\lambda}=2(R_{ti}+\beta^jR_{ij})=2R_{ni}.
@@ -2416,21 +2003,14 @@ These identities derive Eq.~\eqref{eq:vector-initial-flow}. They use Ricci compo
 
 The planar scalar invariants satisfy
 \begin{subequations}\label{eq:planar-invariants-app}
-\be
+\begin{gather}
 R=2Q.
-\label{eq:planar-invariants-app-scalar}
-\ee
-The scalar curvature is twice the planar curvature quantity.
-\be
+\label{eq:planar-invariants-app-scalar} \\
 R_{\mu\nu}R^{\mu\nu}=2Q^2.
-\label{eq:planar-invariants-app-ricci-square}
-\ee
-Contracting two Ricci tensors gives the second invariant.
-\be
+\label{eq:planar-invariants-app-ricci-square} \\
 R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=4Q^2.
 \label{eq:planar-invariants-app-riemann-square}
-\ee
-The two-dimensional Riemann identity fixes the quadratic Riemann invariant.
+\end{gather}
 \end{subequations}
 The product identity in Eq.~\eqref{eq:two-dimensional-riemann} establishes flatness. Vanishing scalar invariants alone need not imply flatness for an arbitrary Lorentzian metric.
 
@@ -2438,7 +2018,7 @@ The product identity in Eq.~\eqref{eq:two-dimensional-riemann} establishes flatn
 \section{Symbolic and numerical verification}
 \label{app:verification}
 
-\noindent\textbf{Notation.} $\mathcal M$ is the subluminal excess Killing norm, $R_{\rm b}$ the reference wall radius, $\lambda$ the flow parameter and $\lambda_\star$ the interior extinction parameter; $Q$ is the initial planar curvature quantity. The file names identify the stored tables rather than new mathematical quantities.
+\noindent\textbf{Notation.} $R_{\rm b}$ is used as the reference length for the numerical experiment; all other symbols retain their definitions in the main text.
 
 We check the tensor identities with exact SymPy arithmetic \cite{Meurer2017} and integrate the stationary flow with a conservative numerical scheme. The repository in Section~\ref{sec:data-availability} records dependencies, reproduction commands and the results in \texttt{assets/tables/}, with an overall account in \texttt{summary.csv}. Injectivity, entropy admissibility, distributional continuation and flow existence require analytical arguments under the hypotheses of each problem.
 
@@ -2456,8 +2036,6 @@ The script \nolinkurl{src/create_figures.py} draws Figs.~\ref{fig:characteristic
 
 \clearpage
 \section{Notation}\label{app:notation}
-
-\noindent\textbf{Notation.} This global table collects symbols across sections; meanings that depend on context are identified in the relevant section and in the section notes below. A ring denotes seed quantities, whereas the subscript zero on $\beta_0$ denotes a characteristic initial profile.
 
 The table collects the geometric, kinematic and flow variables used in the text.
 
