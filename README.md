@@ -4,9 +4,9 @@ Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro · [Read the article](manuscrip
 
 Lorentzian Ricci flow removes the curvature of a subluminal planar warp-drive wall. For a superluminal wall, Killing horizons obstruct a smooth flat endpoint. For a rigid wall the stationary reduction gives logarithmic diffusion of the Killing norm in a tortoise coordinate. A bounded positive subluminal solution converges uniformly to flat spacetime. In the superluminal case regularity at the two horizons fixes the fluxes and bounds the lifetime of regular flow. The selected interior solution loses its integrated Killing norm at a finite flow parameter. The article also characterises the Ricci-flat shifts that solve the vector Burgers equation.
 
-**Article.** Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro (30 December 2026). [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
+**Article.** Osvaldo L. Santos-Pereira and Marcelo B. Ribeiro (2 January 2027). [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](manuscript/ricci_flow_routeA.pdf). Research manuscript.
 
-**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/project_wdt_ricciflow). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`c322beebf554`](https://github.com/ozsp12/project_wdt_ricciflow/commit/c322beebf55461fdafef15a2bec4d794f2b611bd).
+**Repository.** Osvaldo L. Santos-Pereira. [*Lorentzian Ricci Flow of Warp-Drive Walls: Logarithmic Diffusion, Killing Horizons and the Dissolution of the Warp*](https://github.com/ozsp12/project_wdt_ricciflow). Verification code, numerical solutions and figures. The calculation recorded here uses revision [`40eef9215a84`](https://github.com/ozsp12/project_wdt_ricciflow/commit/40eef9215a84bc7f7a5f1b8d703cb0f7210b3b07).
 
 ## 2026 research baseline
 
@@ -62,14 +62,14 @@ The following links use the equation numbering of this manuscript and the figure
 
 | Manuscript item | Script in `src/` | Output in `assets/` |
 | --- | --- | --- |
-| Equations (55), (58), (59c), (62), (73), (80), (89), (101), (103), (158), (164), (168), (176), (177), (179), (181), (183), (184), (185) | [`symbolic_verification.py`](src/symbolic_verification.py) | [`symbolic_checks.csv`](assets/tables/symbolic_checks.csv) |
-| Equations (73), (74), (89), (99), (101), (103), (158), (160), (190), (196) | [`check_manuscript.py`](src/check_manuscript.py) | [`symbolic_checks.csv`](assets/tables/symbolic_checks.csv) |
-| Equations (79), (96), (109), (110), (114), (115), (116), (122), (133), (134), (135), (137), (141), (142), (143), (145), (146), (147), (148), (149), (150), (153) | [`check_new.py`](src/check_new.py) | [`symbolic_checks.csv`](assets/tables/symbolic_checks.csv) |
-| Stationary geometry (110), (114), (142), (147) | [`check_new.py`](src/check_new.py) | [`stationary_identities.csv`](assets/tables/stationary_identities.csv) |
-| Stationary solutions (113) | [`slab_flow.py`](src/slab_flow.py) | [`slab_flow.json.xz`](assets/data/slab_flow.json.xz) |
-| Subluminal mass and deviation (121), (138) | [`slab_flow.py`](src/slab_flow.py) | [`subluminal_flow.csv`](assets/tables/subluminal_flow.csv)<br>[`subluminal_summary.csv`](assets/tables/subluminal_summary.csv) |
-| Central curvature (124) | [`asym.py`](src/asym.py) | [`curvature_decay.csv`](assets/tables/curvature_decay.csv) |
-| Interior mass and lifetime (143), (144) | [`slab_flow.py`](src/slab_flow.py) | [`superluminal_mass_law.csv`](assets/tables/superluminal_mass_law.csv)<br>[`superluminal_summary.csv`](assets/tables/superluminal_summary.csv) |
+| Equations (53), (56), (57c), (60), (70), (75), (83), (94a), (96), (154), (161), (165), (173a), (174), (176a), (178), (180a), (181a), (182) | [`symbolic_verification.py`](src/symbolic_verification.py) | [`symbolic_checks.csv`](assets/tables/symbolic_checks.csv) |
+| Equations (70), (71), (83), (92), (94a), (96), (154), (157a), (187), (193) | [`check_manuscript.py`](src/check_manuscript.py) | [`symbolic_checks.csv`](assets/tables/symbolic_checks.csv) |
+| Equations (74), (89b), (102a), (103a), (107), (108a), (109a), (116a), (128a), (129a), (130), (132), (136), (137), (138), (140), (141), (142), (143a), (144), (145a), (148a) | [`check_new.py`](src/check_new.py) | [`symbolic_checks.csv`](assets/tables/symbolic_checks.csv) |
+| Stationary geometry (103a), (107), (137), (142) | [`check_new.py`](src/check_new.py) | [`stationary_identities.csv`](assets/tables/stationary_identities.csv) |
+| Stationary solutions (106a) | [`slab_flow.py`](src/slab_flow.py) | [`slab_flow.json.xz`](assets/data/slab_flow.json.xz) |
+| Subluminal mass and deviation (114), (133) | [`slab_flow.py`](src/slab_flow.py) | [`subluminal_flow.csv`](assets/tables/subluminal_flow.csv)<br>[`subluminal_summary.csv`](assets/tables/subluminal_summary.csv) |
+| Central curvature (118) | [`asym.py`](src/asym.py) | [`curvature_decay.csv`](assets/tables/curvature_decay.csv) |
+| Interior mass and lifetime (138), (139) | [`slab_flow.py`](src/slab_flow.py) | [`superluminal_mass_law.csv`](assets/tables/superluminal_mass_law.csv)<br>[`superluminal_summary.csv`](assets/tables/superluminal_summary.csv) |
 | Figure 1 | [`create_figures.py`](src/create_figures.py) | [`characteristics.pdf`](assets/figures/characteristics.pdf)<br>[`analytic_figures.csv`](assets/tables/analytic_figures.csv) |
 | Figure 2 | [`create_figures.py`](src/create_figures.py) | [`rigid_wall.pdf`](assets/figures/rigid_wall.pdf)<br>[`analytic_figures.csv`](assets/tables/analytic_figures.csv) |
 | Figure 3 | [`figs_explain.py`](src/figs_explain.py) | [`fig_cones_killing_norm.pdf`](assets/figures/fig_cones_killing_norm.pdf)<br>[`geometry_maps.csv`](assets/tables/geometry_maps.csv) |
@@ -101,7 +101,7 @@ python run_all.py
 
 The symbolic and figure-check tables are expected to reproduce byte for byte in any conforming environment. For byte-for-byte comparisons of `subluminal_flow.csv`, `subluminal_summary.csv`, `curvature_decay.csv`, `superluminal_mass_law.csv`, `superluminal_summary.csv` and `slab_flow.json.xz`, use the recorded interpreter and library builds. Other Python 3.12 builds may produce small floating-point differences. In a comparison of Python 3.12.10 and 3.12.16 on the same host with the pinned libraries, the tables and compressed solution were byte-identical. Both runs met every acceptance criterion and reproduced the article’s numerical results at the quoted precision.
 
-The scripts ran in approximately **67.3 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
+The scripts ran in approximately **51.3 seconds** on Python 3.12.16. Runtime varies with the computer and the numerical libraries. The runner regenerates the evidence in [`assets/`](assets/), updates the guides and prints the overall verdict. A failed check produces a nonzero exit status and is recorded in the [run log](assets/logs/run_all.log). To inspect a distributed run before regenerating it, use `python run_all.py --verify`.
 
 ## Manuscript build
 
